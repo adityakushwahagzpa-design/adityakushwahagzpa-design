@@ -1,6 +1,6 @@
-# Nifty 50 Market Trend Report — 2026-11-23
+# Nifty 50 Market Trend Report — 2026-11-30
 
-Nifty 50 at 25,349.7: downtrend, +5.6% vs its 200-day average. 70.0% of stocks trade above their 200-day average; 19 of 50 are in an uptrend.
+Nifty 50 at 26,150.6: downtrend, +8.9% vs its 200-day average. 78.0% of stocks trade above their 200-day average; 19 of 50 are in an uptrend.
 
 ![Index](chart_index_trend.png)
 
@@ -10,56 +10,56 @@ Nifty 50 at 25,349.7: downtrend, +5.6% vs its 200-day average. 70.0% of stocks t
 
 | symbol     | sector            |    price |   1M % |   1Y % |   vs 200DMA % |   RSI 14 | trend                      | recent cross   |
 |:-----------|:------------------|---------:|-------:|-------:|--------------:|---------:|:---------------------------|:---------------|
-| TECHM      | IT                |  1777.5  |  -2.02 |  27.76 |         18.15 |    57.2  | Uptrend (50DMA > 200DMA)   |                |
-| ADANIPORTS | Services          |  1919    |   9.66 |  27.39 |         13.64 |    60.27 | Uptrend (50DMA > 200DMA)   |                |
-| APOLLOHOSP | Healthcare        |  9257    |  21.73 |  25.06 |         12.75 |    71.38 | Uptrend (50DMA > 200DMA)   |                |
-| SHRIRAMFIN | Financials        |   995.9  |  11.41 |  24.73 |          0.58 |    60.96 | Downtrend (50DMA < 200DMA) | Death cross    |
-| EICHERMOT  | Auto              |  8172.5  |  15.36 |  23.35 |         10.74 |    71.23 | Uptrend (50DMA > 200DMA)   | Golden cross   |
-| TITAN      | Consumer          |  4680    |   7.59 |  22.62 |          4.27 |    49.19 | Uptrend (50DMA > 200DMA)   |                |
-| BAJAJ-AUTO | Auto              | 10643    |   4.81 |  22.05 |          2.98 |    49.2  | Uptrend (50DMA > 200DMA)   |                |
-| KOTAKBANK  | Financials        |   502.85 |  15.07 |  21.1  |         24.14 |    68.86 | Uptrend (50DMA > 200DMA)   | Golden cross   |
-| ETERNAL    | Consumer Services |   362.1  |  18.94 |  19.21 |         26.34 |    59.79 | Uptrend (50DMA > 200DMA)   |                |
-| SBIN       | Financials        |  1132.65 |  16.77 |  19.14 |          9.43 |    70.28 | Downtrend (50DMA < 200DMA) | Death cross    |
-| ICICIBANK  | Financials        |  1585.5  |  13.37 |  16.45 |         16.57 |    65.35 | Uptrend (50DMA > 200DMA)   |                |
-| JSWSTEEL   | Metals & Mining   |  1311.9  |   7.53 |  12.98 |          4.75 |    52.31 | Uptrend (50DMA > 200DMA)   |                |
-| HINDALCO   | Metals & Mining   |   900.45 |   1.68 |  12.63 |         -7.81 |    43.15 | Downtrend (50DMA < 200DMA) | Death cross    |
-| AXISBANK   | Financials        |  1388.6  |  14.57 |  11.93 |          8.07 |    63.87 | Downtrend (50DMA < 200DMA) | Death cross    |
-| DRREDDY    | Healthcare        |  1380.1  |  11.39 |  11.46 |         10.01 |    64.44 | Uptrend (50DMA > 200DMA)   | Golden cross   |
-| GRASIM     | Materials         |  3075.2  |   6.25 |  10.83 |          2.46 |    51.14 | Uptrend (50DMA > 200DMA)   |                |
-| ADANIENT   | Metals & Mining   |  2677.9  |   5.02 |   9.8  |          1.06 |    48.38 | Uptrend (50DMA > 200DMA)   |                |
-| ULTRACEMCO | Materials         | 12650    |  15.44 |   8.71 |         10.21 |    66.69 | Downtrend (50DMA < 200DMA) | Golden cross   |
-| BAJFINANCE | Financials        |  1095.5  |  16.28 |   8.22 |         11.85 |    60.72 | Uptrend (50DMA > 200DMA)   |                |
-| SUNPHARMA  | Healthcare        |  1860    |   5.8  |   6.82 |          2.19 |    55.42 | Downtrend (50DMA < 200DMA) | Death cross    |
-| COALINDIA  | Energy            |   382    |  -2.66 |   5.29 |         -7.57 |    38.16 | Downtrend (50DMA < 200DMA) | Death cross    |
-| NESTLEIND  | FMCG              |  1305.9  |   9.75 |   3.75 |         -3.63 |    55.39 | Downtrend (50DMA < 200DMA) | Death cross    |
-| LT         | Capital Goods     |  4099.9  |  12.69 |   3.38 |          4.17 |    59.08 | Downtrend (50DMA < 200DMA) | Death cross    |
-| BHARTIARTL | Telecom           |  2128.5  |  12.32 |   2.6  |         13.06 |    64.84 | Uptrend (50DMA > 200DMA)   | Golden cross   |
-| POWERGRID  | Energy            |   264.85 |   7.86 |   0.33 |         -5.03 |    57    | Downtrend (50DMA < 200DMA) |                |
-| MAXHEALTH  | Healthcare        |  1089.55 |  33.36 |  -1.05 |          7.81 |    79.83 | Downtrend (50DMA < 200DMA) | Death cross    |
-| NTPC       | Energy            |   315.45 |   5.24 |  -1.25 |         -9.35 |    47.64 | Downtrend (50DMA < 200DMA) |                |
-| TATACONSUM | FMCG              |  1133    |  18.05 |  -1.31 |          4.39 |    67.99 | Downtrend (50DMA < 200DMA) |                |
-| ONGC       | Energy            |   222.85 |   2.54 |  -4.22 |         -8.85 |    49.84 | Downtrend (50DMA < 200DMA) |                |
-| TATASTEEL  | Metals & Mining   |   163    |  -5.41 |  -4.53 |        -14.88 |    32    | Downtrend (50DMA < 200DMA) |                |
-| M&M        | Auto              |  3487.4  |  21.76 |  -4.72 |         10.23 |    68.98 | Downtrend (50DMA < 200DMA) |                |
-| INDIGO     | Services          |  5523    |  20.07 |  -6.52 |         13.99 |    63.06 | Uptrend (50DMA > 200DMA)   |                |
-| BEL        | Capital Goods     |   395.8  |   8.59 |  -6.75 |         -4.23 |    54.31 | Downtrend (50DMA < 200DMA) |                |
-| CIPLA      | Healthcare        |  1399.9  |   5.18 |  -7.77 |          2.88 |    54.67 | Uptrend (50DMA > 200DMA)   |                |
-| BAJAJFINSV | Financials        |  1880.1  |  12.04 |  -8.91 |          1.94 |    62.24 | Downtrend (50DMA < 200DMA) | Death cross    |
-| SBILIFE    | Financials        |  1804.9  |   9.86 |  -9.67 |         -1.24 |    59.2  | Downtrend (50DMA < 200DMA) |                |
-| MARUTI     | Auto              | 14010    |  25.43 |  -9.78 |          6.42 |    76    | Downtrend (50DMA < 200DMA) |                |
-| ASIANPAINT | Consumer          |  2580.4  |  13.2  | -10.09 |          3.54 |    62.13 | Downtrend (50DMA < 200DMA) | Death cross    |
-| HCLTECH    | IT                |  1364.3  |  -4.04 | -10.49 |          6.71 |    49.98 | Uptrend (50DMA > 200DMA)   | Golden cross   |
-| RELIANCE   | Energy            |  1351    |  14.06 | -10.64 |          2.36 |    64.89 | Downtrend (50DMA < 200DMA) |                |
-| HINDUNILVR | FMCG              |  2019.1  |  11.48 | -15.19 |         -3.13 |    60.75 | Downtrend (50DMA < 200DMA) |                |
-| HDFCBANK   | Financials        |   817.8  |  17.83 | -15.99 |          5.81 |    65.19 | Downtrend (50DMA < 200DMA) |                |
-| TCS        | IT                |  2460    |  -1.87 | -17.38 |          4.88 |    57.32 | Downtrend (50DMA < 200DMA) |                |
-| WIPRO      | IT                |   187.29 |  -1.64 | -20.48 |         -0.33 |    49.83 | Downtrend (50DMA < 200DMA) |                |
-| ITC        | FMCG              |   301    |  16.26 | -22.66 |          5.46 |    73.02 | Downtrend (50DMA < 200DMA) |                |
-| INFY       | IT                |  1103.4  |  -2.14 | -23.27 |         -3.31 |    47.49 | Downtrend (50DMA < 200DMA) |                |
-| HDFCLIFE   | Financials        |   574.95 |   8.82 | -25.42 |         -2.19 |    55.71 | Downtrend (50DMA < 200DMA) |                |
-| TRENT      | Consumer          |  3208    |  15.57 | -26.84 |         13.64 |    63.77 | Uptrend (50DMA > 200DMA)   | Golden cross   |
-| JIOFIN     | Financials        |   219.7  |   4.22 | -30.07 |         -7.51 |    46.73 | Downtrend (50DMA < 200DMA) |                |
-| TMPV       | Auto              |   259    |  -4.07 | -33.24 |        -21.57 |    39.17 | Downtrend (50DMA < 200DMA) |                |
+| TECHM      | IT                |   950.5  |   7    |  35.06 |         26.04 |    67.88 | Uptrend (50DMA > 200DMA)   |                |
+| ADANIPORTS | Services          |  1854    |   5.26 |  24.86 |          9.25 |    47.15 | Uptrend (50DMA > 200DMA)   |                |
+| ETERNAL    | Consumer Services |   381.8  |  17.12 |  24.41 |         32.37 |    67.06 | Uptrend (50DMA > 200DMA)   |                |
+| ICICIBANK  | Financials        |  1685.1  |  22.32 |  22.87 |         23.41 |    70.49 | Uptrend (50DMA > 200DMA)   |                |
+| APOLLOHOSP | Healthcare        |  9094    |  11.76 |  22.82 |         10.18 |    63.46 | Uptrend (50DMA > 200DMA)   |                |
+| KOTAKBANK  | Financials        |   511.55 |  16.26 |  22.08 |         25.69 |    67.79 | Uptrend (50DMA > 200DMA)   | Golden cross   |
+| TITAN      | Consumer          |  4715    |   8.69 |  21.22 |          4.75 |    51.53 | Uptrend (50DMA > 200DMA)   |                |
+| SBIN       | Financials        |  1164.5  |  21.71 |  20.78 |         12.29 |    72.12 | Downtrend (50DMA < 200DMA) | Death cross    |
+| BAJAJ-AUTO | Auto              | 10550    |   0.62 |  19.14 |          1.84 |    46.52 | Uptrend (50DMA > 200DMA)   |                |
+| GRASIM     | Materials         |  3239    |  11.69 |  18.21 |          7.65 |    62.56 | Uptrend (50DMA > 200DMA)   |                |
+| HINDALCO   | Metals & Mining   |   927.3  |   3.75 |  16.55 |         -4.99 |    51.49 | Downtrend (50DMA < 200DMA) | Death cross    |
+| SHRIRAMFIN | Financials        |   939.4  |  13.72 |  15.19 |         -5.07 |    47.89 | Downtrend (50DMA < 200DMA) | Death cross    |
+| JSWSTEEL   | Metals & Mining   |  1332.4  |   7.35 |  14.53 |          6.21 |    57.43 | Uptrend (50DMA > 200DMA)   |                |
+| EICHERMOT  | Auto              |  8070    |  10.55 |  14.44 |          9.04 |    61.46 | Uptrend (50DMA > 200DMA)   | Golden cross   |
+| SUNPHARMA  | Healthcare        |  1970    |  12.09 |  11.85 |          7.9  |    70.31 | Downtrend (50DMA < 200DMA) | Death cross    |
+| ULTRACEMCO | Materials         | 12817    |  15.43 |  11.28 |         11.6  |    66.05 | Downtrend (50DMA < 200DMA) | Death cross    |
+| DRREDDY    | Healthcare        |  1366.9  |   2.36 |  10.17 |          8.66 |    55.65 | Uptrend (50DMA > 200DMA)   | Golden cross   |
+| COALINDIA  | Energy            |   390.95 |   2.3  |   9.83 |         -5.32 |    47.12 | Downtrend (50DMA < 200DMA) |                |
+| AXISBANK   | Financials        |  1391    |  14.02 |   8.32 |          8.16 |    60.69 | Downtrend (50DMA < 200DMA) |                |
+| ADANIENT   | Metals & Mining   |  2639.1  |   6.42 |   7.94 |         -0.81 |    44.77 | Uptrend (50DMA > 200DMA)   |                |
+| BAJFINANCE | Financials        |  1097.45 |  19.65 |   7.35 |         11.67 |    57.37 | Uptrend (50DMA > 200DMA)   |                |
+| NTPC       | Energy            |   335.35 |  11.46 |   5.57 |         -3.5  |    65.23 | Downtrend (50DMA < 200DMA) |                |
+| LT         | Capital Goods     |  4200    |  10.49 |   5.04 |          6.61 |    64.26 | Downtrend (50DMA < 200DMA) | Death cross    |
+| NESTLEIND  | FMCG              |  1323.8  |  13.34 |   4.55 |         -2.35 |    56.06 | Downtrend (50DMA < 200DMA) | Death cross    |
+| POWERGRID  | Energy            |   279.75 |  12.57 |   3.72 |          0.29 |    69.44 | Downtrend (50DMA < 200DMA) |                |
+| BHARTIARTL | Telecom           |  2146.3  |  10.17 |   0.7  |         13.83 |    62.91 | Uptrend (50DMA > 200DMA)   | Golden cross   |
+| TATASTEEL  | Metals & Mining   |   165.75 |  -2.08 |  -1.91 |        -13.22 |    38.95 | Downtrend (50DMA < 200DMA) |                |
+| BEL        | Capital Goods     |   410.65 |  13.02 |  -2.37 |         -0.49 |    63.98 | Downtrend (50DMA < 200DMA) |                |
+| INDIGO     | Services          |  5644.1  |  20.34 |  -2.44 |         16.07 |    63.84 | Uptrend (50DMA > 200DMA)   |                |
+| CIPLA      | Healthcare        |  1455.3  |   6.57 |  -3.94 |          6.73 |    66.44 | Uptrend (50DMA > 200DMA)   |                |
+| ONGC       | Energy            |   223.4  |   2.84 |  -4.16 |         -8.46 |    50.9  | Downtrend (50DMA < 200DMA) |                |
+| TATACONSUM | FMCG              |  1112.2  |  11.2  |  -4.45 |          2.43 |    54.8  | Downtrend (50DMA < 200DMA) |                |
+| M&M        | Auto              |  3500    |  21.96 |  -4.84 |         10.61 |    66.76 | Downtrend (50DMA < 200DMA) |                |
+| SBILIFE    | Financials        |  1887    |  13.22 |  -6.78 |          3.43 |    68.94 | Downtrend (50DMA < 200DMA) |                |
+| HCLTECH    | IT                |  1434.8  |   2.45 |  -8.77 |         12.55 |    59.48 | Uptrend (50DMA > 200DMA)   | Golden cross   |
+| MAXHEALTH  | Healthcare        |  1060.5  |  24.54 |  -9.11 |          4.75 |    68.61 | Downtrend (50DMA < 200DMA) | Death cross    |
+| HINDUNILVR | FMCG              |  2146.7  |  19.34 |  -9.85 |          3.18 |    69.94 | Downtrend (50DMA < 200DMA) |                |
+| ASIANPAINT | Consumer          |  2546.1  |  11.71 |  -9.98 |          2.03 |    55.1  | Downtrend (50DMA < 200DMA) | Death cross    |
+| BAJAJFINSV | Financials        |  1884.1  |  14.02 | -10.02 |          2.26 |    57.98 | Downtrend (50DMA < 200DMA) | Death cross    |
+| RELIANCE   | Energy            |  1383.4  |  19.46 | -10.28 |          4.86 |    67.59 | Downtrend (50DMA < 200DMA) |                |
+| MARUTI     | Auto              | 13880    |  19.87 | -11.28 |          5.53 |    67.97 | Downtrend (50DMA < 200DMA) |                |
+| HDFCBANK   | Financials        |   874.3  |  27.58 | -11.9  |         13.31 |    73.65 | Downtrend (50DMA < 200DMA) |                |
+| TCS        | IT                |  2600.2  |   5.7  | -13.75 |         11.31 |    64.42 | Downtrend (50DMA < 200DMA) |                |
+| WIPRO      | IT                |   193.56 |   4.91 | -18.45 |          3.48 |    56.58 | Downtrend (50DMA < 200DMA) |                |
+| INFY       | IT                |  1184.4  |   7.87 | -19.44 |          4.49 |    60.62 | Downtrend (50DMA < 200DMA) |                |
+| ITC        | FMCG              |   310.55 |  19.67 | -19.67 |          8.77 |    73.77 | Downtrend (50DMA < 200DMA) |                |
+| HDFCLIFE   | Financials        |   599.55 |  16.62 | -21.06 |          2.43 |    61.35 | Downtrend (50DMA < 200DMA) |                |
+| TRENT      | Consumer          |  3309    |  13.56 | -24.49 |         16.61 |    66.67 | Uptrend (50DMA > 200DMA)   | Golden cross   |
+| TMPV       | Auto              |   260.85 |  -1.04 | -26.9  |        -20.53 |    41.62 | Downtrend (50DMA < 200DMA) |                |
+| JIOFIN     | Financials        |   224.55 |   9.46 | -27.01 |         -5.21 |    52.31 | Downtrend (50DMA < 200DMA) |                |
 
 ![Sectors](chart_sectors.png)
 

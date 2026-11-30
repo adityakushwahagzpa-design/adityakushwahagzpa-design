@@ -2,50 +2,50 @@
   "data": "SAMPLE portfolio (illustrative transactions) valued with real NSE prices from Yahoo Finance",
   "period": [
     "2024-01-15",
-    "2026-11-23"
+    "2026-11-30"
   ],
   "transactions": 145,
   "net_invested_inr": 1110000,
-  "current_value_inr": 1230522,
-  "gain_inr": 120522,
-  "nifty_equivalent_value_inr": 1209128,
-  "xirr_%": 5.3,
-  "nifty_xirr_same_cash_flows_%": 4.39,
-  "twr_total_%": 21.21,
-  "nifty_total_return_%": 14.72,
+  "current_value_inr": 1274923,
+  "gain_inr": 164923,
+  "nifty_equivalent_value_inr": 1247329,
+  "xirr_%": 7.09,
+  "nifty_xirr_same_cash_flows_%": 5.95,
+  "twr_total_%": 25.59,
+  "nifty_total_return_%": 18.34,
   "portfolio": {
-    "annualised_return_%": 7.129,
-    "volatility_%": 13.449,
-    "sharpe": 0.047,
-    "sortino": 0.062,
+    "annualised_return_%": 8.447,
+    "volatility_%": 13.472,
+    "sharpe": 0.145,
+    "sortino": 0.193,
     "max_drawdown_%": -18.11,
     "best_day_%": 3.541,
     "worst_day_%": -4.587,
-    "beta": 0.819,
-    "alpha_%": 1.827,
-    "tracking_error_%": 7.806,
-    "information_ratio": 0.268,
+    "beta": 0.816,
+    "alpha_%": 2.21,
+    "tracking_error_%": 7.84,
+    "information_ratio": 0.29,
     "correlation_with_nifty": 0.835
   },
   "nifty": {
-    "annualised_return_%": 5.038,
-    "volatility_%": 13.714,
-    "sharpe": -0.107,
-    "sortino": -0.149,
+    "annualised_return_%": 6.177,
+    "volatility_%": 13.792,
+    "sharpe": -0.023,
+    "sortino": -0.033,
     "max_drawdown_%": -15.767,
     "best_day_%": 3.818,
     "worst_day_%": -5.929
   },
   "diversification": {
     "holdings": 10,
-    "effective_holdings": 5.8,
-    "diversification_ratio": 1.66,
-    "portfolio_volatility_1y_%": 16.27,
-    "avg_pairwise_correlation": 0.21,
+    "effective_holdings": 5.88,
+    "diversification_ratio": 1.67,
+    "portfolio_volatility_1y_%": 16.29,
+    "avg_pairwise_correlation": 0.22,
     "lowest_correlation_pair": [
       "GOLDBEES",
       "SUNPHARMA",
-      -0.02
+      -0.04
     ],
     "highest_correlation_pair": [
       "INFY",
@@ -53,13 +53,13 @@
       0.78
     ],
     "sector_weights_%": {
-      "Financials": 26.8,
-      "Gold": 26.1,
-      "Capital Goods": 19.9,
-      "IT": 14.3,
-      "Energy": 4.8,
-      "Healthcare": 4.7,
-      "Telecom": 2.3,
+      "Financials": 27.6,
+      "Gold": 25.1,
+      "Capital Goods": 19.7,
+      "IT": 14.8,
+      "Healthcare": 4.8,
+      "Energy": 4.7,
+      "Telecom": 2.2,
       "FMCG": 1.1
     }
   },
@@ -73,8 +73,8 @@
       "nifty_%": 10.51
     },
     "2026": {
-      "portfolio_%": -8.1,
-      "nifty_%": -2.98
+      "portfolio_%": -4.78,
+      "nifty_%": 0.08
     }
   },
   "risk_free_rate_assumed_%": 6.5
