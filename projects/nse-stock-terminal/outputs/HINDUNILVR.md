@@ -1,16 +1,16 @@
 # Hindustan Unilever Limited (HINDUNILVR)
 
-**Sector:** Consumer Defensive  |  **Industry:** Household & Personal Products  |  **Generated:** 23 Nov 2026
+**Sector:** Consumer Defensive  |  **Industry:** Household & Personal Products  |  **Generated:** 30 Nov 2026
 
 | Metric | Value | Metric | Value |
 |:--|--:|:--|--:|
-| Price | ₹2,019.10 | 1Y Return | -15.1% |
+| Price | ₹2,146.70 | 1Y Return | -11.2% |
 | 52W High | ₹2,429.81 | 52W Low | ₹1,797.65 |
-| Market Cap | ₹474,406 cr | Beta | 0.31 |
-| P/E | 44.83x | P/B | 9.72x |
-| EV/EBITDA | 31.46x | ROE | 21.6% |
+| Market Cap | ₹504,387 cr | Beta | 0.31 |
+| P/E | 47.66x | P/B | 10.33x |
+| EV/EBITDA | 32.47x | ROE | 21.6% |
 | Net Margin | 22.0% | Debt/Equity | 0.03x |
-| Dividend Yield | 2.0% | Below 52W High | -16.9% |
+| Dividend Yield | 1.9% | Below 52W High | -11.7% |
 
 ## Revenue and Profit
 

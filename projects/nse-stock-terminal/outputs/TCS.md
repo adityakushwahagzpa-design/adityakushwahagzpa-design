@@ -1,16 +1,16 @@
 # Tata Consultancy Services Limited (TCS)
 
-**Sector:** Technology  |  **Industry:** Information Technology Services  |  **Generated:** 23 Nov 2026
+**Sector:** Technology  |  **Industry:** Information Technology Services  |  **Generated:** 30 Nov 2026
 
 | Metric | Value | Metric | Value |
 |:--|--:|:--|--:|
-| Price | ₹2,460.00 | 1Y Return | -18.3% |
+| Price | ₹2,600.20 | 1Y Return | -13.4% |
 | 52W High | ₹3,187.34 | 52W Low | ₹1,961.36 |
-| Market Cap | ₹890,050 cr | Beta | 0.07 |
-| P/E | 17.24x | P/B | 7.48x |
-| EV/EBITDA | 11.28x | ROE | 45.6% |
+| Market Cap | ₹940,775 cr | Beta | 0.07 |
+| P/E | 18.23x | P/B | 7.91x |
+| EV/EBITDA | 12.25x | ROE | 45.6% |
 | Net Margin | 18.2% | Debt/Equity | 0.10x |
-| Dividend Yield | 2.0% | Below 52W High | -22.8% |
+| Dividend Yield | 1.8% | Below 52W High | -18.4% |
 
 ## Revenue and Profit
 

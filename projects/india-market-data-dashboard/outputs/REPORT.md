@@ -1,28 +1,28 @@
 # Market Dashboard Report
 
-Data as of **23 Nov 2026** (daily closing prices, Yahoo Finance). Generated 23 Nov 2026.
+Data as of **30 Nov 2026** (daily closing prices, Yahoo Finance). Generated 30 Nov 2026.
 
 ## Key Observations
 
-- **Best 1-year performer:** Brent Crude (USD) at +40.8%.
-- **Weakest 1-year performer:** Bitcoin (USD) at -29.5%.
-- **Lowest volatility:** USD / INR (6.3% annualised); **highest:** Brent Crude (USD) (47.1%).
-- **Weakest link between two assets:** Nifty BeES ETF and USD / INR (correlation -0.26), the strongest diversification pair in the set.
+- **Best 1-year performer:** Brent Crude (USD) at +41.1%.
+- **Weakest 1-year performer:** Bitcoin (USD) at -34.8%.
+- **Lowest volatility:** USD / INR (6.3% annualised); **highest:** Brent Crude (USD) (47.5%).
+- **Weakest link between two assets:** Brent Crude (USD) and Nifty Bank (correlation -0.27), the strongest diversification pair in the set.
 
 ## Summary Table
 
 | Asset             | Group        |   Last Price |   1M % |   3M % |   6M % |   1Y % |   Volatility 1Y % |   Max Drawdown 1Y % |
 |:------------------|:-------------|-------------:|-------:|-------:|-------:|-------:|------------------:|--------------------:|
-| Bitcoin (USD)     | Crypto       |     61180.2  | -24.27 | -22.52 | -20.83 | -29.52 |             36.97 |              -39.59 |
-| Brent Crude (USD) | Commodity    |        88.1  | -24.52 |  -4.42 | -14.91 |  40.82 |             47.14 |              -39.53 |
-| Gold (USD/oz)     | Commodity    |      3629.4  |  -9.44 | -22.74 | -19.76 | -11.03 |             23.85 |              -33.9  |
-| Gold BeES ETF     | ETF          |       103.05 | -11.09 | -22.53 | -21.04 |   1.03 |             26.44 |              -30.25 |
-| USD / INR         | Currency     |        92.73 |  -2.09 |  -3.1  |  -3.12 |   4.55 |              6.32 |               -4.28 |
-| Nifty BeES ETF    | ETF          |       289.43 |  12.52 |   4.92 |   6.41 |  -1.66 |             11.24 |              -14.82 |
-| Sensex            | Equity Index |     82436    |  12.73 |   6.55 |   7.78 |  -3.28 |             12.19 |              -16.52 |
-| Nifty IT          | Equity Index |     31850.8  |  -0.45 |   4.1  |   9.91 | -13.65 |             21.76 |              -34.74 |
-| Nifty Bank        | Equity Index |     62585.3  |  15.29 |   8.79 |  13.19 |   6.32 |             15.08 |              -18.32 |
-| Nifty 50          | Equity Index |     25349.7  |  12.17 |   4.67 |   5.48 |  -2.76 |             11.92 |              -15.56 |
+| Bitcoin (USD)     | Crypto       |     58949.1  | -23.87 | -24.95 | -17.35 | -34.79 |             36.91 |              -39.59 |
+| Brent Crude (USD) | Commodity    |        89.18 | -24.19 |  -1.45 |  -6.11 |  41.11 |             47.47 |              -39.53 |
+| Gold (USD/oz)     | Commodity    |      3643.1  |  -6.56 | -18.71 | -19.16 | -14.38 |             24.03 |              -33.9  |
+| Gold BeES ETF     | ETF          |       102.42 | -11.12 | -19.56 | -19.66 |  -2.1  |             26.66 |              -31.68 |
+| USD / INR         | Currency     |        92.32 |  -2.98 |  -3.21 |  -2.82 |   3.31 |              6.27 |               -4.79 |
+| Nifty BeES ETF    | ETF          |       296.04 |  12.61 |   7.7  |  11.49 |  -0.15 |             11.38 |              -14.82 |
+| Sensex            | Equity Index |     85021    |  14.18 |  10.48 |  14.48 |  -0.8  |             12.39 |              -16.52 |
+| Nifty IT          | Equity Index |     33443.7  |   2.57 |   7.22 |  12.02 | -10.59 |             22.07 |              -34.74 |
+| Nifty Bank        | Equity Index |     64787.2  |  18.47 |  11.65 |  20.77 |   8.43 |             15.3  |              -18.32 |
+| Nifty 50          | Equity Index |     26150.5  |  13.44 |   8.6  |  11.84 |  -0.2  |             12.13 |              -15.56 |
 
 ## Charts
 

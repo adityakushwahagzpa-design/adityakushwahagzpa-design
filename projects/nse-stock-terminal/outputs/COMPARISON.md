@@ -1,16 +1,16 @@
 # Watchlist Comparison
 
-Generated 23 Nov 2026. Click a symbol for its full snapshot.
+Generated 30 Nov 2026. Click a symbol for its full snapshot.
 
 | Symbol                      | Company                           | Sector             |   Price |   1Y Return % |   Market Cap (₹ cr) |   P/E |   P/B |   ROE % |   Net Margin % | Debt/Equity   |   Dividend Yield % |
 |:----------------------------|:----------------------------------|:-------------------|--------:|--------------:|--------------------:|------:|------:|--------:|---------------:|:--------------|-------------------:|
-| [RELIANCE](RELIANCE.md)     | Reliance Industries Limited       | Energy             |  1351   |        -11.63 |           1,828,237 | 22.26 |  1.94 |    8.76 |           6.85 | 0.44          |               0.44 |
-| [TCS](TCS.md)               | Tata Consultancy Services Limited | Technology         |  2460   |        -18.31 |             890,050 | 17.24 |  7.48 |   45.57 |          18.22 | 0.1           |               1.95 |
-| [INFY](INFY.md)             | Infosys Limited                   | Technology         |  1103.4 |        -25.51 |             446,919 | 14.69 |  4.59 |   29.95 |          16.22 | 0.09          |               4.71 |
-| [HDFCBANK](HDFCBANK.md)     | HDFC Bank Limited                 | Financial Services |   817.8 |        -16.8  |           1,262,168 | 17.88 |  2.07 |   11    |          26.53 | n/a           |               1.59 |
-| [ICICIBANK](ICICIBANK.md)   | ICICI Bank Limited                | Financial Services |  1585.5 |         16.84 |           1,139,116 | 19.47 |  2.91 |   16.49 |          27.84 | n/a           |               0.76 |
-| [ITC](ITC.md)               | ITC Limited                       | Consumer Defensive |   301   |        -21.77 |             377,234 | 19.97 |  5.29 |   26.79 |          24.44 | 0.01          |               5.32 |
-| [HINDUNILVR](HINDUNILVR.md) | Hindustan Unilever Limited        | Consumer Defensive |  2019.1 |        -15.07 |             474,406 | 44.83 |  9.72 |   21.56 |          22.03 | 0.03          |               2.03 |
-| [LT](LT.md)                 | Larsen & Toubro Limited           | Industrials        |  4099.9 |          3.16 |             564,100 | 31.58 |  4.99 |   17.88 |           5.79 | 1.05          |               0.93 |
+| [RELIANCE](RELIANCE.md)     | Reliance Industries Limited       | Energy             | 1383.4  |        -11.26 |           1,872,082 | 22.8  |  1.98 |    8.76 |           6.85 | 0.44          |               0.43 |
+| [TCS](TCS.md)               | Tata Consultancy Services Limited | Technology         | 2600.2  |        -13.44 |             940,775 | 18.23 |  7.91 |   45.57 |          18.22 | 0.1           |               1.85 |
+| [INFY](INFY.md)             | Infosys Limited                   | Technology         | 1184.4  |        -20.86 |             479,727 | 15.77 |  4.92 |   29.95 |          16.22 | 0.09          |               4.39 |
+| [HDFCBANK](HDFCBANK.md)     | HDFC Bank Limited                 | Financial Services |  874.3  |        -11.31 |           1,349,369 | 19.11 |  2.21 |   11    |          26.53 | n/a           |               1.49 |
+| [ICICIBANK](ICICIBANK.md)   | ICICI Bank Limited                | Financial Services | 1685.1  |         22.24 |           1,210,834 | 20.69 |  3.1  |   16.49 |          27.84 | n/a           |               0.71 |
+| [ITC](ITC.md)               | ITC Limited                       | Consumer Defensive |  310.55 |        -19.43 |             389,203 | 20.61 |  5.46 |   26.79 |          24.44 | 0.01          |               5.15 |
+| [HINDUNILVR](HINDUNILVR.md) | Hindustan Unilever Limited        | Consumer Defensive | 2146.7  |        -11.17 |             504,387 | 47.66 | 10.33 |   21.56 |          22.03 | 0.03          |               1.91 |
+| [LT](LT.md)                 | Larsen & Toubro Limited           | Industrials        | 4200    |          4.12 |             577,873 | 32.35 |  5.11 |   17.88 |           5.79 | 1.05          |               0.9  |
 
 _Data: Yahoo Finance. For learning purposes only, not investment advice._
