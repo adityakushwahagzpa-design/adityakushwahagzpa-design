@@ -14,21 +14,21 @@
 
 ## About
 
-MBA (Finance) from **Christ University, Bengaluru (2025)** and B.Com from the **University of Lucknow**, focused on **fund services**: the daily work of pricing a fund, striking its NAV, matching trades, tracking settlements and corporate actions, and reconciling the books against brokers and custodians. My portfolio rebuilds that work end to end, with every break explained and logged. Each project comes with its Excel workbook or code, a report and a README on the method and findings.
+MBA (Finance) from **Christ University, Bengaluru (2024 – 2026)** and B.Com from the **University of Lucknow**, focused on **fund services**: the daily work of pricing a fund, striking its NAV, matching trades, tracking settlements and corporate actions, and reconciling the books against brokers and custodians. My portfolio rebuilds that work end to end, with every break explained and logged. Each project comes with its Excel workbook or code, a report and a README on the method and findings.
 
 **Open to:** KYC / AML · Fund Accounting & Fund Services · Investment Operations · Reconciliations · Finance Operations &nbsp;|&nbsp; **Based in:** Bengaluru · available to join immediately &nbsp;|&nbsp; **Currently learning:** advanced Power BI data modelling
 
 | Role | Organisation | Period |
 |:--|:--|:--|
-| Summer Intern — Finance (Cost Analysis and Tendering Process) | NTPC Ltd., Noida | Apr 2024 – Jun 2024 |
-| Summer Intern — Operations | NTPC Ltd., Rihand Nagar | Mar 2023 – May 2023 |
+| Summer Intern — Finance (Cost Analysis and Tendering Process) | NTPC Ltd., Noida | Apr 2025 – Jun 2025 |
+| Summer Intern — Operations | NTPC Ltd., Rihand Nagar | Mar 2024 – May 2024 |
 | Head, Arthashastra — the Finance Club | Christ University, Bengaluru | 2024 – 2025 |
 
 <details>
 <summary><b>Experience details</b></summary>
 <br/>
 ### Summer Intern — Finance · NTPC Ltd.
-**Noida (EOC)** &nbsp;|&nbsp; *Apr 2024 – Jun 2024*
+**Noida (EOC)** &nbsp;|&nbsp; *Apr 2025 – Jun 2025*
 
 Project: Cost Analysis and Tendering Process. Financial and quotation review for procurement under the tendering process.
 
@@ -40,7 +40,7 @@ Project: Cost Analysis and Tendering Process. Financial and quotation review for
 ![](https://img.shields.io/badge/-Cost%20Analysis-701A3D?style=flat-square) ![](https://img.shields.io/badge/-Tendering-5A1530?style=flat-square) ![](https://img.shields.io/badge/-Vendor%20Evaluation-451126?style=flat-square) ![](https://img.shields.io/badge/-Internal%20Controls-8C3B5E?style=flat-square)
 
 ### Summer Intern — Operations · NTPC Ltd.
-**Rihand Nagar** &nbsp;|&nbsp; *Mar 2023 – May 2023*
+**Rihand Nagar** &nbsp;|&nbsp; *Mar 2024 – May 2024*
 
 Operational record-keeping within a 5-member team across an 8-week placement.
 
