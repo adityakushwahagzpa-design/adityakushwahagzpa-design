@@ -1,7 +1,7 @@
 {
-  "as_of": "30 Nov 2026",
-  "spot": 26150.55,
-  "strike": 26150,
+  "as_of": "07 Dec 2026",
+  "spot": 25921.2,
+  "strike": 25900,
   "days_to_expiry": 30,
   "historical_vol_1y_pct": 14.69,
   "assumptions": {
@@ -9,32 +9,32 @@
     "dividend_yield_pct": 1.2
   },
   "call": {
-    "price": 497.2462,
-    "delta": 0.5492,
+    "price": 504.1417,
+    "delta": 0.5567,
     "gamma": 0.0004,
-    "vega_per_1pct": 29.6472,
-    "theta_per_day": -9.2536,
-    "rho_per_1pct": 11.3956
+    "vega_per_1pct": 29.3126,
+    "theta_per_day": -9.1841,
+    "rho_per_1pct": 11.4453
   },
   "put": {
-    "price": 383.142,
-    "delta": -0.4498,
+    "price": 370.4951,
+    "delta": -0.4424,
     "gamma": 0.0004,
-    "vega_per_1pct": 29.6472,
-    "theta_per_day": -5.4805,
-    "rho_per_1pct": -9.983
+    "vega_per_1pct": 29.3126,
+    "theta_per_day": -5.4477,
+    "rho_per_1pct": -9.729
   },
   "put_call_parity_gap": 0.0,
-  "binomial_1000_steps": 497.143,
-  "binomial_error_1000": -0.1032,
-  "monte_carlo": 496.5261,
-  "monte_carlo_ci95": 1.9276,
-  "implied_vol_recovered_pct": 14.6862,
+  "binomial_1000_steps": 504.2161,
+  "binomial_error_1000": 0.0744,
+  "monte_carlo": 503.4263,
+  "monte_carlo_ci95": 1.9306,
+  "implied_vol_recovered_pct": 14.6941,
   "returns_used_for_normality": 492,
-  "skewness": 0.107,
-  "excess_kurtosis": 2.068,
-  "jarque_bera": 88.6,
-  "jarque_bera_p": 5.685484223704929e-20,
+  "skewness": 0.115,
+  "excess_kurtosis": 2.046,
+  "jarque_bera": 86.9,
+  "jarque_bera_p": 1.332229437810855e-19,
   "days_beyond_3_sd": 5,
   "expected_if_normal": 1.3
 }

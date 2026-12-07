@@ -1,50 +1,50 @@
 {
-  "period": "30 Nov 2021 to 30 Nov 2026",
+  "period": "07 Dec 2021 to 07 Dec 2026",
   "stocks": 10,
   "risk_free_assumption_pct": 6.5,
   "average_stock_volatility_pct": 22.33,
-  "equal_weight_volatility_pct": 13.11,
+  "equal_weight_volatility_pct": 13.08,
   "min_variance": {
-    "return_pct": 10.71,
-    "volatility_pct": 12.35,
-    "sharpe": 0.34
+    "return_pct": 10.59,
+    "volatility_pct": 12.31,
+    "sharpe": 0.33
   },
   "max_sharpe": {
-    "return_pct": 21.33,
-    "volatility_pct": 15.53,
-    "sharpe": 0.95
+    "return_pct": 21.19,
+    "volatility_pct": 15.63,
+    "sharpe": 0.94
   },
   "equal_weight": {
-    "return_pct": 9.07,
-    "volatility_pct": 13.11,
-    "sharpe": 0.2
+    "return_pct": 8.91,
+    "volatility_pct": 13.08,
+    "sharpe": 0.18
   },
   "max_sharpe_top_holdings": {
-    "Bharti Airtel": 43.9,
-    "Sun Pharma": 43.2,
-    "L&T": 12.6
+    "Bharti Airtel": 45.8,
+    "Sun Pharma": 43.3,
+    "L&T": 10.9
   },
   "stocks_with_zero_weight_in_max_sharpe": 7,
-  "out_of_sample_from": "20 Nov 2025",
+  "out_of_sample_from": "27 Nov 2025",
   "out_of_sample": {
     "Minimum variance": {
-      "return_pct": -6.02,
-      "volatility_pct": 14.21,
-      "max_drawdown_pct": -22.57
+      "return_pct": -7.01,
+      "volatility_pct": 14.36,
+      "max_drawdown_pct": -22.51
     },
     "Maximum Sharpe": {
-      "return_pct": -1.2,
-      "volatility_pct": 14.81,
-      "max_drawdown_pct": -16.99
+      "return_pct": -4.0,
+      "volatility_pct": 15.06,
+      "max_drawdown_pct": -16.68
     },
     "Equal weight": {
-      "return_pct": -6.06,
-      "volatility_pct": 14.57,
+      "return_pct": -7.43,
+      "volatility_pct": 14.71,
       "max_drawdown_pct": -23.33
     },
     "Nifty 50": {
-      "return_pct": 0.38,
-      "volatility_pct": 14.69,
+      "return_pct": -1.08,
+      "volatility_pct": 14.7,
       "max_drawdown_pct": -15.56
     }
   }

@@ -6,7 +6,7 @@
     "gamma_loss": 0.69,
     "fd_rate_pct": 6.5
   },
-  "data": "Nifty 50 month-end closes, Sep 2007 to Nov 2026 (price index, dividends excluded)",
+  "data": "Nifty 50 month-end closes, Sep 2007 to Dec 2026 (price index, dividends excluded)",
   "gambles": [
     {
       "Gamble": "50% win \u20b91,000, else nothing",
@@ -45,8 +45,8 @@
       "Accept vs \u20b90?": "No"
     }
   ],
-  "loss_share_1m_pct": 43.9,
-  "loss_share_12m_pct": 24.7,
+  "loss_share_1m_pct": 44.2,
+  "loss_share_12m_pct": 25.0,
   "loss_share_60m_pct": 1.2,
   "horizon_where_nifty_beats_fd_months": 18
 }
