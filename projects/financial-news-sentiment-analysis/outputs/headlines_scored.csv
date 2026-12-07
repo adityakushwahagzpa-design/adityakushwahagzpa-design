@@ -1,350 +1,645 @@
 Symbol,Date,Headline,Source,Sentiment,Label
-ADANIENT,2026-09-09,Adani Enterprises Share Price Jumps 6% as Nifty’s 2026 Top Performer Gains,Kotak Neo,0.8176,Positive
+ADANIENT,2026-09-08,"Adani Enterprises stock surges 6%: Airport arm to raise ₹9,825 crore from Alpha Wave, Premji Invest, Temasek",Upstox,0.5423,Positive
+ADANIENT,2026-09-08,"Adani Enterprises, Adani Power, Adani Ports: Adani Group stocks gain after Adani Airport’s ₹9,825 crore fundraise",Upstox,0.3612,Positive
 ADANIENT,2026-09-09,Adani Enterprises shares jump as airport unit enters into $1 billion fundraising deal,CNBC,0.6369,Positive
+ADANIENT,2026-09-09,Adani Enterprises Share Price Jumps 6% as Nifty’s 2026 Top Performer Gains,Kotak Neo,0.8176,Positive
+ADANIENT,2026-09-09,Adani Enterprises: Nifty's 2026 winner jumps 6% on airport biz stake sale,Business Standard,0.7783,Positive
+ADANIENT,2026-09-09,"Adani Enterprises stock jumps 4% as BlackRock, Temasek, Premji Invest sign up for Adani Airports stake",Moneycontrol.com,0.4588,Positive
+ADANIENT,2026-09-09,"Adani Enterprises shares rise after airport arm to raise $1 billion from BlackRock, Temasek",CNBC TV18,0.5267,Positive
+ADANIENT,2026-09-09,Adani Enterprises Shares Jump on $1 Billion Airport Investment,Rediff MoneyWiz,0.6369,Positive
+ADANIENT,2026-09-21,Why Adani Group Stocks are falling today?,India Infoline,-0.1531,Negative
+ADANIENT,2026-09-22,"Adani Enterprises, Adani Green: Most Adani stocks trade higher after SEBI settles ₹1.5 crore case; key details",Upstox,0.0,Neutral
+ADANIENT,2026-09-22,"Stocks to watch, Sept 23: Adani Group stocks, oil-sensitives, Aditya Infotech, Vedanta, NMDC, GMDC",Upstox,0.0,Neutral
 ADANIENT,2026-09-24,"Adani Enterprises shares rise after ₹2,498 crore block deal; what investors should know",Upstox,0.128,Positive
-ADANIENT,2026-09-28,"Adani Enterprises shares drop 3% after Adani group entities swap 86 lakh shares for ₹2,498 crore / Is it a stock to buy?",Livemint,-0.1779,Negative
+ADANIENT,2026-09-25,"Adani group entities swap 86 lakh shares of Adani Enterprises in ₹2,498 cr block deal",CNBC TV18,-0.5106,Negative
+ADANIENT,2026-09-28,"Adani Enterprises Shares Fall Over 2% After ₹2,498 Crore Bulk Deal",Kotak Neo,-0.0772,Negative
+ADANIENT,2026-09-28,"Adani Enterprises shares drop 2% after Adani group entities swap 86 lakh shares for Rs.2,498 crore / Is it a stock to buy?",TradingView,-0.1779,Negative
+ADANIENT,2026-09-28,"Adani Enterprises, Adani Power, Adani Ports: Why four Adani Group stocks are in focus today",Upstox,0.0,Neutral
+ADANIENT,2026-09-30,Adani Enterprises promoter stake rises to 71.97% after share purchases,scanx.trade,0.5267,Positive
+ADANIENT,2026-09-30,Adani Enterprises sets Nov 4 deadline for final call money on rights shares,scanx.trade,0.296,Positive
 ADANIENT,2026-10-08,"Adani group stocks under pressure; Enterprises, Green Energy tank up to 7%",Business Standard,-0.0258,Neutral
+ADANIENT,2026-10-08,Adani Enterprises Drops 6% As Adani Stocks Face Fresh Selling,Dalal Street Investment Journal,-0.0516,Negative
+ADANIENT,2026-10-08,Adani Enterprises Gets Highest-Ever Credit Rating; Shares Gain 22% In 2026,Kotak Neo,0.743,Positive
+ADANIENT,2026-10-08,"Adani Enterprises, APSEZ, Adani Green: Why are Adani Group stocks falling on October 8?",Upstox,-0.1531,Negative
+ADANIENT,2026-10-11,Weekly Recap: NSE:ADANIENT share fall and ₹2 lakh crore plan,TradingView,-0.0772,Negative
 ADANIENT,2026-10-13,Adani Enterprises signs MoU with US-based Jabil for data centre hardware JV; shares trade flat,Upstox,0.296,Positive
-ADANIENT,2026-11-27,"ADANIENT Outlook for the Week (November 30, 2026 – December 04, 2026)",Equitypandit,0.0,Neutral
-ADANIENT,2026-11-30,"Adani Enterprises, Adani Total Gas gain up to 3% as Gautam Adani outlines plans for major nuclear...",Moneycontrol.com,0.4173,Positive
-ADANIENT,2026-11-30,"Stock Market Today: Sensex Surges 1188 Points, Nifty Nears 26,000; Infosys and Adani Enterprises Lead Gains",India Infoline,0.8271,Positive
+ADANIENT,2026-10-28,Adani Enterprises Q2 profit drops 55% even as operating earnings surge 62%,Business Standard,0.4588,Positive
+ADANIENT,2026-10-29,"Adani Enterprises Share Price Rises After Q2 Revenue Grows 74%, EBITDA Rises 62%, And Copper Sales Surge",Kotak Neo,0.8442,Positive
+ADANIENT,2026-10-29,"Adani group stocks rally led by Adani Enterprises, Adani Ports post Q2 show",Business Standard,0.4588,Positive
+ADANIENT,2026-10-29,"Adani Enterprises returns to profit as revenue jumps 75%, but shares fall 20%: Can new businesses deliver?",TradingView,0.2617,Positive
+ADANIENT,2026-10-29,"Best Adani stock to buy after Q2 results 2026? Adani Power vs Adani Ports vs Adani Enterprises - Experts' views, targets",TradingView,0.6369,Positive
+ADANIENT,2026-11-12,Adani Enterprises arm inks MoU with Chile's Codelco for mining exploration,CNBC TV18,0.2263,Positive
+ADANIENT,2026-11-16,"Jefferies bullish on Adani Group; initiates coverage with ‘Buy’ ratings on 6 stocks, sees 23% EBITDA...",Moneycontrol.com,0.4588,Positive
+ADANIENT,2026-11-16,Adani Group stocks: Jefferies sees $51 billion capex over FY27–FY29; check how shares are faring on Nov 16,Upstox,0.296,Positive
+ADANIENT,2026-11-17,Adani Enterprises Ltd rises 3.24% in Tuesday's session,Global Banking & Finance Review,0.296,Positive
+ADANIENT,2026-11-19,Adani Enterprises to host in-person investor meet on November 25,scanx.trade,0.0,Neutral
+ADANIENT,2026-11-21,Adani Enterprises Q2 Results FY27: Date and Expectations,Univest,0.0,Neutral
+ADANIENT,2026-11-22,"STOCK OF THE DAY 
+
+Buy Adani Energy Solutions:
+SL 1455 Tgt 1495, 1510, 1525
+Co. entered into an agreement with West Bengal for 1750 MW renewable energy for 25 years
+
+#StockOfTheDay #AdaniGroup #AdaniStocks #RenewableEnergy #StockMarket",Facebook,0.7964,Positive
+ADANIENT,2026-11-23,Adani Enterprises incorporates Nashik Phata Road Ltd for NH-60 flyover,scanx.trade,0.0,Neutral
+ADANIENT,2026-11-24,"Stocks to Watch for November 25: Adani Enterprises, Tata Steel, Hyundai Motor, PhysicsWallah and more",CNBC TV18,0.0,Neutral
+ADANIENT,2026-11-26,"Adani Enterprises and Adani Power Plan Public Bond Issues to Raise at Least ₹2,000 Crore",Kotak Neo,0.0,Neutral
 ADANIENT,2026-11-30,Adani Enterprises appoints Sandeep Singhi as independent director,scanx.trade,0.0,Neutral
-ADANIENT,2026-11-30,Adani Enterprises stock: Adani Group plans INR 2.5 lakh crore nuclear push - ad-hoc-news.de,ad-hoc-news.de,0.0,Neutral
-BHARTIARTL,2026-09-02,"Bharti Airtel Share Price Target 2026: 'Highest ARPU' - Buy for 40% returns, says Axis Securities / Rationale explained",Livemint,0.5267,Positive
-BHARTIARTL,2026-09-07,Bharti Airtel Share Price Prediction for Tomorrow: 8 Sep 2026,Univest,0.296,Positive
+ADANIENT,2026-12-02,GQG Partners trims Adani Enterprises stake to 3.35% after selling 26.74 lakh shares,scanx.trade,0.296,Positive
+ADANIENT,2026-12-02,"Adani Enterprises, Adani Power in red; Adani Ports jumps 2%; check how Adani Group stocks are faring on Dec 2",Upstox,0.4588,Positive
+ADANIENT,2026-12-04,"Adani Enterprises shares can go up to ₹2,850, Kotak says citing airports biz growth",CNBC TV18,0.5859,Positive
+ADANIENT,2026-12-04,"Adani Enterprises NCD Issue to Open on 9 December, Offers Up to 9.25% Effective Yield Across Six Options",Kotak Neo,0.4767,Positive
+ADANIENT,2026-12-04,"Adani Enterprises to launch ₹1,000 crore NCD issue, subscription opens on December 9",CNBC TV18,0.0,Neutral
+ADANIENT,2026-12-04,Compare Adani Enterprises with,Equitymaster,0.0,Neutral
+ADANIENT,2026-12-06,"Adani Enterprises files final prospectus for ₹1,000 crore NCD issue",scanx.trade,0.0,Neutral
+ADANIENT,2026-12-07,"Adani Enterprises NCD Issue Opens on 9 December to Raise ₹1,000 Crore with Yields of up to 9.25%",Kotak Neo,0.0,Neutral
+ADANIENT,2026-12-07,"Adani Enterprises to launch NCD issue to raise up to ₹1,000 crore; what investors need to know",Upstox,0.0,Neutral
+ADANIENT,2026-12-07,"Adani Enterprises Plans Rs 1,000 Cr NCD Issue at Up to 9.25%",Equitypandit,0.0,Neutral
+ADANIENT,2026-12-07,"Adani Enterprises to raise ₹1,000 crore through fourth public bond issue",Business Standard,0.0,Neutral
+ADANIENT,2026-12-07,"Adani Enterprises to launch its 4th public issue of NCDs of ₹1,000 crore, offering up to 9.25% per annum / EquityBulls",Howl.Link,0.0,Neutral
+ADANIENT,2026-12-07,"SENSEX jumps over 140 pts, NIFTY trades above 25,750; ONGC, Dr. Reddy’s, AEL among buzzing stocks",Upstox,0.7531,Positive
+ADANIENT,2026-12-07,"Adani Enterprises to launch 4th Rs 1,000 crore NCD issue, offers up to 9.25 pc per annum",tennews.in,0.0,Neutral
 BHARTIARTL,2026-09-21,"Airtel Shares Drop 3.33% To ₹1,830.20 After Three Sessions Of Gains",Kotak Neo,0.296,Positive
-BHARTIARTL,2026-10-01,Bharti Airtel Prediction for Tomorrow: 1 Oct 2026,Univest,0.0,Neutral
+BHARTIARTL,2026-09-21,"Airtel shares snap 3-day gains to drop over 3%; should you buy, sell or hold?",Moneycontrol.com,0.296,Positive
+BHARTIARTL,2026-09-24,"Bharti Airtel Share Price Today: down 2.18% to Rs 1,791",Univest,0.296,Positive
+BHARTIARTL,2026-09-28,"Airtel closes in on Jio ahead of mega IPO, market-share gap narrows to 1.3 percentage points",The New Indian Express,0.0,Neutral
+BHARTIARTL,2026-09-29,"Bharti Airtel, Vodafone Idea, MTNL: How did telecom stocks perform on Sept 29 after TRAI's data release?",Upstox,0.0,Neutral
+BHARTIARTL,2026-09-30,Bharti Airtel faces ₹11.25 lakh DoT penalties across four circles,scanx.trade,0.0,Neutral
+BHARTIARTL,2026-10-01,Bharti Airtel Prediction for Monday: 5 Oct 2026,Univest,0.0,Neutral
+BHARTIARTL,2026-10-06,Bharti Airtel shares jump after hiking postpaid tariffs by ₹50 across the board - CNBC TV18,LinkedIn,0.6369,Positive
+BHARTIARTL,2026-10-06,"Zee Business. . Stock Of The Day 
+
+Buy Bharti Airtel Futures:
+SL 1790 Tgt 1830, 1845, 1865
+- Stock looking strong ahead of Reliance Jio IPO
+
+Buy Indus Tower Futures:
+SL 384 Tgt 393, 397, 403
+- Telecom stocks looking strong
+
+Sell Titan Futures:
+SL 4615 Tgt 4510, 4460, 4430
+- Jewellery growth much lower than expectation
+
+#StockOfTheDay #BhartiAirtel #Airtel #IndusTowers #Titan",Facebook,0.7906,Positive
+BHARTIARTL,2026-10-07,Bharti Airtel Shares Jump on Rs 50 Postpaid Tariff Hike,Equitypandit,0.6369,Positive
+BHARTIARTL,2026-10-07,Bharti Airtel shares rise up to 2% after telco hikes tariff on postpaid plans,Moneycontrol.com,0.5267,Positive
 BHARTIARTL,2026-10-08,"Bharti Airtel shares rise after postpaid tariff hike, Motilal Oswal retains buy",BusinessLine,0.5267,Positive
 BHARTIARTL,2026-10-08,Where Could Bharti Airtel Share Price Potentially Be in the Next 5 Years?,Equitymaster,0.296,Positive
-BHARTIARTL,2026-10-12,"Bharti Airtel Share Price Prediction for Monday, 12 Oct 2026",Univest,0.296,Positive
+BHARTIARTL,2026-10-09,Airtel Money Shares Open Higher on First Trading Day But $7 Billion Valuation Misses Mark,WSJ,-0.3919,Negative
+BHARTIARTL,2026-10-09,Airtel Money slips below IPO offer price in $7 billion London debut,Reuters,-0.296,Negative
+BHARTIARTL,2026-10-12,Why Nomura prefers Airtel in telecom sector even as Jio gears up to list,Business Standard,0.0,Neutral
 BHARTIARTL,2026-10-15,"Bharti Airtel jumps 4%, sees sharpest intraday gain in 3 months; here's why",Business Standard,0.6705,Positive
+BHARTIARTL,2026-10-15,"Jio Platforms IPO Puts Telecom Stocks In Focus As Bharti Airtel Shares Jump 3%, Vodafone Idea And Reliance Rise",Kotak Neo,0.7506,Positive
+BHARTIARTL,2026-10-22,Jio Platforms vs Bharti Airtel: Which is the Better Telecom Giant?,Equitymaster,0.4404,Positive
+BHARTIARTL,2026-10-23,"Top telecom shares to buy: Bharti Airtel, Vodafone Idea, Indus Towers by Ambit Capital with new stock target price",TradingView,0.4588,Positive
+BHARTIARTL,2026-10-27,"Bharti Airtel share price up 3%; rallies 12% in October, outperforms market",Business Standard,0.6369,Positive
+BHARTIARTL,2026-10-28,Bharti Airtel Stock And 2 Indian Telecom Shares Riding The Jio IPO Shift,Yahoo Finance,0.296,Positive
+BHARTIARTL,2026-10-28,"Bharti Airtel, MCX, Laurus Labs look bullish on charts: Chandan Taparia",Business Standard,0.4588,Positive
+BHARTIARTL,2026-10-28,Bharti Airtel pays ₹2.14 lakh penalty for verification violations,scanx.trade,-0.7506,Negative
+BHARTIARTL,2026-11-03,Bharti Airtel issues second reminder for ₹401.25 call payment,scanx.trade,0.0,Neutral
+BHARTIARTL,2026-11-04,Airtel Q2 results: Revenue and net profit likely to see double-digit growth; key focus on ARPU and subscriber addition,Upstox,0.5574,Positive
+BHARTIARTL,2026-11-04,"Breakout stocks: Chandan Taparia bets on Bharti Airtel, Paytm, Divi's Lab",Business Standard,0.0,Neutral
+BHARTIARTL,2026-11-04,Bharti Airtel seeks shareholder nod for new ESOP scheme of 95 lakh options,scanx.trade,0.0,Neutral
+BHARTIARTL,2026-11-05,"Bharti Airtel Q2 results: Net profit rises 31% to Rs 8,888 cr, misses estimates; ARPU rises to Rs 271",Moneycontrol.com,0.4404,Positive
+BHARTIARTL,2026-11-05,"Top stocks to watch today: Hindalco, Bharti Airtel, LIC, ONGC shares in focus on Friday, 6 Nov / Full list",TradingView,0.4588,Positive
+BHARTIARTL,2026-11-05,"Result Review
+
+Bharti Airtel Futures:
+Strong results as expected
+
+Titan Futures:
+Strong results as expected
+
+#BhartiAirtel #BhartiAirtelFutures #AirtelShare #AirtelStock",Facebook,0.765,Positive
+BHARTIARTL,2026-11-06,"Airtel shares rally 3% after Q2 profit jumps 31%; 4 brokerages bullish on telecom major, check share price...",Moneycontrol.com,0.9284,Positive
+BHARTIARTL,2026-11-06,Airtel Q2 Results: Shares Trading Higher After Net Income Before Exceptional Items Jumps 32.7% As Customer Base And ARPU Increase In FY27,Kotak Neo,0.7769,Positive
+BHARTIARTL,2026-11-06,Bharti Airtel Shares Climb 3% on Higher Q2 Profit,Equitypandit,0.4939,Positive
 BHARTIARTL,2026-11-06,Bharti Airtel gets its highest share price target from CLSA after Q2 results; check upside potential,CNBC TV18,0.296,Positive
-BHARTIARTL,2026-11-09,"Bharti Airtel shares: Rs 20,000 crore m-cap gone amid target revisions by Morgan Stanley, JPMorgan, others",Business Today,0.296,Positive
-BHARTIARTL,2026-11-16,Bharti Airtel Share Price Rise Leaves Focus on Fundamentals,Univest,0.5267,Positive
-BHARTIARTL,2026-11-20,"BHARTIARTL Outlook for the Week (November 30, 2026 – December 04, 2026)",Equitypandit,0.0,Neutral
-HDFCBANK,2026-09-01,HDFC Bank Share Price Hits 52-Week Low After CEO Exit: What Investors Should Know Now,Kotak Neo,0.0258,Neutral
+BHARTIARTL,2026-11-06,"Bharti Airtel reclaims 2nd spot in mcap rankings, overtakes Jio Platforms",Business Standard,0.0,Neutral
+BHARTIARTL,2026-11-09,Bharti Airtel reinstates ₹299 recharge plan three months after withdrawal; Citi explains the implications,CNBC TV18,0.0258,Neutral
+BHARTIARTL,2026-11-11,Bharti Airtel schedules analyst meets in Mumbai and Singapore for Nov 2026,scanx.trade,0.0,Neutral
+BHARTIARTL,2026-11-14,Bharti Airtel Share Price: Telecom Industry Trends and Growth Prospects,tennews.in,0.7184,Positive
+BHARTIARTL,2026-11-16,"Airtel, Voda Idea rally up to 3%; here's why telecom stocks are in demand",Business Standard,0.3612,Positive
+BHARTIARTL,2026-11-16,Bharti Airtel Share Price Prediction for Monday: 16 Nov 2026,Univest,0.296,Positive
+BHARTIARTL,2026-11-16,Bharti Airtel pays ₹13.72 lakh penalty to DoT for verification lapses,scanx.trade,-0.4588,Negative
+BHARTIARTL,2026-11-17,Bharti Airtel Share Price Prediction for Tomorrow (17 Nov 2026): Stock Jumps 2.26% and Holds Above Its Prior Close,Univest,0.6369,Positive
+BHARTIARTL,2026-11-19,India's Most Valuable Brands 2026: Airtel Takes No. 1 Position With 210% Increase in Brand Value Since 2020,Kotak Neo,0.796,Positive
+BHARTIARTL,2026-11-22,Weekly Recap: ARPU and share gains and Amazon Leo partnership talks,TradingView,0.6597,Positive
+BHARTIARTL,2026-11-23,Bharti Airtel Prediction for Tomorrow: 29 Sept 2026,Univest,0.0,Neutral
+BHARTIARTL,2026-11-23,Bharti Airtel Prediction for Tomorrow: 30 Sept 2026,Univest,0.0,Neutral
+BHARTIARTL,2026-11-23,"Bharti Airtel Share Price Prediction for Wednesday, 21 Oct",Univest,0.296,Positive
+BHARTIARTL,2026-11-23,Bharti Airtel Share Price Prediction for Monday: 23 Nov 2026,Univest,0.296,Positive
+BHARTIARTL,2026-11-27,Bharti Airtel pays ₹2.2 lakh penalty to DoT Karnataka over verification norms,scanx.trade,-0.4588,Negative
+BHARTIARTL,2026-11-30,Bharti Airtel Share Price Rise Leaves Focus on Fundamentals,Univest,0.5267,Positive
+BHARTIARTL,2026-12-02,Best Telecom Stock: Vi vs Jio Platforms vs Airtel Compared,Univest,0.6369,Positive
+BHARTIARTL,2026-12-03,Bharti Airtel Share Price Prediction for Tomorrow: Key Levels for 4 Dec 2026,Univest,0.296,Positive
+BHARTIARTL,2026-12-04,Bharti Airtel Share Price Prediction for Monday: Key Levels for 7 Dec 2026,Univest,0.296,Positive
+BHARTIARTL,2026-12-07,Bharti Airtel BHARTIARTL Partly Paid Share Conversion Dec 2026,Kalkine India,0.2315,Positive
+BHARTIARTL,2026-12-07,"Bharti Airtel (NSE:BHARTIARTL) Approves Conversion of 191,481 Partly Paid Shares to Fully Paid Equity",Kalkine Media,0.5606,Positive
+HDFCBANK,2026-09-09,HDFC Bank And HDFC Life Hit 52-Week Lows Amid Growth Concerns,Kotak Neo,0.2023,Positive
+HDFCBANK,2026-09-11,HDFC Bank Stock Falls Despite Winning All 7 Bahrain Court Cases: Why Investors Are Still Selling,NiftyTrader,-0.6458,Negative
+HDFCBANK,2026-09-15,HDFC Bank Share Price Rises 3% as CEO Succession Process Moves to RBI,Kotak Neo,0.6369,Positive
+HDFCBANK,2026-09-15,"India's HDFC Bank gains on CEO recommendations, Street divided on successor choice",Reuters,0.5267,Positive
+HDFCBANK,2026-09-18,HDFC Bank shares gain over 1%: Here's why,BusinessLine,0.5719,Positive
+HDFCBANK,2026-09-21,"HDFC Bank shares rise over 1%, trading at day’s high",BusinessLine,0.5267,Positive
 HDFCBANK,2026-09-22,HDFC Bank Share Price Near 2020 Levels: What Happened to the Stock?,Kotak Neo,0.296,Positive
 HDFCBANK,2026-09-22,Where Will HDFC Bank Share Price be in the Next 5 Years?,Equitymaster,0.296,Positive
-HDFCBANK,2026-10-05,HDFC Bank shares end 2.3% lower after reversing early gains; Anup Bagchi appointment in focus,Moneycontrol.com,0.3612,Positive
+HDFCBANK,2026-10-01,HDFC Bank shares: Will stock finally reward its investors after Anup Bagchi as new MD-CEO?,TradingView,0.7096,Positive
+HDFCBANK,2026-10-05,India's HDFC Bank falls as investors weigh impact of outsider CEO pick,Reuters,-0.3612,Negative
+HDFCBANK,2026-10-05,"HDFC Bank reverses gains, falls 2% after Anup Bagchi's appointment as CEO",Business Standard,0.0,Neutral
 HDFCBANK,2026-10-05,HDFC Bank gets new CEO: Stock down 25% thus far in 2026; what charts say?,Business Standard,0.0,Neutral
+HDFCBANK,2026-10-05,HDFC Bank shares end 2.3% lower after reversing early gains; Anup Bagchi appointment in focus,Moneycontrol.com,0.3612,Positive
+HDFCBANK,2026-10-05,HDFC Bank: Anup Bagchi at helm lifts overhang; brokerages share outlook,Business Standard,0.296,Positive
+HDFCBANK,2026-10-05,"HDFC Bank Appoints Anup Bagchi As CEO; Q2 Advances Up 16.3%, Shares Rise",Kotak Neo,0.5267,Positive
+HDFCBANK,2026-10-05,"HDFC Bank shares flat, Bernstein maintains outperform rating with ₹1,150 target",TradingView,0.6124,Positive
+HDFCBANK,2026-10-05,HDFC Bank Hammered: Shares Fall Again As RBI Rate-Hike Fears Shake Investors,Dalal Street Investment Journal,-0.5859,Negative
+HDFCBANK,2026-10-05,HDFC Bank’s battered valuation offers rerating scope under new CEO Anup Bagchi,bfsi.economictimes.indiatimes.com,0.0,Neutral
+HDFCBANK,2026-10-07,HDFC Bank declines after foreign investors cut 2.43% stake in September quarter; shares down 29% YTD,Upstox,-0.34,Negative
+HDFCBANK,2026-10-07,"HDFC Bank shares dip, falls 4% in October so far",TradingView,-0.0772,Negative
+HDFCBANK,2026-10-07,"HDFC Bank shares in focus after RBI repo rate hike, loan growth at 16%",BusinessLine,0.5859,Positive
+HDFCBANK,2026-10-08,HDFC Bank FII Holding Falls 2.43% In Q2; Shares Down 29% In 2026,Kotak Neo,-0.0772,Negative
+HDFCBANK,2026-10-08,HDFC Bank shares fall nearly 1.5% after FIIs sell 2.4% stake in September quarter,Moneycontrol.com,-0.0772,Negative
 HDFCBANK,2026-10-09,"Will HRITHIK Dance Again? No no, not @iHrithik, who already is a dancer-par-excellence. HRITHIK - the market acronym for HDFC Bank, Reliance Industries, ICICI Bank, TCS, Hindustan Unilever, ITC and Kotak Mahindra Bank! Will these largecap stocks, wit",LinkedIn,-0.3595,Negative
-HDFCBANK,2026-10-12,Why HDFC Bank Stock And Indian Bank Shares Are Back In Focus,Simply Wall St,0.296,Positive
-HDFCBANK,2026-10-12,HDFC Bank Share Price Prediction for Monday: 12 Oct 2026,Univest,0.296,Positive
-HDFCBANK,2026-10-16,HDFC Bank shares dips ahead of Q2 results as selling pressure dominates 70%,BusinessLine,0.0516,Positive
+HDFCBANK,2026-10-13,"Stock Markets Rebound: IT Firms, HDFC Bank Lead Gains",Rediff MoneyWiz,0.3612,Positive
+HDFCBANK,2026-10-19,"HDFC Bank stock falls 2%, among top Nifty losers after Q2 results; brokerages flag margin pressure",Moneycontrol.com,-0.5574,Negative
+HDFCBANK,2026-10-19,HDFC Bank stock: Brokerages stay bullish despite target price cuts after Q2 results; Bernstein sees 58%...,Moneycontrol.com,0.5978,Positive
+HDFCBANK,2026-10-19,"HDFC Bank Shares Slip 2% After Q2, but 6 Brokerages Aren’t Backing Off. What’s Going On?",NiftyTrader,0.1901,Positive
+HDFCBANK,2026-10-19,HDFC Bank falls 1.5% post Q2 show; analysts say worst over; eyes on new CEO,Business Standard,-0.765,Negative
+HDFCBANK,2026-10-22,HDFC Bank stock dips 2% on huge volume; trades lower for third straight day,Business Standard,0.25,Positive
+HDFCBANK,2026-10-26,HDFC Bank shares slips further as Bagchi takes charge amid leadership uncertainty,BusinessLine,-0.34,Negative
+HDFCBANK,2026-10-29,HDFC Bank shares recover from fresh 52-week low as buyers step in,BusinessLine,0.34,Positive
+HDFCBANK,2026-11-02,HDFC Bank shares slips; another Senior Executive departs,BusinessLine,0.0,Neutral
+HDFCBANK,2026-11-03,"HDFC Bank shares surges 2.86%, lead Nifty 50 gainers",BusinessLine,0.8126,Positive
+HDFCBANK,2026-11-03,HDFC Bank share price gains 3% today: Here's why - Is the worst over after a 27% one-year fall? What experts say,TradingView,-0.4404,Negative
 HDFCBANK,2026-11-03,HDFC Bank share price surges over 7% in 5 sessions; new leadership and challenges ahead,Upstox,0.7184,Positive
 HDFCBANK,2026-11-06,"HDFC Bank shares rally 16% in 4 sessions, cross ₹12-lakh-cr market cap",BusinessLine,0.6369,Positive
-HDFCBANK,2026-11-08,"HDFC Bank shares jump 2%, rally 12% in a month: Is leadership reset reviving investor confidence?",Upstox,0.8885,Positive
 HDFCBANK,2026-11-11,"HDFC Bank Share Price Rises 2.46% to ₹817.75, Hits 3-Month High: 5 Factors Driving the Rally",India Infoline,0.7506,Positive
 HDFCBANK,2026-11-11,HDFC Bank Share Price Gains Momentum As Governance Concerns Fade And Business Performance Improves,Kotak Neo,0.7579,Positive
 HDFCBANK,2026-11-11,HDFC Bank shares cross ₹811 as shareholders approve Bagchi’s appointment,BusinessLine,0.296,Positive
-HDFCBANK,2026-11-12,"HDFC Bank, 18 other 'fallen angels' could be D-St's next winners: Elara",Business Standard,0.1531,Positive
 HDFCBANK,2026-11-12,HDFC Bank shares fall over 1% amid market weakness; stock turns positive over 6 months,Upstox,0.128,Positive
-HDFCBANK,2026-11-27,"HDFC Bank Share Price Rallies Nearly 25% in November, Reclaims India's Second-Largest Market Cap Spot",Kotak Neo,0.6369,Positive
-HDFCBANK,2026-11-27,"HDFC Group stocks: How are HDFC Bank, HDB Financial, AMC and Life Insurance shares performing?",Upstox,0.296,Positive
-HDFCBANK,2026-11-30,HDFC Bank Share Rise 2% Ahead of RBI Monetary Policy Decision,Equitypandit,0.5267,Positive
-HDFCBANK,2026-11-30,HDFC Bank shares climbs 1.1% as Bank Nifty rebounds ahead of RBI policy,BusinessLine,0.7506,Positive
-HDFCBANK,2026-11-30,Bank shares snap 2-day fall to rise up to 3%; 3 key reasons behind rebound,TradingView,0.2263,Positive
-HDFCBANK,2026-11-30,HDFC Bank shares: Buy or sell? Up 26% in one month; Bank Nifty major jumps 1.5% ahead of RBI MPC meeting,Livemint,0.8016,Positive
-HDFCBANK,2026-11-30,HDFC Bank Allots 11.95 Lakh Shares Under ESOP/RSU / Paid-up Capital Rises,PSU Connect,0.5267,Positive
-ICICIBANK,2026-10-01,"ICICI Bank Share Price Prediction for Tomorrow, 1 Oct 2026",Univest,0.296,Positive
-ICICIBANK,2026-10-08,Zee Business. . Stock Insights Pharma Stocks में क्या बदलेगा मार्जिन का खेल? ICICI Bank में नई तेजी आएगी या दबाव बढ़ेगा? जानिए अनिल सिंघवी से #StockInsights #PharmaStocks #HospitalStocks #ICICIBank,Facebook,0.0,Neutral
-ICICIBANK,2026-10-12,"ICICI Bank Share Price Prediction for Monday, 12 Oct 2026",Univest,0.296,Positive
-ICICIBANK,2026-10-14,ICICI Bank Share Price Prediction for Tomorrow: 13 Oct 2026,Univest,0.296,Positive
+HDFCBANK,2026-11-12,"HDFC Bank, 18 other 'fallen angels' could be D-St's next winners: Elara",Business Standard,0.1531,Positive
+HDFCBANK,2026-11-15,Weekly Recap: Profit up nearly 5% and shares rebound on governance easing,TradingView,0.6369,Positive
+HDFCBANK,2026-11-17,"Honasa Consumer, HDFC Bank: Two stock ideas by Shrikant Chouhan",Business Standard,0.0,Neutral
+HDFCBANK,2026-11-17,HDFC Bank vs Axis Bank: Both shares recover after Q2 sell-off; which banking stock offers higher upside? Check targets,TradingView,-0.2023,Negative
+HDFCBANK,2026-11-17,HDFC Bank inches up as Board locks in senior leadership,BusinessLine,0.0,Neutral
+HDFCBANK,2026-11-17,"Nifty Bank hits record high, tops 62,000; HDFC Bank jumps 20% from Oct low",Business Standard,0.8442,Positive
+HDFCBANK,2026-11-18,"HDFC Bank shares edge higher, but heavy selling keeps pressure on stock",TradingView,-0.296,Negative
+HDFCBANK,2026-11-18,HDFC Bank slips; stock options granted at Tuesday’s close price,BusinessLine,-0.0516,Negative
+HDFCBANK,2026-11-18,"Tech view on Axis, ICICI and HDFC Bank as Nifty Bank quotes near new high",Business Standard,0.4019,Positive
+HDFCBANK,2026-11-19,"Stock Of The Day 
+
+Buy HDFC Bank Futures on decline:
+
+SL 800 Tgt 828, 835, 842
+-New MD Anup Bagchi is meeting with Investors in Singapore is very encouraging
+
+#StockOfTheDay #HDFCBank #StockMarketToday #AnilSinghvi",Facebook,0.2944,Positive
+HDFCBANK,2026-11-19,HDFC Bank shares edge higher amid heavy selling keeps pressure,BusinessLine,0.0,Neutral
+HDFCBANK,2026-11-20,ICICI Bank vs HDFC Bank: Which is the Better Banking Stock?,Equitymaster,0.4404,Positive
+HDFCBANK,2026-11-20,HDFC Bank regains ₹13 trillion market-cap; stock hits 8-month high,Business Standard,0.0,Neutral
+HDFCBANK,2026-11-20,HDFC Bank Market Capitalisation Reclaims ₹13 Lakh Crore After ₹2.38 Lakh Crore Addition in 15 Sessions,Kotak Neo,0.0,Neutral
+HDFCBANK,2026-11-20,Why HDFC Bank Share Price is Rising,Equitymaster,0.296,Positive
+HDFCBANK,2026-11-20,"Nifty Bank at new high, tops 64,000; HDFC, ICICI Bank soar up to 21% in Nov",Business Standard,0.8591,Positive
+HDFCBANK,2026-11-20,HDFC Bank shares surges 1.6% as banking stocks rally to fresh highs,BusinessLine,0.875,Positive
+HDFCBANK,2026-11-20,HDFC Bank surges 1.6% as banking stocks rally to fresh highs,TradingView,0.8316,Positive
+HDFCBANK,2026-11-22,Weekly Recap: HDFC Mutual Fund buys shares and Bank grants stock awards,TradingView,0.7269,Positive
+HDFCBANK,2026-11-23,HDFC Bank stock can double in 4 years; IT and consumer stocks offer value: Renaissance’s Pankaj Murarka,CNBC TV18,0.34,Positive
+HDFCBANK,2026-11-23,"HDFC Bank shares, Bank Nifty retreat sharply from record highs",BusinessLine,0.7845,Positive
+HDFCBANK,2026-11-25,HDFC Bank shares surge 4% as banking stocks stage sharp recovery,BusinessLine,0.6908,Positive
+HDFCBANK,2026-11-25,HDFC Bank Share Price news: fundamentals after a 3.36% rise,Univest,0.5267,Positive
+HDFCBANK,2026-11-26,HDFC Bank vaults 30% from Oct low; surpasses Airtel in market cap ranking,Business Standard,-0.2732,Negative
+HDFCBANK,2026-11-26,HDFC Bank shares tread water as rally loses steam,TradingView,0.4404,Positive
+HDFCBANK,2026-11-26,HDFC Bank shares rise 2.5% as board approves key Director re-appointment,BusinessLine,0.7269,Positive
+HDFCBANK,2026-11-26,"Up 25.3% in a month, HDFC Bank regains No.2 spot by market capitalisation",Business Standard,0.0,Neutral
+HDFCBANK,2026-11-27,What’s behind the pause in HDFC Bank’s share price rally?,BusinessLine,0.6369,Positive
+HDFCBANK,2026-11-30,HDFC Bank shares climbs 1.1% as Bank Nifty rebounds ahead of RBI policy,TradingView,0.7506,Positive
+HDFCBANK,2026-12-01,Who is HDFC Bank’s new CFO? Vaidyanathan retires as shares slip 0.96%,BusinessLine,0.296,Positive
+HDFCBANK,2026-12-02,"HDFC Bank shares fall 2%, trade near day’s low; CFO change, RBI policy in focus",BusinessLine,-0.34,Negative
+HDFCBANK,2026-12-03,HDFC Bank shares gain 0.22% as Bank Nifty struggles ahead of RBI policy,TradingView,0.5994,Positive
+HDFCBANK,2026-12-03,HDFC Bank Share Price Prediction for Tomorrow: Key Levels for 4 Dec 2026,Univest,0.296,Positive
+HDFCBANK,2026-12-04,HDFC Bank Corporate Actions: Latest Updates & Details,Kotak Neo,0.0,Neutral
+HDFCBANK,2026-12-04,"HDFC Bank vs Kotak Bank Share: P/E, P/B, ROE and Q2 Profit",Univest,0.4939,Positive
+HDFCBANK,2026-12-04,HDFC Bank Share Price Prediction for Monday: Key Levels for 7 Dec 2026,Univest,0.296,Positive
+HDFCBANK,2026-12-07,ICICI Bank Shares Rank Among Top 10 MSCI Emerging Markets Index Constituents Alongside HDFC Bank,Kotak Neo,0.4588,Positive
+HDFCBANK,2026-12-07,HDFC Bank flat even as RBI MPC lifts banking index,TradingView,0.0,Neutral
+HDFCBANK,2026-12-07,Smallcap stock under Rs 50 jumps 17% after securing Rs 159 crore order from HDFC Bank,Moneycontrol.com,0.7269,Positive
+HDFCBANK,2026-12-07,"​ICICI, HDFC Bank, Alkem, Dr Reddy's: Banks, NBFCs, pharma & brokerage scorecards post Q2 & top stock picks",The Economic Times,0.2023,Positive
+HDFCBANK,2026-12-07,Vascon Engineers Ltd receives LoI from HDFC Bank worth Rs. 159 crore / EquityBulls,Howl.Link,0.2263,Positive
+ICICIBANK,2026-09-08,"ICICI Bank Ltd (ICICIBANK) Share Price Today, Live Chart and News",TechGraph,0.296,Positive
+ICICIBANK,2026-09-08,Axis Bank to ICICI Bank - Why banking stocks are falling today?,TradingView,-0.1531,Negative
+ICICIBANK,2026-09-08,"ICICI Bank gets its first share price target of ₹2,000, is a 'consensus buy' among analysts",CNBC TV18,0.296,Positive
+ICICIBANK,2026-09-09,"India's ICICI Prudential AMC gets RBI nod to buy up to 9.95% stakes in Kotak, three other banks",Reuters,0.0,Neutral
+ICICIBANK,2026-09-15,"Paytm, SBI, YES, ICICI Bank shares rally after govt introduces 0.4% MDR on merchant UPI payments",Upstox,0.824,Positive
+ICICIBANK,2026-10-01,"Macquarie stock recommendations: ICICI Bank, SBI, PayTM to LIC — top 11 financial shares to buy on rerating potential",Livemint,0.4588,Positive
+ICICIBANK,2026-10-05,"SENSEX, NIFTY50 snap four-day losing streak led by ICICI Bank, Reliance Industries",Upstox,-0.3818,Negative
+ICICIBANK,2026-10-06,"Up to 52% upside - Jindal SAW, SBI Life, ICICI Bank shares / 360 ONE's 21 biggest bets for investors - Check full list",Livemint,0.296,Positive
+ICICIBANK,2026-10-06,"ICICI Bank Q2 Results FY27: NII, NIM and Asset Quality in Focus Before Oct 17",NiftyTrader,0.3612,Positive
+ICICIBANK,2026-10-11,"Q2 Results This Week: HDFC Bank, ICICI Bank, Axis Bank in Focus",Kotak Neo,0.0,Neutral
+ICICIBANK,2026-10-14,"Which bank stock should you buy ahead of Q2 results - HDFC Bank, ICICI Bank, Yes Bank or Axis Bank?",The Economic Times,0.4019,Positive
+ICICIBANK,2026-10-16,"ICICI Bank Q2 Preview: Profit may rise 8-14% YoY, NIM likely to contract",Business Standard,0.4939,Positive
+ICICIBANK,2026-10-16,HDFC Bank Vs ICICI Bank: Which Banking Heavyweight Stock Offers Better Risk-Reward Ahead Of Q2 Results?,NDTV Profit,0.4404,Positive
+ICICIBANK,2026-10-17,"ICICI Bank Q2 results: Profit rises 20% YoY to ₹14,843 crore, NIM down 12 basis points; asset quality improves",Upstox,0.8176,Positive
+ICICIBANK,2026-10-17,"ICICI Bank Q2 Results: Consolidated Profit Climbs To ₹16,333 Crore As Operating Profit Increases 20.2% Year-On-Year",Kotak Neo,0.6705,Positive
+ICICIBANK,2026-10-17,"Banking Stocks Q2FY27 Results Today: HDFC, ICICI, Axis and 4 Other Banks in Focus on 17 October",Kotak Neo,0.0,Neutral
+ICICIBANK,2026-10-18,JPMorgan raises ICICI Bank stock price target on strong earnings,Investing.com,0.5106,Positive
+ICICIBANK,2026-10-18,"ICICI Bank vs HDFC Bank vs Axis Bank: Which stock to buy, sell or hold after Q2 results?",Livemint,0.0,Neutral
+ICICIBANK,2026-10-19,"ICICI Bank stock falls 1% after Q2 results, among top Nifty losers; brokerages bullish on growth,...",Moneycontrol.com,0.4939,Positive
+ICICIBANK,2026-10-19,"ICICI Bank share price target after Q2 results: What are Jefferies, other analysts saying?",The Economic Times,0.296,Positive
+ICICIBANK,2026-10-19,ICICI Bank gains 1% post Q2 results; analysts upbeat on asset quality,Business Standard,0.6124,Positive
+ICICIBANK,2026-10-19,ICICI Bank shares remain 'consensus buy'; Majority analysts rate it top pick after Q2 results,CNBC TV18,0.4588,Positive
+ICICIBANK,2026-10-19,"ICICI Bank Limited Stock 12‑Month Price Target Raised to INR 1778.52, Implies 27% Upside",TradingView,-0.2263,Negative
+ICICIBANK,2026-10-19,"ICICI Bank stock: Brokerages bullish after Q2 earnings beat, raise targets; Goldman Sachs sees 45% upside",Moneycontrol.com,0.6705,Positive
+ICICIBANK,2026-10-20,"HDFC Bank vs ICICI Bank share price targets: Check upside potential, returns, valuations - which stock should you buy?",TradingView,0.296,Positive
 ICICIBANK,2026-11-05,ICICI Bank shares nears 52-week high amid employee scheme allotments,BusinessLine,0.296,Positive
-ICICIBANK,2026-11-06,Why ICICI Bank Share Price is Rising,Equitymaster,0.296,Positive
 ICICIBANK,2026-11-06,"ICICI Bank extends rally, soars 10% in 4 days; market cap nears ₹11 trn",Business Standard,0.7906,Positive
+ICICIBANK,2026-11-06,Why ICICI Bank Share Price is Rising,Equitymaster,0.296,Positive
+ICICIBANK,2026-11-06,"ICICI Bank Climbs 4%, HDFC Bank 3% on Foreign Buying",Equitypandit,0.3612,Positive
+ICICIBANK,2026-11-06,"Top Gainers and Losers Today: ICICI Bank, M&M",HDFC Sky,-0.3818,Negative
+ICICIBANK,2026-11-08,"Diwali Muhurat Trading stock picks 2026: ICICI Bank, PVR Inox, Eternal among Geojit's 10 shares / Samvat 2083",Livemint,0.296,Positive
+ICICIBANK,2026-11-09,ICICI Bank adds debt investor meet to Nov 17 schedule,scanx.trade,-0.3612,Negative
 ICICIBANK,2026-11-11,ICICI Bank shares hits 52-week high; Morgan Stanley adds to focus list,BusinessLine,0.296,Positive
-ICICIBANK,2026-11-27,"ICICIBANK Outlook for the Week (November 30, 2026 – December 04, 2026)",Equitypandit,0.0,Neutral
-ICICIBANK,2026-11-29,"ICICI Bank Limited (ICICIBANK.NS) stock price, news, quote and history",Yahoo Finance Singapore,-0.2263,Negative
-ICICIBANK,2026-11-29,"Stocks to buy in December:ICICI Bank, Eternal, Shadowfax, TVS Motors, among 11 others, JM Financial's top long-term bets",Livemint,0.2023,Positive
-ICICIBANK,2026-11-30,"Gold, ICICI Bank, India exposure: Chris Wood's market playbook",Business Standard,0.0,Neutral
-ICICIBANK,2026-11-30,"Top Gainers & Losers Today, November 30, 2026 at 3:30 PM IST: ICICI Bank Ltd Leads Gainers",HDFC Sky,-0.3818,Negative
-ICICIBANK,2026-11-30,ICICI Bank to Physicswallah: JM Financial names 15 stocks with 50%–100% 3-year upside,The Financial Express,0.0,Neutral
-ICICIBANK,2026-11-30,ICICI Bank Shareholders Alert: KFin Technologies Shifts Corporate Office from December 1,PSU Connect,0.296,Positive
-ICICIBANK,2026-11-30,ICICI Bank 's Registrar and Share Transfer Agent KFin Technologies shifts corporate office,Business Upturn,0.296,Positive
-ICICIBANK,2026-11-30,"Nifty 50 top gainers today, November 30: ICICI Bank, Eternal, NTPC, Tech Mahindra and Power Grid lead rally",Business Upturn,0.7579,Positive
-ICICIBANK,2026-11-30,Top 10 Best Finance Stocks In India 2026,Nubia Magazine!,0.7184,Positive
-INFY,2026-09-07,Why Infosys Share Price is Falling,Equitymaster,0.1531,Positive
-INFY,2026-09-09,"Infosys Hits ₹1,026.50 Low as IT Stocks Slide 6th Day",Equitypandit,-0.2732,Negative
+ICICIBANK,2026-11-16,ICICI Bank Allots Shares Under Employee Stock Option Scheme,marketscreener.com,0.296,Positive
+ICICIBANK,2026-11-17,"Bank Nifty Hits Record High of 61,875.05 Today as ICICI Bank, SBI and PNB Gain; 5 Reasons Behind the Rally",Kotak Neo,0.8555,Positive
+ICICIBANK,2026-11-18,"Tech view on Axis, ICICI and HDFC Bank as Nifty Bank quotes near new high",Business Standard,0.4019,Positive
+ICICIBANK,2026-11-18,ICICI Bank Hits a 52-Week High: Can Growth Drivers Sustain the Rally?,Yahoo Finance,0.6808,Positive
+ICICIBANK,2026-11-19,ICICI Bank stock delivers 17.38% annualized return over 10 years,scanx.trade,0.0,Neutral
+ICICIBANK,2026-11-19,Here’s How Much You Would Have Made Owning ICICI Bank Stock In The Last 10 Years,Benzinga,0.0,Neutral
+ICICIBANK,2026-11-20,ICICI Bank vs HDFC Bank: Which is the Better Banking Stock?,Equitymaster,0.4404,Positive
+ICICIBANK,2026-11-20,"Nifty Bank at new high, tops 64,000; HDFC, ICICI Bank soar up to 21% in Nov",Business Standard,0.8591,Positive
+ICICIBANK,2026-11-20,ICICI Bank to Meesho: Top 5 stocks hit record highs on November 20; how much have they gained?,Upstox,0.6808,Positive
+ICICIBANK,2026-11-20,"Bank Nifty Hits Record High of 64,680 as Banking Stocks Rally; What Is Driving the Surge?",Kotak Neo,0.886,Positive
+ICICIBANK,2026-11-20,ICICI Bank Prediction for Tomorrow: 29 Sept 2026,Univest,0.0,Neutral
+ICICIBANK,2026-11-20,ICICI Bank Share Price Prediction for Tomorrow (20 Nov 2026): Stock Gains 0.47% and Closes at Its High,Univest,0.5719,Positive
+ICICIBANK,2026-11-21,"Tech Query: ICICI Bank, Gujarat Energy, Kaynes Technology Limited, Cochin Shipyard — What is the outlook? Where are these stocks headed?",BusinessLine,0.1431,Positive
+ICICIBANK,2026-11-23,"Bank Nifty crashes over 2,000 points, plunges 3.1%; HDFC Bank, ICICI Bank, Axis Bank, SBI among top losers",Moneycontrol.com,-0.5719,Negative
+ICICIBANK,2026-11-23,ICICI Bank Share Price falls 2.02%: price action,Univest,-0.0772,Negative
+ICICIBANK,2026-11-25,"ICICI Bank rallies 4%, hits all-time high; market cap nears ₹12 trillion",Business Standard,0.4588,Positive
+ICICIBANK,2026-11-25,HDFC Bank vs ICICI Bank vs Axis Bank shares: Best banking stock to buy amid Bank Nifty bull run? What market experts say,Livemint,0.8442,Positive
+ICICIBANK,2026-11-25,ICICI Bank shares at record high — Here's why JPMorgan rates it its top pick,CNBC TV18,0.6369,Positive
+ICICIBANK,2026-11-25,"HDFC Bank, ICICI Bank shares trade at a discount to global peers despite rally: Jefferies",The Economic Times,-0.0721,Negative
+ICICIBANK,2026-11-25,"ICICI Bank, HDFC Bank, Reliance, and Airtel lead Nifty to 45% rally",India Infoline,0.6908,Positive
+ICICIBANK,2026-11-25,ICICI Bank Share Price Prediction for Monday (23 Nov 2026),Univest,0.296,Positive
+ICICIBANK,2026-11-25,ICICI Bank Share Price Prediction for Wednesday: 25 Nov 2026,Univest,0.296,Positive
+ICICIBANK,2026-11-26,"MCX, ICICI Bank, Laurus Labs: 8 stocks that hit record highs on November 26; here’s what charts show",Upstox,0.296,Positive
+ICICIBANK,2026-11-30,"ICICI Bank schedules investor meet with Macquarie for Dec 1, 2026",scanx.trade,0.0,Neutral
+ICICIBANK,2026-12-03,"If You Invested $100 In ICICI Bank Stock 15 Years Ago, You Would Have This Much Today",Benzinga,0.0,Neutral
+ICICIBANK,2026-12-03,ICICI Bank Share Price Prediction for Tomorrow: Key Levels for 4 Dec 2026,Univest,0.296,Positive
+ICICIBANK,2026-12-04,"ICICI Bank Stock Splits: Check Stock Splits History, Ratio, Face Value & Split Date",Kotak Neo,0.34,Positive
+ICICIBANK,2026-12-04,"ICICI Bank vs Kotak Bank Share: ROE, P/B, Growth and Q2 FY27",Univest,0.5859,Positive
+ICICIBANK,2026-12-04,ICICI Bank Share Price Prediction for Monday: Key Levels for 7 Dec 2026,Univest,0.296,Positive
+ICICIBANK,2026-12-04,"ICICI Bank vs SBI Share: P/E, ROE, Q2 Profit and Dividend Check",Univest,0.6369,Positive
+ICICIBANK,2026-12-05,ICICI Bank (ICICIBANK) 52 Week High Streak: Second Straight Session Near Peak,Univest,0.2263,Positive
+ICICIBANK,2026-12-07,ICICI Bank Shares Rank Among Top 10 MSCI Emerging Markets Index Constituents Alongside HDFC Bank,Kotak Neo,0.4588,Positive
+ICICIBANK,2026-12-07,"​ICICI, HDFC Bank, Alkem, Dr Reddy's: Banks, NBFCs, pharma & brokerage scorecards post Q2 & top stock picks",The Economic Times,0.2023,Positive
 INFY,2026-09-09,"Infosys shares slump over 4.5%, post biggest single day fall in nearly three months",Upstox,-0.5423,Negative
-INFY,2026-09-09,"IT Stocks Fall Sharply As Nifty IT Drops Nearly 4%; Coforge, Infosys, TCS Among Losers",Kotak Neo,-0.6908,Negative
+INFY,2026-09-09,"Infosys Hits ₹1,026.50 Low as IT Stocks Slide 6th Day",Equitypandit,-0.2732,Negative
 INFY,2026-09-09,"Infosys shares extend losing streak to sixth straight session, losing ₹40,000 crore in market cap",CNBC TV18,-0.1027,Negative
-INFY,2026-09-16,"Infosys Expands Central India Presence With 330,000 Sq-Ft Development Centre",Kotak Neo,0.1027,Positive
-INFY,2026-09-22,"Infosys shares fall 5% in 5 sessions; should you buy, sell or hold?",Moneycontrol.com,-0.0772,Negative
+INFY,2026-09-22,"Infosys shares fall 5% in 5 sessions; should you buy, sell or hold?",TradingView,-0.0772,Negative
 INFY,2026-09-24,Infosys Stock Crash: IT Giant Hits 6-Year Low As Investor Confidence Takes A Hit,Dalal Street Investment Journal,-0.4215,Negative
 INFY,2026-09-25,"IT shares fall for sixth straight session; OFSS, Infosys top losers: Here's why",Moneycontrol.com,-0.25,Negative
-INFY,2026-09-25,"IT Stocks Fall For Sixth Session: Infosys, OFSS Lead Losses",Kotak Neo,-0.6486,Negative
 INFY,2026-09-29,"Infosys Shares Hit 6-Year Low Intraday; Close At ₹1,015.40",Kotak Neo,0.0258,Neutral
-INFY,2026-09-29,IT Q2 Earnings Preview: Infosys may cut FY27 guidance; here's what to watch - CNBC TV18,LinkedIn,-0.2732,Negative
 INFY,2026-09-29,Infosys shares hit 6-year low intraday; here's how you should trade,Moneycontrol.com,0.0258,Neutral
+INFY,2026-09-29,IT Q2 Earnings Preview: Infosys may cut FY27 guidance; here's what to watch - CNBC TV18,LinkedIn,-0.2732,Negative
 INFY,2026-09-29,"Nifty IT cracks 11% in Sept; Infy, Wipro, Tata Elxsi trade at 52-week lows",Business Standard,0.2263,Positive
 INFY,2026-10-01,Why Did Infosys Stock Pop on Thursday?,Yahoo Finance,0.0,Neutral
 INFY,2026-10-01,Infosys shares recover from 52-week low: Here's why,BusinessLine,0.0258,Neutral
 INFY,2026-10-01,"IT shares buck trend amid market crash; Mphasis, Coforge, Infosys rise up to 5%",Moneycontrol.com,-0.1531,Negative
 INFY,2026-10-05,"IT shares trade mixed post Accenture earnings; HCL Tech, Infy down up to 4%",Business Standard,0.296,Positive
-INFY,2026-10-08,Infosys stock hits 52-week low at 10.28 USD By Investing.com,Investing.com India,-0.2732,Negative
 INFY,2026-10-08,"IT Stocks Rally Up To 3% As Infosys, HCLTech Rise Ahead Of Q2 Earnings Amid Weak Market Sentiment",Kotak Neo,0.4019,Positive
+INFY,2026-10-08,Infosys stock hits 52-week low at 10.28 USD By Investing.com,Investing.com India,-0.2732,Negative
 INFY,2026-10-09,"IT Stocks Rally: TCS Share Price Leads Gains As Infosys, Wipro And HCLTech Rise On AI And Visa News",Kotak Neo,0.836,Positive
-INFY,2026-10-09,"TCS, Infosys, Wipro, HCL Tech Rally Up to 5% Despite US Green Card Restrictions: Know Why",India Infoline,0.4588,Positive
 INFY,2026-10-09,"TCS, Infosys, Wipro Share Price: IT Stocks Post Early Gains Despite PERM Scheme Suspension",Outlook Money,0.5719,Positive
+INFY,2026-10-09,"TCS, Infosys, Wipro, HCL Tech Rally Up to 5% Despite US Green Card Restrictions: Know Why",India Infoline,0.4588,Positive
 INFY,2026-10-11,Infosys says US PERM suspension to have no material impact; IT stocks in focus,Upstox,-0.296,Negative
 INFY,2026-10-13,Infosys shares rally 8% in 5 sessions: CEO Salil Parekh sees AI driving half of work in 2-3 years,Upstox,0.6369,Positive
-INFY,2026-10-13,Infosys Chairman Calls Job Fears ‘Hogwash’ as AI Spurs Business,Bloomberg.com,-0.4215,Negative
 INFY,2026-10-14,Infosys Share Price Jumps Over 2% Today As AI Outlook Boosts Sentiment; Stock Up 8% In Five Sessions,Kotak Neo,0.7579,Positive
 INFY,2026-10-14,"Nifty IT Crosses 30,000 As HCLTech, TCS And Infosys Shares Rebound",Kotak Neo,0.5994,Positive
 INFY,2026-10-15,"Nifty IT Rises Around 2% As TCS, HCLTech And Infosys Gain Amid AI Stock Selloff",Kotak Neo,0.5267,Positive
 INFY,2026-10-22,Infosys Q2 results preview: Analysts see PAT rising 10%; guidance in focus,Business Standard,0.0,Neutral
-INFY,2026-10-23,"Infosys Plunges 10% in One Minute, Then Snaps Back: Inside the 10:38 AM Flash Crash",Equitypandit,-0.8316,Negative
 INFY,2026-10-23,Infosys shares fall as revenue misses estimates and guidance disappoints,Proactive financial news,-0.6597,Negative
 INFY,2026-10-23,"Infosys announces interim dividend of ₹26 per share; check record, payment dates",Upstox,0.6597,Positive
-INFY,2026-10-23,Infosys ADR falls over 7% as IT major lowers annual revenue growth guidance; everything investors need to know,Upstox,-0.1761,Negative
-INFY,2026-10-24,"Infosys shares: Should you buy the IT stock after Q2 results, dividend 2026 announcement? Expert view on what to do",TradingView,0.4939,Positive
-INFY,2026-10-26,"Buy or sell Infosys stock after Q2 earnings miss, guidance cut? UBS sees 23% upside, HSBC flags margin pressure",Moneycontrol.com,-0.7003,Negative
 INFY,2026-10-26,Infosys Q2 FY27 Results: Revenue Rises 10.7%; ₹26 Dividend Announced; Shares Tank In Early Trade,Kotak Neo,0.6597,Positive
 INFY,2026-10-26,"Infosys shares drop 4% on Q2, guidance miss; here's what analysts recommend",Business Standard,-0.0772,Negative
 INFY,2026-10-26,"Infosys shares crash 4% - Should investors buy, sell, hold this IT stock after Q2 results? Experts decode / Target price",TradingView,-0.4215,Negative
+INFY,2026-10-26,"Buy or sell Infosys stock after Q2 earnings miss, guidance cut? UBS sees 23% upside, HSBC flags margin...",Moneycontrol.com,-0.5574,Negative
+INFY,2026-10-26,"Infosys stock falls after Q2 earnings miss, guidance cut, but pares loss to 1%; brokerages see margin...",Moneycontrol.com,-0.775,Negative
 INFY,2026-10-26,"Infosys share price falls nearly 4% after Q2 results, guidance cut; Check latest price targets",CNBC TV18,-0.34,Negative
 INFY,2026-10-26,Infosys shares fall 4% after FY27 revenue growth guidance cut,BusinessLine,0.0516,Positive
-INFY,2026-10-26,"Infosys stock falls after Q2 earnings miss, guidance cut, but pares loss to 1%; brokerages see margin pressure",Moneycontrol.com,-0.8608,Negative
-INFY,2026-10-26,Infosys Shares Fall 2.7% as Full-Year Revenue Growth Outlook Cut to 1-2%; AI Pricing Pressure Weighs,BigGo Finance,-0.25,Negative
 INFY,2026-10-27,Indian IT Stocks Fall As Anthropic IPO Revives AI Investment Fears And Sends Infosys Shares Down 1.26%,Kotak Neo,-0.128,Negative
 INFY,2026-10-28,"Infosys Shares Fall 5.3% in Two Days, Wiping Out ₹25,000 Crore as Global AI Trade Rebounds",Kotak Neo,-0.0772,Negative
+INFY,2026-10-28,"Infosys shares shed ₹25,000 crore in market cap across two-day fall as AI trade rebounds",CNBC TV18,-0.0772,Negative
+INFY,2026-10-28,"Nifty IT index slips 4%; Infosys, TCS, Coforge tank up to 5%; here's why",Business Standard,0.128,Positive
+INFY,2026-11-01,"Infosys dividend 2026: Record date tomorrow / Know dividend payout, yield, history, returns",TradingView,0.6369,Positive
 INFY,2026-11-02,Infosys shares slide over 2%; Hyderabad campus expansion fails to lift sentiment,BusinessLine,0.1027,Positive
 INFY,2026-11-06,"US AI Stocks Lose $3 Trillion While Infosys, TCS, Wipro And Other IT Stocks Rally: Can Indian IT Benefit From It?",Kotak Neo,0.5106,Positive
-INFY,2026-11-06,"Indian IT stocks reverse early gains: NIFTY IT slips into red; Infosys, Wipro shares decline",Upstox,0.5319,Positive
-INFY,2026-11-06,"Infosys Consolidated September 2026 Net Sales at Rs 49,244.00 crore, up 10.69% Y-o-Y",Moneycontrol.com,0.0,Neutral
-INFY,2026-11-11,3 AI Stocks Bought by FIIs,Equitymaster,0.0,Neutral
-INFY,2026-11-11,"Jefferies reiterates Hold on Infosys stock, INR1,140 target",Investing.com,0.0,Neutral
-INFY,2026-11-13,Infosys joins the club:12 companies that have minted the most billionaires,Business Standard,0.0,Neutral
-INFY,2026-11-14,INFY Share Price Today - Infosys Ltd. Stock Price Live NSE/BSE,Univest,0.296,Positive
-INFY,2026-11-16,"TCS, Infosys stock ratings: CLSA cautious, flags growth, margin concerns; check target prices, downside risk",TradingView,-0.2263,Negative
+INFY,2026-11-16,Infosys Share Price Prediction for Tomorrow: 17 Nov 2026 Levels,Univest,0.296,Positive
+INFY,2026-11-17,"TCS, Infosys stock ratings: CLSA cautious, flags growth, margin concerns; check target prices, downside...",Moneycontrol.com,0.0516,Positive
 INFY,2026-11-17,Infosys Named Gartner Leader in Public Cloud Services for Fourth Consecutive Year; Shares Fall Nearly 1.2%,HDFC Sky,-0.0772,Negative
 INFY,2026-11-18,Infosys Share Price Down 25% in a Year: Causes and Valuation,Univest,0.296,Positive
 INFY,2026-11-19,Infosys shares slides 2.5% despite Japan JV buzz; stock near 1 month low,BusinessLine,0.0258,Neutral
+INFY,2026-11-19,"Stock market opens mixed: Sensex gains, Nifty falls; Infosys leads losers",India Today,-0.1779,Negative
 INFY,2026-11-19,Infosys (NSEI:INFY) Stock Could Be Undervalued As AI Telecom Demand Builds,Simply Wall St,-0.128,Negative
 INFY,2026-11-20,"Indian IT Stocks Rally 1.96% as TCS, Infosys and Tech Mahindra Gain Despite Global Tech Selloff",Kotak Neo,0.7894,Positive
 INFY,2026-11-20,Infosys Prediction for Tomorrow: 30 Sept 2026,Univest,0.0,Neutral
+INFY,2026-11-20,"Infosys Share Price Target After Q2: Buy, Sell or Hold?",Univest,0.296,Positive
 INFY,2026-11-21,"Infosys Ltd. Share Price at Fresh 52-Week Low, Analysis",Univest,0.34,Positive
-INFY,2026-11-23,"Infosys Share Price Prediction for Wednesday (25 Nov 2026): Stock Edges Up 0.49% After Touching 1,132",Univest,0.296,Positive
-INFY,2026-11-24,Infosys Limited Shares Rise 12.9% as AI Deals Build,Multibagg AI,0.3612,Positive
-INFY,2026-11-25,Infosys Becomes World's First Company to Achieve CMMI AI Maturity Level 5; Shares Rise 2.77%,HDFC Sky,0.5267,Positive
 INFY,2026-11-25,"Infosys, Mphasis and TCS Shares Rally as Nifty IT Gains Over 2%; Why Are IT Stocks Rising Today?",Kotak Neo,0.8555,Positive
-INFY,2026-11-25,Infosys Ltd. Share Price News: IT Sector and Peer Context,Univest,0.296,Positive
-INFY,2026-11-26,Why Infosys Share Price is Rising,Equitymaster,0.296,Positive
-INFY,2026-11-26,Zaggle Prepaid shares rally 13% on entering into five-year agreement with Infosys; key details,Upstox,0.8126,Positive
-INFY,2026-11-26,Infosys Share Price Prediction for Tomorrow (27 Nov 2026): Stock Surges 4.69% on 16.7 Million Shares,Univest,0.7845,Positive
-INFY,2026-11-26,"Infosys Share Price Prediction for Tomorrow (26 Nov 2026): Stock Gains 2.41% After Touching 1,152",Univest,0.5719,Positive
-INFY,2026-11-27,"Infosys Ltd (INFY-NS) Share Price Today, Live Chart and News",TechGraph,0.296,Positive
-INFY,2026-11-27,Infosys Share Price News: Fundamentals and Sector Context,Univest,0.296,Positive
-INFY,2026-11-27,Infosys Share Price Prediction for Monday: Key Levels for 30 Nov 2026,Univest,0.296,Positive
-INFY,2026-11-28,Has Infosys (NSEI:INFY) Fallen Far Enough to Justify Its Earnings?,Simply Wall St,-0.3612,Negative
 INFY,2026-11-29,Infosys Stock And 2 Indian IT Exporters Facing An AI Margin Test,Simply Wall St,0.0,Neutral
-INFY,2026-11-30,Infosys Share Price Prediction for Tomorrow: Key Levels for 1 Dec 2026,Univest,0.296,Positive
-ITC,2026-09-07,Cigarette Stock: Should ITC Ltd Split Its Business Into 1:2? What's Smoking In This FMCG Giant?,Goodreturns,0.0,Neutral
-ITC,2026-10-08,ITC shares are trading at multi-year lows - Here are the most important triggers and risks to track - CNBC TV18,LinkedIn,0.101,Positive
+INFY,2026-12-01,"Nifty IT Falls Over 1% as Tech Mahindra, Persistent Systems and Infosys Slide Despite Global AI Rally",Kotak Neo,-0.3138,Negative
+INFY,2026-12-01,Infosys Share Price News: Today’s Decline and Fundamentals,Univest,-0.0772,Negative
+INFY,2026-12-01,INFY Share Price Today - Infosys Ltd. Stock Price Live NSE/BSE,Univest,0.296,Positive
+INFY,2026-12-02,"Nifty IT Index Falls Nearly 3% Despite Global AI Rally; TCS, Infosys and Tech Mahindra Shares Decline",Kotak Neo,-0.3777,Negative
+INFY,2026-12-03,Infosys Share Price Prediction for Tomorrow: Key Levels for 4 Dec 2026,Univest,0.296,Positive
+INFY,2026-12-04,Infosys Share Price Today: fundamentals behind the rise,Univest,0.5267,Positive
+INFY,2026-12-04,Infosys Share Price Prediction for Monday: Key Levels for 7 Dec 2026,Univest,0.296,Positive
+INFY,2026-12-04,"Infosys vs Wipro Share: P/E, ROE, Dividend and Q2 FY27 Growth",Univest,0.7003,Positive
+INFY,2026-12-06,Infosys (NSEI:INFY) Stock Could Trade At A Discount After 28% Fall,Simply Wall St,-0.3612,Negative
+INFY,2026-12-07,"LTM, Mphasis, TCS, Infosys shares rally up to 6% intraday, NIFTY IT index up over 4%; what’s powering IT stocks today?",Upstox,0.824,Positive
+INFY,2026-12-07,"Nifty IT Climbs 3% As Infosys, LTM Lead Sectoral Rally",TradingView,0.802,Positive
+ITC,2026-09-08,ITC to attend Jefferies and J.P. Morgan investor conferences in September,scanx.trade,0.0,Neutral
+ITC,2026-09-09,'You Harass Shareholders': Supreme Court Directs Mediation In 34-Year-Old ITC Share Dispute,LiveLawBiz,-0.0258,Neutral
+ITC,2026-09-15,ITC shares rally over 2% on September 16; here is what is driving the stock,Upstox,0.6369,Positive
+ITC,2026-09-25,ITC closes trading window for employees from October 1 ahead of Q2FY27 results,scanx.trade,0.0,Neutral
+ITC,2026-09-29,ITC Acquires Remaining Yoga Bar Stake for ₹645 Crore,HDFC Sky,0.0,Neutral
+ITC,2026-10-05,"ITC jumps 5% as Citi upgrades rating, target. What prompted bullish view?",Business Standard,0.8402,Positive
+ITC,2026-10-05,ITC shares jump as Citi turns bullish after 34% fall; Here's why,CNBC TV18,0.6908,Positive
+ITC,2026-10-06,"GQG Partners sells 3.97 crore ITC shares, stake falls to 3.17%",scanx.trade,-0.0772,Negative
+ITC,2026-10-08,"ITC shares tumble 4% after reports of ₹9,400 crore block deal: What we know so far",Upstox,-0.5994,Negative
 ITC,2026-10-08,ITC sees 2.9% of equity change hands in single large trade; stock slumps 3%,Business Standard,-0.4939,Negative
+ITC,2026-10-08,"ITC stock falls over 4%, among top Nifty losers as Rs 9,437-crore block deal follows GQG stake sale",Moneycontrol.com,-0.6486,Negative
+ITC,2026-10-08,"ITC block deals: GQG Partners sells 2.91% stake for ₹9,395 crore; check buyers’ list",Upstox,-0.4404,Negative
+ITC,2026-10-08,"ITC shares fall nearly 4% after equity worth ₹9,437 crore changes hands in pre-open block window",CNBC TV18,-0.3182,Negative
+ITC,2026-10-08,"News by CNBC TV18 on TradingView, 2026-10-09 — cnbctv:c1b8faf96094b:0",TradingView,0.0,Neutral
 ITC,2026-10-09,"ITC stock rallies 5%, sees sharpest intraday rally in 6 months; here's why",Business Standard,0.7184,Positive
+ITC,2026-10-09,ITC shares are trading at multi-year lows - Here are the most important triggers and risks to track,CNBC TV18,0.101,Positive
+ITC,2026-10-09,"GQG Partners Sells 2.91% ITC Stake for ₹9,395 Crore",HDFC Sky,0.0,Neutral
+ITC,2026-10-09,"Colgate, ITC Share Price: FMCG Stocks Rally As GST Council Proposes Easing Input Tax Credit Rules",Outlook Money,0.8316,Positive
+ITC,2026-10-09,"TCS, ITC, Hexaware Tech among buzzing stocks as SENSEX, NIFTY50 rally over 1% in noon deals",Upstox,0.4588,Positive
 ITC,2026-10-11,"Weekly Recap: ITC Limited Q1 revenue, profit decline and 52-week low",TradingView,-0.5423,Negative
-ITC,2026-11-05,ITC Limited (NSE:ITC) Just Released Its Second-Quarter Earnings: Here's What Analysts Think,Simply Wall St,-0.2263,Negative
-ITC,2026-11-19,ITC Hotels Demerger: How Investors Are Impacted by ITC's Demerger,Kotak Neo,0.0,Neutral
-ITC,2026-11-27,"Britannia, Nestle, ITC: FMCG stocks decline as SC orders separate warning labels for high sugar, salt, fat",Upstox,-0.5994,Negative
-ITC,2026-11-28,ITC Share Price,Upstox,0.296,Positive
-ITC,2026-11-29,"ITC Hotels block deal: Stock jumps 10% as ₹2,367 crore worth of shares change hands; details",Upstox,0.4939,Positive
+ITC,2026-10-16,"ITC shares slide 4% to near 52-week low after ₹9,437-crore block deal",BusinessLine,-0.4215,Negative
+ITC,2026-11-02,"ITC Q2 preview: Cigarette biz may drag PAT down up to 28%, say analysts",Business Standard,-0.2263,Negative
+ITC,2026-11-02,ITC Q2 FY27 Result: Net profit drops 20% YoY; cigarette business sees growth sequentially,Upstox,0.2732,Positive
+ITC,2026-11-03,"ITC shares flat after Q2 profit drops 20%; brokerages flag cigarette business pressure, but hail FMCG growth",Moneycontrol.com,0.5574,Positive
+ITC,2026-11-03,"ITC shares jump 3%, top Nifty gainer today; strong FMCG growth offsets cigarette business concerns",TradingView,0.9274,Positive
+ITC,2026-11-03,ITC shares are a buy or sell after Q2 results? Here's how much upside analysts see,CNBC TV18,0.296,Positive
+ITC,2026-11-03,"ITC Q2 FY27 Results: Revenue Grows 43.9% To ₹30,578 Crore, But Consolidated PAT Falls 18.4% Year-On-Year",Kotak Neo,-0.5023,Negative
+ITC,2026-11-03,ITC shares gain modestly after Q2 results; analysts split on outlook,BusinessLine,0.5719,Positive
+ITC,2026-11-03,ITC Limited approves Sproutlife merger without new shares,Multibagg AI,-0.0227,Neutral
+ITC,2026-11-04,ITC Share Price Rise 2%. Enters Top Nifty Performers Today,India Infoline,0.7845,Positive
+ITC,2026-11-11,ITC shares rise 2% amid reports of cigarette price hikes; here is what we know so far,Upstox,0.5267,Positive
+ITC,2026-11-11,"News by CNBC TV18 on TradingView, 2026-11-12 — cnbctv:41ef51001094b:0",TradingView,0.0,Neutral
+ITC,2026-11-12,ITC Raises Gold Flake Cigarette Prices By ₹10 Per Pack; Shares Gain After Second Hike In 2026,Kotak Neo,0.5719,Positive
+ITC,2026-11-12,ITC shares gain up to 1.5% after raising Gold Flake cigarette prices for the second time this year,CNBC TV18,0.5719,Positive
+ITC,2026-11-16,ITC shares are on course for their best monthly run in over two years; Is the stock now a buy? - CNBC TV18,LinkedIn,0.7506,Positive
+ITC,2026-11-16,ITC shares jump 4% to 5-month high as FMCG index tops sectoral gainers; know reason behind today’s...,Moneycontrol.com,0.8176,Positive
+ITC,2026-11-17,ITC stock reclaims 200-DMA after a year; is it a rebound or fresh uptrend?,Business Standard,0.3182,Positive
+ITC,2026-11-19,ITC share price tops ₹300-mark after 6-month gap; jumps 19% from Oct low,Business Standard,0.7506,Positive
+ITC,2026-11-21,ITC Share Price Today at 52-Week Low: Price and Valuation,Univest,0.0258,Neutral
+ITC,2026-11-21,"ITC Share Price Today at Fresh 52-Week Low, Key Metrics",Univest,0.34,Positive
+ITC,2026-11-22,"ITC extends Braille-enabled packaging to Fiama, takes total to 16 SKUs",Business Standard,0.128,Positive
+ITC,2026-11-23,ITC Share Price Falls 18.80% YoY,Univest,-0.0772,Negative
 ITC,2026-11-29,BAT eyes exit from ITC Hotels; launches around $247 million block deal,Moneycontrol.com,-0.4404,Negative
-ITC,2026-11-29,BAT to exit ITC Hotels in a $246 mn deal,The Economic Times,0.0,Neutral
-ITC,2026-11-30,ITC Hotels shares jump over 9% after $256 million block deal,PRESS Insider,0.3182,Positive
-ITC,2026-11-30,"ITC Hotels shares surge 6.5% after Rs 2,367-crore block deal; BAT likely exits, ITC gains",Moneycontrol.com,0.6486,Positive
-ITC,2026-11-30,"BAT completes exit from ITC Hotels: Debt reduction, deal value explained",Business Standard,-0.0258,Neutral
-ITC,2026-11-30,"ITC Hotels jumps nearly 8% after BAT’s ₹2,367 crore block deal exit",BusinessLine,0.0258,Neutral
-ITC,2026-11-30,"British American Tobacco to Sell 6.3% ITC Hotels Stake for ₹2,289 Crore Through 30 November Block Deal",Kotak Neo,-0.4404,Negative
-ITC,2026-11-30,"ITC Hotels shares jump 8% after BAT clean out trade worth ₹2,367 crore in block window",CNBC TV18,0.7096,Positive
-ITC,2026-11-30,"ITC shares jump 6.5% after ₹2,367-cr block deal, BAT likely exits stake",FlipItMoney,0.3182,Positive
-ITC,2026-11-30,"ITC Hotels shares jump 9% as shares change hands in ₹2,367-cr block deal",Business Standard,0.5423,Positive
-ITC,2026-11-30,ITC (NSEI:ITC) Stock Could Be 45% Overvalued On Cash Flow,Simply Wall St,0.0,Neutral
-ITC,2026-11-30,British American Tobacco completes ITC Hotels exit; block deal proceeds to reduce debt,Moneycontrol.com,-0.6597,Negative
-ITC,2026-11-30,"BAT sells remaining 6.28% stake in ITC Hotels via block trade for ₹2,340 crore",BusinessLine,-0.4404,Negative
-ITC,2026-11-30,ITC Hotels Share Price Jumps Over 7% Amid Block Deal Buzz. BAT Likely Sells Balance 6.28% Stake,NDTV Profit,0.3182,Positive
-ITC,2026-11-30,British American Tobacco sells remaining 6.3% stake in ITC Hotels through block deal,Livemint,-0.4404,Negative
-ITC,2026-11-30,"ITC Hotels shares jump 7% as BAT eyes full exit via ₹2,288-cr block deal; stock up 28% in 6 months; Buy, sell or hold?",Livemint,0.3182,Positive
-ITC,2026-11-30,"ITC Hotels shares rise over 9%, approach 52-week high; here's why",Business Today,0.5267,Positive
-ITC,2026-11-30,"ITC Hotels Block Deal: BAT Likely Exits as Rs 2,367 Crore Shares Change Hands, Stock Surges 6.5 Percent",theopenpress.in,0.4215,Positive
-ITC,2026-11-30,"ITC Hotels Shares Jump After ₹2,367 Crore Block Deal, BAT Likely Exits Company",theopenpress.in,0.3182,Positive
-ITC,2026-11-30,ITC Hotels shares jump 7.2% on block deal; BAT to sellout 6.3% stake,ET Now,0.3182,Positive
-ITC,2026-11-30,BAT ITC Hotels Exit: BAT Launches $247 Million Block Deal to Sell 6.28% Stake,theopenpress.in,-0.4404,Negative
-ITC,2026-11-30,"ITC Hotels Shares Rally Over 9%, Nears 52-Week High After BAT's Complete Stake Exit; Check All Details",Goodreturns,0.6369,Positive
-ITC,2026-11-30,"ITC Hotels shares in focus as BAT eyes complete exit through Rs 2,286 crore block deal",The Economic Times,-0.1779,Negative
-RELIANCE,2026-09-01,Reliance Industries shares contribute to Nifty recovery; Jefferies sees 53% upside - CNBC TV18,LinkedIn,0.5994,Positive
-RELIANCE,2026-09-04,"Reliance rises 2% to be among top Nifty gainers, stock crosses key technical level",Moneycontrol.com,0.6908,Positive
+ITC,2026-11-30,"ITC Hotels shares surge 6.5% after Rs 2,367-crore block deal; BAT likely exits, ITC gains",TradingView,0.6486,Positive
+ITC,2026-11-30,"ITC Hotels shares jumps 8% after BAT’s ₹2,367 cr block deal exit",TradingView,0.3182,Positive
+ITC,2026-11-30,"ITC Hotels Gain Over 7% After 13.08 Crore Shares Changed Hands Through a Block Deal Worth ₹2,367 Crore",Kotak Neo,0.4019,Positive
+ITC,2026-12-01,"ITC, Coforge: Kotak Neo's Shrikant Chouhan sees value in two stocks",Business Standard,0.34,Positive
+ITC,2026-12-02,ITC Share Price Falls 2.01%: Price Action and Fundamentals,Univest,-0.0772,Negative
+ITC,2026-12-03,"Happiest Minds shares surge nearly 12% after CCI approves ITC Infotech stake acquisition, merger",Moneycontrol.com,0.9118,Positive
+ITC,2026-12-04,ITC HOTELS LIMITED Share Price - Live NSE: ITCHOTELS Stock Price & Chart,Upstox,-0.1111,Negative
+ITC,2026-12-05,ITC Ltd. is Rated Hold by MarketsMOJO,MarketsMojo,0.0,Neutral
+ITC,2026-12-07,ITC (NSEI:ITC) Could Be Near A Premium Tea And Wellness Deal,Simply Wall St,0.4404,Positive
+RELIANCE,2026-09-08,"Reliance Industries Ltd (RELIANCE) Share Price Today, Live Chart and News",TechGraph,0.296,Positive
 RELIANCE,2026-09-11,Atmastco Secures ₹66 Crore Reliance Order; Shares Rise 4.78%,HDFC Sky,0.7579,Positive
 RELIANCE,2026-09-11,Reliance Industries Ltd drops for fifth straight session,Business Standard,-0.1531,Negative
+RELIANCE,2026-09-17,Reliance Industries Share Price In Focus After Fuel Export Tax Cut,Kotak Neo,0.0258,Neutral
 RELIANCE,2026-09-24,"Reliance Industries down 2%, at 17-month low; what's making Street nervous?",Business Standard,-0.4939,Negative
-RELIANCE,2026-09-24,"Reliance Industries eyes ₹10,000 crore 10-year bond sale at 7.90%: Bankers",Business Standard,0.0,Neutral
-RELIANCE,2026-09-25,Stock of the day - Reliance Industries Ltd Target Rs. 19 - Religare Broking Ltd,Investment Guru India,0.0,Neutral
 RELIANCE,2026-09-28,"Reliance Share Price Hits 52-Week Low Below ₹1,200: Why RIL Stock Is Falling",Kotak Neo,-0.128,Negative
 RELIANCE,2026-09-29,Reliance Industries fell 25% this year: Which mutual funds have the highest exposure — and should you be worried?,Livemint,-0.296,Negative
 RELIANCE,2026-10-06,Reliance Industries' share price jumps 2.75%: Eight possible factors behind today’s rally,Upstox,0.802,Positive
 RELIANCE,2026-10-06,Reliance Industries gains 3% as Jio IPO plan fuels hopes of value unlocking,Business Standard,0.7717,Positive
-RELIANCE,2026-10-06,"Stock markets trade higher, led by bank stocks, Reliance Industries",The Hindu,0.0,Neutral
 RELIANCE,2026-10-06,Reliance Industries Shares Gain 4% in Two Sessions as Jio IPO Nears,Kotak Neo,0.5719,Positive
-RELIANCE,2026-10-08,RIL Shares Fall 2% on Elon Musk's 'Ambani' Allegations,Rediff MoneyWiz,-0.0772,Negative
-RELIANCE,2026-10-08,Reliance could be a cheaper way to own Jio after telecom unit's listing,Business Standard,0.0,Neutral
+RELIANCE,2026-10-06,"Stock markets trade higher, led by bank stocks, Reliance Industries",The Hindu,0.0,Neutral
 RELIANCE,2026-10-09,Reliance Industries Share Price Hits 52-Week Low: 5 Reasons Behind The RIL Stock Decline,Kotak Neo,-0.34,Negative
 RELIANCE,2026-10-09,Reliance Shares Fall 2% Amid Musk–Govt Satcom Row,HDFC Sky,-0.0772,Negative
 RELIANCE,2026-10-12,Reliance Industries hits 18-month low; stock down 28% from January high,Business Standard,-0.2732,Negative
 RELIANCE,2026-10-12,"RIL shares: Reliance Industries stock slides 6% in a month, can Jio Platforms IPO aid the bounce back? Experts' views",TradingView,0.296,Positive
 RELIANCE,2026-10-14,"Jio listing could trigger 47% upside in Reliance Industries stock, says Religare",Moneycontrol.com,0.0,Neutral
 RELIANCE,2026-10-14,Reliance Industries shares rally 3% as Jio IPO details emerge: What is value unlocking and how will investors benefit?,Upstox,0.8625,Positive
-RELIANCE,2026-10-15,"India's Reliance, Airtel rally as Jio Platforms IPO recasts valuations",Reuters,0.4588,Positive
-RELIANCE,2026-10-15,"Reliance Jumps 3% as Jio Sets IPO Price Band at ₹1,065–1,119",HDFC Sky,0.4588,Positive
 RELIANCE,2026-10-15,"Reliance Industries shares jump 3% as Jio IPO price band, record Rs 30,213 crore issue boost sentiment",Moneycontrol.com,0.8442,Positive
-RELIANCE,2026-10-15,Jio IPO Has Reliance Shares Rising 3%: Will the Rally Last Till the October 28 Listing?,NiftyTrader,0.6369,Positive
+RELIANCE,2026-10-15,"Reliance Jumps 3% as Jio Sets IPO Price Band at ₹1,065–1,119",HDFC Sky,0.4588,Positive
+RELIANCE,2026-10-15,"India's Reliance, Airtel rally as Jio Platforms IPO recasts valuations",Reuters,0.4588,Positive
 RELIANCE,2026-10-15,"Jio Platforms IPO effect: Reliance Industries, Network18, RIIL shares surge up to 13%",Upstox,0.6908,Positive
+RELIANCE,2026-10-15,Jio IPO Has Reliance Shares Rising 3%: Will the Rally Last Till the October 28 Listing?,NiftyTrader,0.6369,Positive
+RELIANCE,2026-10-16,Reliance Industries shares climb 3% as Jio Platforms sets IPO price band,BusinessLine,0.296,Positive
 RELIANCE,2026-10-21,Reliance Industries Share Price Rises 1% As Jio IPO Opens; RIL Down 23% YTD,Kotak Neo,0.5267,Positive
 RELIANCE,2026-10-21,Reliance Industries stock surges 2% as Jio IPO gets fully subscribed in 100 minutes,The Times of India,0.5423,Positive
 RELIANCE,2026-10-21,JIO IPO - Reliance Industries Shares Gain more than 1% after India's Largest IPO opens for subscription,India Infoline,0.5719,Positive
 RELIANCE,2026-10-21,"Reliance Industries shares jump 2.5% on Jio Platforms IPO opening today; Should you buy RIL now? GMP, price band, more",TradingView,0.6369,Positive
 RELIANCE,2026-10-27,Bell-ringing ceremony marks the stock market debut of Jio Platforms Limited,Facebook,-0.2263,Negative
-RELIANCE,2026-10-27,"In the wake of Reliance Jio's listing, what are India's biggest share offerings?",Reuters,0.296,Positive
 RELIANCE,2026-10-27,Reliance Industries Q2 Results Preview: 30 October Board Meeting To Review Earnings And Proposed Debt Fundraising Through NCDs,Kotak Neo,-0.3612,Negative
+RELIANCE,2026-10-27,"In the wake of Reliance Jio's listing, what are India's biggest share offerings?",Reuters,0.296,Positive
 RELIANCE,2026-10-28,Reliance Industries Shares Fall 2% After Jio Platforms Listing; Q2 Results on October 30,India Infoline,-0.0772,Negative
 RELIANCE,2026-10-28,"Jio Financial, Reliance Shares Fall Up To 2%; Here Are The Potential Reasons",Kotak Neo,-0.0772,Negative
+RELIANCE,2026-10-28,Reliance Industries shares slip 2% amid Jio Platforms IPO listing / Key RIL targets and levels to watch,TradingView,0.296,Positive
 RELIANCE,2026-11-01,Reliance Industries Q2 Profit Beats Estimates by Nearly 20%; Shares Surge as Much as 6.2% in Early Trading,BigGo Finance,0.8481,Positive
-RELIANCE,2026-11-01,Reliance Industries shares surge to 8%; here's how high the stock can go - CNBC TV18,LinkedIn,0.6908,Positive
-RELIANCE,2026-11-01,Reliance shares jump 7% as brokerages maintain bullish view after Q2 results,TradingView,0.802,Positive
 RELIANCE,2026-11-01,"Reliance shares: Buy, sell or hold after Q2 results 2026? RIL stock up 384% in 10 yrs! Brokerages advice to investors",TradingView,0.3595,Positive
-RELIANCE,2026-11-02,"RIL shares skyrocket 11.6% to ₹1,300: Q2 earnings fire up the market heavyweight; m-cap tops ₹17.59 lakh crore",Upstox,0.4767,Positive
-RELIANCE,2026-11-02,"Reliance Industries shares jump nearly 12% after record Q2 results; top Nifty gainer, biggest index contributor",Moneycontrol.com,0.872,Positive
-RELIANCE,2026-11-02,Reliance shares jump over 7%: Why RIL stock is rallying today,India Today,0.6369,Positive
-RELIANCE,2026-11-02,"Reliance stock jumps past key resistance level, analysts see 33% upside",Moneycontrol.com,0.4588,Positive
+RELIANCE,2026-11-01,Reliance shares jump 7% as brokerages maintain bullish view after Q2 results,TradingView,0.802,Positive
+RELIANCE,2026-11-02,"Reliance Industries shares jump nearly 12% after record Q2 results; top Nifty gainer, biggest index...",Moneycontrol.com,0.872,Positive
 RELIANCE,2026-11-02,"Reliance Industries stock outlook bullish on strong O2C earnings, steady Jio growth; check target prices,...",Moneycontrol.com,0.836,Positive
-RELIANCE,2026-11-02,"Reliance Industries shares jump 6%, set for biggest single-day gain since January 2024 after Q2 earnings beat",CNBC TV18,0.8481,Positive
-RELIANCE,2026-11-02,"India's Reliance posts best day in over six years as oil business, Jio Platforms lift outlook",Reuters,0.6369,Positive
+RELIANCE,2026-11-02,"RIL shares skyrocket 11.6% to ₹1,300: Q2 earnings fire up the market heavyweight; m-cap tops ₹17.59 lakh crore",Upstox,0.4767,Positive
+RELIANCE,2026-11-02,"Reliance stock jumps past key resistance level, analysts see 33% upside",Moneycontrol.com,0.4588,Positive
 RELIANCE,2026-11-02,Reliance Industries Share Price Rises 6.36%: Goldman Sachs Sees 58% Upside,India Infoline,0.5267,Positive
-RELIANCE,2026-11-02,Why is Reliance Industries stock surging today? By Investing.com,Investing.com India,0.0,Neutral
-RELIANCE,2026-11-02,Reliance Industries Share Price Jumps Over 6%: Top 5 Reasons Behind Its Sharpest Single-Day Rally in Over 2 Years,Dalal Street Investment Journal,0.8402,Positive
+RELIANCE,2026-11-02,"Reliance Industries shares jump 6%, set for biggest single-day gain since January 2024 after Q2 earnings beat",CNBC TV18,0.8481,Positive
+RELIANCE,2026-11-02,Reliance shares jump over 7%: Why RIL stock is rallying today,India Today,0.6369,Positive
+RELIANCE,2026-11-02,"India's Reliance posts best day in over six years as oil business, Jio Platforms lift outlook",Reuters,0.6369,Positive
 RELIANCE,2026-11-02,"Reliance Industries shares surge most in 9 months, add over ₹1 lakh crore to market cap after Q2 results",ET EnergyWorld,0.6908,Positive
-RELIANCE,2026-11-02,"Reliance shares may climb to Rs 1,575 in 3-4 months, says Manas Jaiswal",Moneycontrol.com,0.296,Positive
-RELIANCE,2026-11-02,"Reliance Industries takes the wheel, surges 12% to steer benchmarks higher",Business Standard,0.5423,Positive
+RELIANCE,2026-11-02,Why is Reliance Industries stock surging today? By Investing.com,Investing.com India,0.0,Neutral
+RELIANCE,2026-11-02,"Reliance shares may climb to Rs 1,575 in 3-4 months, says Manas Jaiswal",TradingView,0.296,Positive
 RELIANCE,2026-11-02,Reliance Industries shares flying! Massive Monday jump for RIL stock - 6% surge strong Q2 results / Book profit or wait?,TradingView,0.923,Positive
-RELIANCE,2026-11-02,"Reliance Industries adds 762 points to Sensex, 198 to Nifty in single-day rally",Moneycontrol.com,0.6908,Positive
-RELIANCE,2026-11-02,Reliance shares jump as brokerages maintain bullish view after Q2 results,BusinessLine,0.802,Positive
 RELIANCE,2026-11-02,QUICK TAKE / Seven Things to Know About Reliance Industries’ Nearly 12% Share Rally,Open Magazine,0.6369,Positive
-RELIANCE,2026-11-02,"Reliance Ind in focus after results; Cyclone Murasu, 12 stocks for Samvat 2083, new airfare rules and more",LinkedIn,0.0,Neutral
-RELIANCE,2026-11-02,"Reliance Industries m-cap tops Rs 17.5 lakh crore, shares surge nearly 12% after Q2 results; biggest gain in 6 yrs",Moneycontrol.com,0.8885,Positive
-RELIANCE,2026-11-02,Massive surge! Reliance Industries shares up 12% after Q2; add Rs.2 lakh cr in mcap - when did RIL last rally this much?,TradingView,0.8398,Positive
 RELIANCE,2026-11-02,Nifty gained in 17 of 20 instances after Reliance Industries' stock surged 5% or more,Moneycontrol.com,0.6486,Positive
+RELIANCE,2026-11-02,"Reliance Industries adds 762 points to Sensex, 198 to Nifty in single-day rally",Moneycontrol.com,0.6908,Positive
 RELIANCE,2026-11-02,Reliance Industries shares rise 7% after record Q2 profit,Multibagg AI,0.765,Positive
-RELIANCE,2026-11-02,Reliance Shares Soar 12% on Record Quarterly Profit,Rediff MoneyWiz,0.836,Positive
+RELIANCE,2026-11-02,Massive surge! Reliance Industries shares up 12% after Q2; add Rs.2 lakh cr in mcap - when did RIL last rally this much?,TradingView,0.8398,Positive
 RELIANCE,2026-11-03,"Reliance Industries Share Price Dips After Rally Despite Record Q2 FY27 Profit Of ₹29,550 Crore",Kotak Neo,0.6499,Positive
-RELIANCE,2026-11-03,"Reliance shares: After massive 12% surge, Mukesh Ambani's RIL stock slips from biggest single-day rally since 2020; buy?",TradingView,0.7579,Positive
 RELIANCE,2026-11-03,"Reliance Industries Share Price Jumps 12% After Q2 Results Beat Estimates, Analyst Sentiment Turns Positive",Kotak Neo,0.8834,Positive
+RELIANCE,2026-11-03,"Reliance shares: After massive 12% surge, Mukesh Ambani's RIL stock slips from biggest single-day rally since 2020; buy?",TradingView,0.7579,Positive
 RELIANCE,2026-11-03,Reliance Industries shares: Another record! RIL biggest on MTF book with 60% jump; dethrones HDFC Bank / Buy or sell?,TradingView,0.7712,Positive
 RELIANCE,2026-11-03,"Reliance Shares Jump 12%, Making Mukesh Ambani Asia’s Richest at $88.8 Billion",NiftyTrader,0.8225,Positive
-RELIANCE,2026-11-03,Reliance shares jump 11.6%: Can the rally continue?,Business Standard,0.802,Positive
-RELIANCE,2026-11-03,"Reliance shares in focus for 2nd session, SAMCO flags historical rally pattern",BusinessLine,0.6369,Positive
 RELIANCE,2026-11-04,Reliance Industries shares are now biggest in the MTF book after 60% jump in a single session,CNBC TV18,0.6369,Positive
-RELIANCE,2026-11-05,Reliance Industries Shares Surge 11.6% After Record Q2,Construction World,0.7845,Positive
-RELIANCE,2026-11-06,"Reliance Industries Limited share price holds near ₹1,315 / Market News & Analysis",Multibagg AI,0.0772,Positive
-RELIANCE,2026-11-06,Reliance Industries to host investor meet at JM Financial forum on Nov 17,scanx.trade,0.0,Neutral
 RELIANCE,2026-11-12,"Reliance Industries Plans ₹43,000 Crore Coal Gasification Project In Andhra Pradesh, Eyes 40,000 Jobs",Kotak Neo,0.0,Neutral
 RELIANCE,2026-11-13,"Reliance Industries shares rebound 15% in November, add Rs.2.38 lakh crore in market value; what's changed?",TradingView,0.5574,Positive
 RELIANCE,2026-11-18,Reliance Shares Rally 17% in 11 Sessions: What’s Behind the Rs 2.74 Lakh Crore Gain?,NiftyTrader,0.7717,Positive
 RELIANCE,2026-11-18,Reliance Industries on course for longest winning streak in 19 years,TradingView,0.5267,Positive
 RELIANCE,2026-11-20,Reliance Industries Promoters Buy 4.26 Lakh Shares as Stock Rebounds Nearly 14% in a Month,Kotak Neo,0.296,Positive
-RELIANCE,2026-11-23,Reliance Industries promoter group buys 14.27 lakh shares worth ₹194 crore,CNBC TV18,0.4767,Positive
-RELIANCE,2026-11-24,Reliance Industries Promoters Buy Rs 194 Cr Worth Of Shares In Two Sessions,TradingView,0.4767,Positive
+RELIANCE,2026-11-20,Reliance Industries promoters increase holdings: Check details,CNBC TV18,0.3182,Positive
+RELIANCE,2026-11-22,"Indian billionaire Mukesh Ambani's family buys 426,000 Reliance shares as stock jumps 14%",Billionaires.Africa,0.6369,Positive
+RELIANCE,2026-11-24,Reliance Industries Promoters Buy Rs 194 Cr Worth Of Shares In Two Sessions,BW Businessworld,0.4767,Positive
+RELIANCE,2026-11-25,Reliance Industries Share Price rise and valuation view,Univest,0.5267,Positive
 RELIANCE,2026-11-25,Reliance Industries Share Price Prediction,Univest,0.296,Positive
-RELIANCE,2026-11-26,Reliance Industries Share Price rise and valuation view,Univest,0.5267,Positive
-RELIANCE,2026-11-27,Reliance Industries Share Price Prediction for Monday: Key Levels for 30 Nov 2026,Univest,0.296,Positive
-RELIANCE,2026-11-28,"Reliance Industries: Rs 1,371.13 Defines December Caution",Multibagg AI,0.0,Neutral
 RELIANCE,2026-11-28,Reliance Industries (NSEI:RELIANCE) Stock May Be Fully Priced On Earnings,Simply Wall St,0.0,Neutral
-RELIANCE,2026-11-29,"Weekly Review: Reliance Industries, HDFC Bank and TCS Record Significant Market Cap Gains Despite Market Decline",Hindusthan Samachar English,0.7657,Positive
-RELIANCE,2026-11-30,Reliance Industries Share Price Prediction for Tomorrow: 1 Dec,Univest,0.296,Positive
-SBIN,2026-09-03,"SBI, HDFC Bank, ICICI Bank Shares Rise; Bank Nifty Up 0.7% On FCNR-B Inflows",Kotak Neo,0.7269,Positive
-SBIN,2026-09-06,"NSE IPO countdown begins: SBI, IFCI, GIC Re, Bank of Baroda shares in focus after SEBI nod",Upstox,0.296,Positive
-SBIN,2026-09-07,"NSE IPO effect: SBI, NIACL, GIC Re, Bank of Baroda, IFCI in focus as SEBI clears NSE's ₹30,000 crore IPO",Kotak Neo,0.0772,Positive
+RELIANCE,2026-12-02,"RIL Share Price Recovers From October Low as Reliance Promoters Buy 87.17 Lakh Shares Worth ₹1,200 Crore",Kotak Neo,0.4939,Positive
+RELIANCE,2026-12-03,Reliance Industries Share Price Prediction for Tomorrow: Key Levels for 4 Dec 2026,Univest,0.296,Positive
+RELIANCE,2026-12-04,"Reliance Industries set for breakout in returns after a decade, Morgan Stanley says projecting 28% upside",CNBC TV18,0.0,Neutral
+RELIANCE,2026-12-04,Reliance Industries Share Price Prediction for Monday: Key Levels for 7 Dec 2026,Univest,0.296,Positive
+RELIANCE,2026-12-04,Reliance Industries Promoter Share Purchases Explained,Kalkine India,0.296,Positive
+RELIANCE,2026-12-05,"Reliance Industries, Jio Financial, Vodafone Idea, GMR Airports Share में क्या करें? / Finance Gyani",YouTube,0.296,Positive
+RELIANCE,2026-12-05,"Reliance Industries poised for multi-year earnings breakout, 18% CAGR growth seen: Morgan Stanley",ET EnergyWorld,0.5574,Positive
+RELIANCE,2026-12-06,Top 10 Most Valuable Companies Record Mixed Market-Capitalisation Trends; Reliance Industries and Banking Giants Retain Strong Positions,Hindusthan Samachar English,0.8737,Positive
+RELIANCE,2026-12-07,"Reliance Industries share price can rise 32% led by O2C, Jio, Goldman Sachs projects",CNBC TV18,0.5267,Positive
+RELIANCE,2026-12-07,"Reliance Industries stock rating: Goldman eyes 32% rally as O2C, Jio earnings growth offset retail...",Moneycontrol.com,0.6808,Positive
+RELIANCE,2026-12-07,"Citi downgrades Reliance Industries to 'neutral', raises target to ₹1,500",Business Standard,-0.4588,Negative
+RELIANCE,2026-12-07,Reliance Industries (NSEI:RELIANCE) Stock Looks Above Fair Value On Cash Flow,Simply Wall St,0.5719,Positive
+RELIANCE,2026-12-07,Reliance Industries Shares Down 15% in 2026: What to Do Now?,Univest,0.296,Positive
+RELIANCE,2026-12-07,"Hold or sell? Analysts decode the outlook for Dixon, BEL, Reliance Industries and MCX",CNBC TV18,0.0,Neutral
 SBIN,2026-09-08,"SBI, BoB, Canara Bank: 8 out of 12 Nifty PSU Bank stocks trade below 200-DMA",Business Standard,0.4019,Positive
+SBIN,2026-09-10,"NSE IPO shrinks as SBI, Bank of Baroda, MS Strategic trim their OFS size",Business Standard,0.0,Neutral
+SBIN,2026-09-11,SBI-led group of banks to provide $3.5 billion of debt financing to Vi,Business Standard,-0.3612,Negative
+SBIN,2026-09-15,"NSE IPO: SBI-Led PSUs Could Make Over ₹12,800 Crore Profit From Share Sale",Kotak Neo,0.4939,Positive
 SBIN,2026-09-16,SBI shares rise 1% as NSE IPO opens; Jefferies sees 15%+ ROE,Upstox,0.5267,Positive
-SBIN,2026-09-17,Where Could SBI Share Price Potentially be in the Next 5 Years?,Equitymaster,0.296,Positive
 SBIN,2026-09-17,"NSE IPO Impact: SBI Shares Slip As ₹22,569 Crore Issue Opens; Bank To Sell NSE Stake Worth ₹2,851 Crore",Kotak Neo,0.4767,Positive
+SBIN,2026-09-17,Where Could SBI Share Price Potentially be in the Next 5 Years?,Equitymaster,0.296,Positive
 SBIN,2026-09-27,SBI business could touch Rs 200 lakh crore by 2030 on current growth: Chairman CS Setty,Moneycontrol.com,0.3818,Positive
 SBIN,2026-09-28,SBI retains 25% debit card market share in Aug’26; HDFC Bank continues to lead credit cards,bfsi.economictimes.indiatimes.com,0.5859,Positive
 SBIN,2026-09-30,State Bank of India buys nearly 40% of Reliance's $1.35 billion debt sale,Reuters,-0.3612,Negative
 SBIN,2026-10-09,"SBI, Axis, Kotak Mahindra rise up to 3%: Read why banking stocks are gaining today",India Infoline,0.6124,Positive
-SBIN,2026-10-09,"HDFC Bank, SBI, Federal, Canara Bank up 2%; what's driving banking stocks?",Business Standard,0.0,Neutral
 SBIN,2026-10-12,Nifty Bank Share Price Falls Over 400 Points As RBI Tightens Liquidity And Bond Yields Hit A Three-Year High,Kotak Neo,0.34,Positive
-SBIN,2026-10-13,SBI Research calls for abolition of LTCG tax on equities to boost foreign capital inflows,bfsi.economictimes.indiatimes.com,0.4019,Positive
 SBIN,2026-10-19,"CareEdge Global IFSC to sell 19.8% stake to State Bank of India, NSEIX",Business Standard,0.0,Neutral
 SBIN,2026-10-21,Data breach: SBI admits exposure of its customer data on the Dark Web,The Hindu,0.296,Positive
-SBIN,2026-10-24,STATE BANK OF INDIA (SBID) Equity Price and Quote,London Stock Exchange,0.0,Neutral
-SBIN,2026-10-27,SBI data exposure puts India’s cybersecurity ecosystem under scrutiny,ET Entrepreneur,0.0,Neutral
+SBIN,2026-10-22,SBI data breach: How the bank discovered the leak and what followed,The Hindu,-0.34,Negative
+SBIN,2026-10-23,SBI data exposure puts India’s cybersecurity ecosystem under scrutiny,ET Entrepreneur,0.0,Neutral
 SBIN,2026-10-28,ICICI Lombard acquires ₹1.72 bn worth of State Bank of India shares,scanx.trade,0.4767,Positive
 SBIN,2026-10-31,"SBI Q2 FY27 Results Tuesday: Can the Bank Beat a Record Rs 21,121 Crore Profit?",NiftyTrader,0.6908,Positive
 SBIN,2026-11-03,State Bank of India quarterly profit rises; to boost cybersecurity after breach,Reuters,0.7096,Positive
+SBIN,2026-11-03,"SBI Q2 Results: Core income grows nearly 15%, asset quality stable; Stock cools from highs - CNBC TV18",LinkedIn,0.5719,Positive
 SBIN,2026-11-03,"SBI Q2 FY27 Results: Net Profit Rises 14.28%, NIM Improves and Gross NPA Falls in September Quarter",Kotak Neo,0.1027,Positive
-SBIN,2026-11-03,State Bank of India shares fall despite 14% Q2 profit rise,Multibagg AI,0.0413,Neutral
 SBIN,2026-11-03,Why SBI shares fell sharply after Q2,CNBC TV18,0.296,Positive
-SBIN,2026-11-03,"Earnings call transcript: State Bank of India Q2 2027 profit rises, stock falls 5% By Investing.com",Investing.com India,0.1779,Positive
-SBIN,2026-11-03,"SBI’s Profit Beats Estimates on Loan Growth, One-Time Gain",Bloomberg.com,0.8225,Positive
 SBIN,2026-11-03,"SBI Q2FY27 results: Net profit rose 14% on loan growth, stake sales",Business Standard,0.5574,Positive
-SBIN,2026-11-03,"SBI Q2 results: Net profit rises 14% to Rs 23,038 crore, aided by exceptional gain; NII beats estimates",Moneycontrol.com,0.8297,Positive
-SBIN,2026-11-03,"SBI Q2FY27 transcript: NIM hits 3.11%, credit growth guided at 14-15%",scanx.trade,0.6369,Positive
+SBIN,2026-11-03,"Earnings call transcript: State Bank of India Q2 2027 profit rises, stock falls 5%",Investing.com India,0.1779,Positive
+SBIN,2026-11-04,"SBI share price outlook: Brokerages bullish post Q2 results on margins, asset quality, but flag one-off...",Moneycontrol.com,0.5187,Positive
 SBIN,2026-11-04,SBI share price: Brokerages retain Buy ratings after Q2 results,BusinessLine,0.296,Positive
-SBIN,2026-11-04,"SBI share price outlook: Brokerages bullish post Q2 results on margins, asset quality, but flag one-off gains",Moneycontrol.com,0.765,Positive
 SBIN,2026-11-04,"SBI shares: Strong NII, improving margins drive analysts' optimism after Q2",Business Standard,0.8957,Positive
-SBIN,2026-11-04,"SBI net rises 14% to 23k crore, shares slip 1.8%",The Times of India,0.5267,Positive
 SBIN,2026-11-04,"SBI Q2 Results: Net Profit Rises 14.28% to ₹23,038 Crore",HDFC Sky,0.4939,Positive
+SBIN,2026-11-04,State Bank of India retains 55.56% after fund-unit sale,Multibagg AI,0.0,Neutral
 SBIN,2026-11-04,"SBI shares gain nearly 2% after Q2 results; Nomura cuts target price to Rs 1,100",TradingView,0.3612,Positive
-SBIN,2026-11-04,"RBI forms markets panel with Citi, Morgan Stanley, SBI as members",Business Standard,0.0,Neutral
-SBIN,2026-11-04,"SBI shares rise about 1.5%, top Nifty gainer as brokerages remain bullish after Q2 results",Moneycontrol.com,0.872,Positive
 SBIN,2026-11-04,SBI vs SBI Life vs SBI Cards: Which SBI Group stock emerged as the Q2 results 2026 winner? Check technical targets,TradingView,0.5859,Positive
-SBIN,2026-11-04,SBI's highest share price target indicates an upside potential of over 40% after Q2 results; Details here,CNBC TV18,0.296,Positive
 SBIN,2026-11-06,IFC extends $150 mn loan to SBI to expand farm credit among rural women,Business Standard,0.6597,Positive
-SBIN,2026-11-09,"SBI-led consortium advances Vodafone Idea loan; NaBFID to approve ₹4,000 cr, PNB and Union Bank to decide",bfsi.economictimes.indiatimes.com,0.0,Neutral
-SBIN,2026-11-09,"Bank holiday today: Are SBI, HDFC, ICICI branches closed on Monday, 9 November for Diwali? Check cities, RBI calendar",Livemint,0.4019,Positive
-SBIN,2026-11-11,"SBI, IOB, PNB shares fly high; NIFTY PSU Bank index surges 15% in a month",Upstox,0.8455,Positive
-SBIN,2026-11-12,"SBI shares gain 1%, among top Nifty gainers, as brokerages bullish on loan growth, profitability outlook",Moneycontrol.com,0.9313,Positive
+SBIN,2026-11-12,"SBI shares gain 1%, among top Nifty gainers, as brokerages bullish on loan growth, profitability outlook",TradingView,0.9313,Positive
 SBIN,2026-11-12,Nifty 50 Gainer SBI Retains Bullish Ratings From CLSA and Goldman After Investor Meet,NiftyTrader,0.6908,Positive
 SBIN,2026-11-18,"SBI trades firm in down market, stock up 16% in Nov; brokerages stay upbeat",Business Standard,0.0,Neutral
 SBIN,2026-11-18,"SBI Funds, Punjab National Bank enter into distribution partnership",Business Standard,0.0,Neutral
+SBIN,2026-11-20,"SBI, PNB, 3 other PSBs zoom up to 27% in Nov; here's what tech analysts say",Business Standard,0.0,Neutral
 SBIN,2026-11-21,State Bank of India Share,Univest,0.296,Positive
 SBIN,2026-11-21,State Bank Of India (NSEI:SBIN) Stock Could Be 32% Overvalued On Return Concerns,Simply Wall St,0.0,Neutral
 SBIN,2026-11-22,State Bank of India Share Price Target 2026,Univest,0.296,Positive
-SBIN,2026-11-23,State Bank Of India Share Price: Price Fall and Valuation,Univest,-0.0772,Negative
-SBIN,2026-11-23,State Bank of India to hold investor interaction on Nov 30,scanx.trade,0.0,Neutral
 SBIN,2026-11-27,Why Is SBI Share Price Falling? Key Reasons 2026,Univest,0.1531,Positive
+SBIN,2026-12-01,State Bank Of India Share Price Today: SBIN Falls 2.05%,Univest,-0.0772,Negative
+SBIN,2026-12-03,"PNB, SBI Share Prices Under Pressure as PSU Bank Stocks Extend Losses Ahead of RBI Monetary Policy Decision",Kotak Neo,-0.2732,Negative
+SBIN,2026-12-03,State Bank Of India (NSEI:SBIN) Stock Could Be 28% Overvalued On Excess Returns,Simply Wall St,0.0,Neutral
+SBIN,2026-12-04,"ICICI Bank vs SBI Share: P/E, ROE, Q2 Profit and Dividend Check",Univest,0.6369,Positive
+SBIN,2026-12-05,State Bank of India is Rated Hold by MarketsMOJO,MarketsMojo,0.0,Neutral
+TCS,2026-09-08,TCS falls 1% as JM Fin expects macro pressures to stay; stock down 30% YTD,Business Standard,-0.5859,Negative
+TCS,2026-09-08,TCS Wins ₹122.6 Crore Odisha Govt Bid; Shares Rise 0.10%,HDFC Sky,0.7096,Positive
+TCS,2026-09-21,Where will TCS Stock be in the Next 5 Years?,Equitymaster,0.0,Neutral
+TCS,2026-09-22,TCS Dividend: Board To Consider Second Interim Payout On 8 October,Kotak Neo,0.25,Positive
+TCS,2026-09-25,TCS fixes October 14 record date for second interim dividend,scanx.trade,0.4939,Positive
+TCS,2026-09-28,"TCS Share Price Today: Stock Falls 0.86%, Down 11.78% in One Month; Q2 Results on October 8",Kotak Neo,-0.0772,Negative
+TCS,2026-09-29,Tata stocks drop amid concerns over listing; Titan and TCS lead decline,Business Standard,-0.6124,Negative
+TCS,2026-10-05,"TCS Q2 FY27 Results: Stock Down 35% in 2026, Dividend Decision on Oct 8",NiftyTrader,0.25,Positive
+TCS,2026-10-06,"TCS Q2 preview, dividend: Analysts see modest growth; PAT may rise by 13%",Business Standard,0.7003,Positive
+TCS,2026-10-07,TCS shares gain 3% ahead of Q2 results: What could turn around the stock after a 34% fall in 2026?,Upstox,0.296,Positive
+TCS,2026-10-08,India's TCS posts weakest September quarter growth in three years,Reuters,-0.1779,Negative
+TCS,2026-10-08,"TCS Q2 FY 2026-27 Results: Net Profit Rises 15% To ₹13,884 Crore; ₹12 Dividend Declared",Kotak Neo,0.6369,Positive
+TCS,2026-10-08,TCS shares jump 3% ahead of Q2 results; what to expect & how to trade?,Business Standard,0.6369,Positive
+TCS,2026-10-08,TCS Q2 FY27 Results: Dividend In Focus As ₹111 Paid In Past Year And Share Price Supports 5.3% Yield,Kotak Neo,0.6908,Positive
+TCS,2026-10-08,TCS shares jump 6%: Q2 results boost sentiment; US PERM suspension unlikely to have an impact,Upstox,0.7845,Positive
+TCS,2026-10-08,"TCS board declares second interim dividend of ₹12 per share; check record, payment dates",Upstox,0.6597,Positive
+TCS,2026-10-08,"TCS Q2 FY27 Results: AI Business Crosses $3 Billion, Dividend of Rs 12 Declared",NiftyTrader,0.25,Positive
+TCS,2026-10-08,"TCS Q2 Results Preview: Revenue, Profit, Margin In Focus As Shares Jump 3%",Kotak Neo,0.7351,Positive
+TCS,2026-10-08,"TCS Q2 results: Net profit rises 15% to ₹13,884 crore, revenue up 11.2%",Business Standard,0.4939,Positive
+TCS,2026-10-08,"TCS Q2 results: IT major posts 7.6% YoY rise in profit at ₹13,884 crore, revenue rises 11.2%",Fortune India,0.6597,Positive
+TCS,2026-10-08,"TCS Q2 profit rises 8% YoY, AI revenue crosses $3 billion",The New Indian Express,0.4939,Positive
+TCS,2026-10-09,India's TCS rises as margins steady despite AI investments,Reuters,0.296,Positive
+TCS,2026-10-09,TCS earnings lift IT stocks as demand recovery hopes boost market mood,Business Standard,0.6124,Positive
+TCS,2026-10-09,TCS Reaffirms US Hiring Plans Amid PERM Update; Shares Rise 5.06%,HDFC Sky,0.5267,Positive
+TCS,2026-10-09,"TCS Share Price Jumps 5.46% After Q2 FY27 Results; Net Profit Rises 4% QoQ to ₹13,884 Crore",India Infoline,0.8126,Positive
+TCS,2026-10-09,TCS Shares Jump Nearly 6% as Investors Reward Growth Push Despite Margin Miss,BigGo Finance,0.912,Positive
+TCS,2026-10-09,"TCS Shares Jump 4% on Strong Q2 Earnings, Valuation Surges",Rediff MoneyWiz,0.9001,Positive
+TCS,2026-10-09,Analysts caution TCS pullback may be short-lived; flag key levels to track,Business Standard,0.0,Neutral
+TCS,2026-10-09,"TCS stock outlook: Nomura sees 27% upside post Q2 results, Citi warns of downside; US visa curbs add pressure",Moneycontrol.com,-0.5574,Negative
+TCS,2026-10-09,TCS Q2 review: Analysts flag weak margins amid steady growth; stock up 5.6%,Business Standard,0.0258,Neutral
+TCS,2026-10-09,TCS shares surge over 5% after Q2 results; AI revenue crosses $3 bn,Deccan Herald,0.6908,Positive
+TCS,2026-10-09,"Accenture shares soar 70% in three months, while TCS remains flat: Decoding the IT divergence",Upstox,0.6908,Positive
+TCS,2026-10-09,"TCS shares jump over 5% after Q2 results; IT stocks rally, shrug off US visa curbs on AI, growth optimism",Moneycontrol.com,0.9231,Positive
+TCS,2026-10-09,"TCS shares rise as AI revenue offsets sluggish growth, lifts Indian IT stocks",Yahoo Finance UK,0.5106,Positive
 TCS,2026-10-11,Analysts Have Made A Financial Statement On Tata Consultancy Services Limited's (NSE:TCS) Second-Quarter Report,Simply Wall St,0.0,Neutral
+TCS,2026-10-13,"HCLTech jumps 6%, TCS surges over 5%: Why are IT stocks rising today?",India Today,0.7579,Positive
+TCS,2026-10-15,TCS Share Price Rises 2.59% on AI Launch,HDFC Sky,0.5267,Positive
+TCS,2026-10-16,TCS shares surge 4% post Q2 results; analysts split on outlook,BusinessLine,0.6908,Positive
+TCS,2026-10-23,"TCS share price surges 28% in October, hits over 7-month high; here's why",Business Standard,0.6908,Positive
+TCS,2026-11-17,TCS Named Leader in Agentic AMS by HFS Research; Shares Rise 1.7%,HDFC Sky,0.5267,Positive
+TCS,2026-11-17,"TCS, Infosys stock ratings: CLSA cautious, flags growth, margin concerns; check target prices, downside...",Moneycontrol.com,0.0516,Positive
+TCS,2026-11-18,TCS share price down 26% in 2026: Is this a buying opportunity? What do technical charts suggest? Key levels to watch,TradingView,0.6553,Positive
 TCS,2026-11-20,Tata Consultancy Services (NSEI:TCS) Stock Still Looks Discounted Despite A 26% Slide,Simply Wall St,0.0516,Positive
-TCS,2026-11-26,"Titan, Trent, TCS, Indian Hotels: Tata Group stocks in focus ahead of November 30 board meet; latest updates",Upstox,0.0,Neutral
-TCS,2026-11-26,"Share Market Today: Nifty 50, Bank Nifty / Nov 26, 2026",Liquide Blog,0.765,Positive
-TCS,2026-11-27,"TCS Outlook for the Week (November 30, 2026 – December 04, 2026)",Equitypandit,0.0,Neutral
-TCS,2026-11-27,Tata Consultancy Services (NSEI:TCS) Stock Forecast & Analyst Predictions,Simply Wall St,0.0,Neutral
-TCS,2026-11-27,"IT Stocks Slide as TCS, Infosys Drop 2% on Profit Booking",Equitypandit,-0.128,Negative
-TCS,2026-11-27,"Why IT stocks are down today? TCS, Infosys, Wipro lead losses as Sensex, Nifty fall / Time to buy for returns ahead?",Livemint,-0.4515,Negative
-TCS,2026-11-28,Tata Consultancy Services Ltd. Technical Momentum Shifts Amid Mixed Market Signals,MarketsMojo,0.0,Neutral
-TCS,2026-11-29,Why has my teachers' pension stopped? Members report missed payments after the switch to TCS,Nacionale,-0.4767,Negative
-TCS,2026-11-29,"TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details",Livemint,0.5859,Positive
-TCS,2026-11-30,"Stock to buy today: TCS (₹2,575)",BusinessLine,0.0,Neutral
-TCS,2026-11-30,TCS plans three analyst meetings across Mumbai and Chennai for December,scanx.trade,0.0,Neutral
-TMPV,2026-09-04,Tata Motors Passenger Vehicles share price: Good Buy After Q1 FY27 Results?,Univest,0.6249,Positive
+TCS,2026-11-25,"Infosys, Mphasis and TCS Shares Rally as Nifty IT Gains Over 2%; Why Are IT Stocks Rising Today?",Kotak Neo,0.8555,Positive
+TCS,2026-11-26,Tata Consultancy Services Ltd. (TCS) Share Price Rise Streak: TCS rises for a fourth consecutive session,Univest,0.6808,Positive
+TCS,2026-11-30,"Stock to buy today: TCS (₹2,575)",TradingView,0.0,Neutral
+TCS,2026-12-02,"Nifty IT Index Falls Nearly 3% Despite Global AI Rally; TCS, Infosys and Tech Mahindra Shares Decline",Kotak Neo,-0.3777,Negative
+TCS,2026-12-04,"HCL Tech, Tech Mahindra, TCS, Coforge shares gain up to 4% as IT stocks rebound; Nifty IT rallies over 2%",Moneycontrol.com,0.8555,Positive
+TCS,2026-12-05,TCS Share Price Rises 2.21% / Fundamental Analysis,Univest,0.5267,Positive
+TCS,2026-12-06,TCS (NSEI:TCS) Stock May Be Undervalued On Earnings Strength,Simply Wall St,0.4939,Positive
+TCS,2026-12-07,TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks,Kotak Neo,0.8807,Positive
+TCS,2026-12-07,"Tata Consultancy Services Ltd.: ₹4,150 Buyback, AI Revenue Tops 10%",Multibagg AI,0.7003,Positive
 TMPV,2026-09-09,Tata Motors Passenger Vehicles Ltd slips for fifth straight session,Business Standard,-0.0772,Negative
+TMPV,2026-09-18,"Tata Motors in losses, shares fall by 5.8%",CarDekho,-0.4767,Negative
+TMPV,2026-09-21,Tata Motors Passenger Vehicles allots 1 lakh equity shares under ESOP,Business Standard,0.296,Positive
+TMPV,2026-09-25,Commodity cost uncertainty bigger worry than price increase: TMPV MD,Business Standard,-0.4588,Negative
+TMPV,2026-09-27,"Tata Motors PV expects 15% market share 'very soon', eyes 20% by FY31: MD Shailesh Chandra",The Hindu,0.296,Positive
+TMPV,2026-09-27,"Tata Motors PV eyes 15% market share soon, targets 20% by FY31",Storyboard18,0.296,Positive
 TMPV,2026-09-29,Tata Motors Passenger Vehicles targets 20% market share by FY 2031 - Team-BHP,Team-BHP,0.296,Positive
-TMPV,2026-10-16,Is Now The Time To Look At Buying Tata Motors Passenger Vehicles Limited (NSE:TMPV)?,Simply Wall St,-0.2263,Negative
+TMPV,2026-10-01,"Tata Motors Passenger Vehicles Sales Rise 15% in September to 70,210 Units",HDFC Sky,0.296,Positive
+TMPV,2026-10-03,"Tata Motors PV Q2FY27: JLR wholesales up 25%, UVC domestic sales surge",scanx.trade,0.5423,Positive
+TMPV,2026-10-06,How Tata Motors’ Demerger Unlocked Value for Investors,HDFC Sky,0.34,Positive
+TMPV,2026-10-07,Tata Motors Prepares for 1 Lakh Cars a Month as Major Product Offensive Takes Shape,Autopunditz,-0.507,Negative
+TMPV,2026-10-12,"Stellantis, Tata Motors PV join hands for vehicle tech, product development",Business Standard,0.296,Positive
+TMPV,2026-11-02,Tata Motors Passenger Vehicles records 23 per cent sales growth,Manufacturing Today India,0.3818,Positive
+TMPV,2026-11-13,"Tata Motors PV Q2 FY27 results: Net loss at ₹5,531 crore YoY; margin impacted on commodity cost pressures",Upstox,-0.6249,Negative
+TMPV,2026-11-13,"TaMo PV narrows Q2 loss to ₹5,451 cr as JLR recovery offsets costs",Business Standard,-0.4215,Negative
+TMPV,2026-11-13,Earnings call transcript: Tata Motors Passenger Vehicles posts strong Q2 2026 growth,Investing.com India,0.7096,Positive
+TMPV,2026-11-13,Tata Motors Absorbs 60% of Commodity Cost Hit as PV Margins Remain Under Pressure,Autocar Professional,-0.296,Negative
+TMPV,2026-11-15,"Tata Motors PV shares crash: What led to auto stock 8% ramming, Nifty laggard; down 27% in 2026 - Buy, sell or hold?",TradingView,-0.0258,Neutral
+TMPV,2026-11-15,Tata Motors PV shares tumble 9% after Q2 results; analysts flag ‘severe headwinds’ for demand,Upstox,-0.3612,Negative
+TMPV,2026-11-16,Tata Motors PV shares plunge 9% after Q2 results; brokerages cut target,Business Standard,-0.5719,Negative
+TMPV,2026-11-16,"Tata Motors PV shares crash 9% following Q2 results, cuts JLR guidance",The New Indian Express,-0.6124,Negative
+TMPV,2026-11-16,"Tata Motors Passenger Vehicles shares crash over 9% after Rs 5,531 crore quarterly loss, Jaguar Land Rover cuts outlook",Telegraph India,-0.7783,Negative
 TMPV,2026-11-16,Why Tata Motors Passenger Vehicles Share Price is Falling,Equitymaster,0.1531,Positive
-TMPV,2026-11-22,Tata Motors Passenger Vehicles (NSEI:TMPV) Stock Forecast & Analyst Predictions,Simply Wall St,0.0,Neutral
-TMPV,2026-11-23,Tata Motors Passenger Vehicles (BSE:500570) Stock Forecast & Analyst Predictions,Simply Wall St,0.0,Neutral
-TMPV,2026-11-24,Tata Motors To Hike Passenger Vehicle Prices By 0.5% From Dec 1,Sarkaritel.com,0.0,Neutral
-TMPV,2026-11-24,"After Audi & Hyundai, Tata Motors PV announces price hike",Zee Business,0.0,Neutral
-TMPV,2026-11-24,Electric car waiting periods remain high as demand outpaces supply,Moneycontrol.com,-0.128,Negative
-TMPV,2026-11-24,Tata Motors Passenger Vehicles to raise car prices by 0.5% in December,scanx.trade,0.0,Neutral
-TMPV,2026-11-24,JSW Motors unveils new vehicle badge ahead of its Dec 3 product debut,Business Standard,0.0,Neutral
-TMPV,2026-11-24,Tata Motors To Raise Passenger Vehicle Prices By Average 0.5% From December 1,Sahi,0.0,Neutral
-TMPV,2026-11-24,"Tata Motors to raise ICE, electric vehicle prices by average 0.5% effective December 1",The Economic Times,0.4767,Positive
-TMPV,2026-11-24,"Tata Motors to Hike Car and SUV Prices 0.5% from Dec 1, 2026",PSU Connect,0.0,Neutral
-TMPV,2026-11-25,"CNG Car Sales October 2026: Sales Grow 21% to 1.24 Lakh Units, Maruti Ertiga Leads",Autopunditz,0.0,Neutral
-TMPV,2026-11-25,"Tata Motors, Hyundai Motor India to raise prices; check stock reaction",Business Today,0.0,Neutral
-TMPV,2026-11-25,"Stocks to Watch Today (Nov 25): Tata Motors, Hyundai Motor, Alembic Pharma, Gland Pharma and more",Zee Business,0.0,Neutral
-TMPV,2026-11-27,Tata Trusts Challenge Chandrasekaran’s Reappointment as Tata Sons Chairman Amid Leadership Dispute,Kotak Neo,0.1779,Positive
-TMPV,2026-11-29,Tata Motors PV seeks approval for ₹1.3 lakh crore RPTs and new ESOP,scanx.trade,0.296,Positive
-TMPV,2026-11-29,Tata Motors' Two-Business Growth Strategy Faces Different Challenges: Which Segment Will Drive Future Earnings?,Trade Brains,0.4404,Positive
-TMPV,2026-11-30,"Tata Investment, Tata Chemicals Shares Gain as Bombay HC Allows Tata Sons Board Meeting on Listing",Kotak Neo,0.5719,Positive
+TMPV,2026-11-16,"5 Stocks in Focus Today: Tata Motors, Hindalco, Eicher",HDFC Sky,0.0,Neutral
+TMPV,2026-11-16,Why is Tata Motors Passenger Vehicles stock plunging today? By Investing.com,Investing.com India,0.0,Neutral
+TMPV,2026-11-16,Tata Motors PV Shares Slide Nearly 9% as JLR Cuts FY27 Outlook After Q2 Loss,Kotak Neo,-0.4215,Negative
+TMPV,2026-11-16,"Tata Motors PV shares plunge 7%, top Nifty loser as weak JLR margins, guidance cut weigh on outlook",Moneycontrol.com,-0.7269,Negative
+TMPV,2026-11-16,"Tata Motors PV Shares Crash 9% on Q2 Loss, JLR Outlook",HDFC Sky,-0.6808,Negative
+TMPV,2026-11-17,Tata Motors Passenger Vehicles: 3 Key Takeaways for Long-Term Investors,Equitymaster,0.0,Neutral
+TMPV,2026-11-17,Tata Motors shares get hammered as Jaguar Land Rover cuts profit margin outlook,https://internationalfinance.com/,0.25,Positive
+TMPV,2026-11-18,"Tata Motors Passenger Vehicles to host analyst meetings on November 18, 2026",scanx.trade,0.0,Neutral
+TMPV,2026-11-19,Tata Motors Passenger Vehicles Limited holds No. 2 position,Multibagg AI,-0.2263,Negative
+TMPV,2026-11-20,Tata Motors Passenger Vehicles Share Price Target 2026,Univest,0.296,Positive
+TMPV,2026-11-21,What Should Investors Do About The Stock of Tata Motors Passenger Vehicles?,BusinessLine,0.0,Neutral
+TMPV,2026-12-01,"Tata Motors PV domestic sales up 5% to 57,436 units in November",ET Auto,0.0,Neutral
+TMPV,2026-12-01,"Tata Motors PV sales up 5% in Nov; EV volumes double to 15,892 units",scanx.trade,0.0,Neutral
+TMPV,2026-12-01,"Tata Motors Reports 18% YoY Growth in November 2026 Commercial Vehicle Sales to 42,028 Units",HDFC Sky,0.3818,Positive
+TMPV,2026-12-01,"Tata Motors Passenger Vehicles sales surge 5% to 62,158 units in November",Business Standard,0.5423,Positive
+TMPV,2026-12-01,"Tata Motors PV shares climb over 3% as total sales rise 5% to 62,158 units in Nov",Upstox,0.5688,Positive
+TMPV,2026-12-01,"Tata Investment, Tata Chemicals, Tata Motors Shares Rally as Tata Sons Approves ₹30,000 Crore Group Investments",Kotak Neo,0.7845,Positive
+TMPV,2026-12-01,"Tata Motors Reports 18% Rise in November Commercial Vehicle Sales to 42,028 Units; Shares Rise 1.05%",HDFC Sky,0.6808,Positive
+TMPV,2026-12-01,Tata Motors PV Shares Jump 5% on Tata Sons Listing Nod,Equitypandit,0.6369,Positive
+TMPV,2026-12-01,"Tata Motors, Mahindra Account for Nearly 70% of India's Electric Car Market Growth in 2026",Autocar Professional,0.3818,Positive
+TMPV,2026-12-01,"Tata Motors commercial vehicle sales rise 18% to 42,028 units in November",Business Standard,0.296,Positive
+TMPV,2026-12-01,"Tata Motors passenger car sales rise 5% to 62,158 in November; EV sales double to 15,892",CNBC TV18,0.296,Positive
+TMPV,2026-12-01,"Auto Sales November 2026: Tata Motors PV sales rise 5%, CV sales jump 18%; EV sales double",Zee Business,0.6369,Positive
+TMPV,2026-12-02,Tata group shares surge up to 12% on Tata Sons listing hopes,The New Indian Express,0.8176,Positive
+TMPV,2026-12-03,"India’s electric car registrations nearly double to 33,420 units in November; cumulative sales cross 3.2 lakh",BioEnergy Times,0.0,Neutral
+TMPV,2026-12-03,"Top Gainers & Losers Today, December 3, 2026 at 12:00 PM IST",HDFC Sky,-0.3818,Negative
+TMPV,2026-12-05,Tata Motors Share Price - Live NSE: TMPV Stock Price & Chart,Upstox,0.296,Positive
+TMPV,2026-12-07,Tata Motors Passenger Vehicles Ltd.,Moneycontrol.com,0.0,Neutral
+TMPV,2026-12-07,Tata Sons said to seek stake sale by group firms in IPO plan,Moneycontrol.com,0.0,Neutral

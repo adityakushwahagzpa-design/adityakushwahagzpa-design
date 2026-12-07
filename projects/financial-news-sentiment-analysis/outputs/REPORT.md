@@ -1,29 +1,29 @@
 # News Sentiment Report
 
-Generated 30 Nov 2026. 349 headlines for 10 companies, 01 Sep 2026 to 30 Nov 2026.
+Generated 07 Dec 2026. 609 headlines for 10 companies, 08 Sep 2026 to 07 Dec 2026.
 
 ## Key Results
 
-- **Headline mix:** 216 positive, 70 neutral, 63 negative.
-- **Most positive coverage:** RELIANCE (avg +0.44); **most negative:** TCS (avg +0.03).
-- **Same-day link:** correlation between daily sentiment and that day's return = **0.44** across 145 company-days.
-- **Next-day link:** correlation with the following day's return = **0.07**.
-- **Average return on positive-news days:** +0.73%; on negative-news days: -1.26%.
+- **Headline mix:** 388 positive, 105 neutral, 116 negative.
+- **Most positive coverage:** TCS (avg +0.43); **most negative:** TMPV (avg +0.06).
+- **Same-day link:** correlation between daily sentiment and that day's return = **0.41** across 265 company-days.
+- **Next-day link:** correlation with the following day's return = **0.16**.
+- **Average return on positive-news days:** +0.72%; on negative-news days: -1.15%.
 
 ## Sentiment by Company
 
 | Symbol     |   Headlines |   Avg_Sentiment |   Positive_pct |   Negative_pct |
 |:-----------|------------:|----------------:|---------------:|---------------:|
-| RELIANCE   |          87 |           0.436 |         73.563 |         13.793 |
-| HDFCBANK   |          24 |           0.39  |         87.5   |          4.167 |
-| SBIN       |          53 |           0.371 |         75.472 |          3.774 |
-| BHARTIARTL |          12 |           0.336 |         83.333 |          0     |
-| ADANIENT   |          11 |           0.265 |         54.545 |          9.091 |
-| ICICIBANK  |          18 |           0.235 |         66.667 |         11.111 |
-| TMPV       |          22 |           0.118 |         36.364 |         13.636 |
-| INFY       |          76 |           0.087 |         47.368 |         36.842 |
-| ITC        |          33 |           0.064 |         48.485 |         33.333 |
-| TCS        |          13 |           0.027 |         23.077 |         23.077 |
+| TCS        |          52 |           0.427 |         78.846 |         11.538 |
+| RELIANCE   |          84 |           0.412 |         76.19  |         14.286 |
+| ICICIBANK  |          66 |           0.321 |         74.242 |         12.121 |
+| BHARTIARTL |          56 |           0.304 |         67.857 |          8.929 |
+| SBIN       |          46 |           0.291 |         67.391 |         10.87  |
+| HDFCBANK   |          82 |           0.257 |         64.634 |         20.732 |
+| ADANIENT   |          54 |           0.238 |         51.852 |         12.963 |
+| ITC        |          52 |           0.202 |         53.846 |         26.923 |
+| INFY       |          65 |           0.116 |         47.692 |         40     |
+| TMPV       |          52 |           0.06  |         48.077 |         30.769 |
 
 ![By company](chart_sentiment_by_company.png)
 
@@ -31,23 +31,23 @@ Generated 30 Nov 2026. 349 headlines for 10 companies, 01 Sep 2026 to 30 Nov 202
 
 ## Most Positive Headlines
 
-| Symbol   | Date        | Headline                                                                                                                 |   Sentiment |
-|:---------|:------------|:-------------------------------------------------------------------------------------------------------------------------|------------:|
-| SBIN     | 12 Nov 2026 | SBI shares gain 1%, among top Nifty gainers, as brokerages bullish on loan growth, profitability outlook                 |        0.93 |
-| RELIANCE | 02 Nov 2026 | Reliance Industries shares flying! Massive Monday jump for RIL stock - 6% surge strong Q2 results / Book profit or wait? |        0.92 |
-| SBIN     | 04 Nov 2026 | SBI shares: Strong NII, improving margins drive analysts' optimism after Q2                                              |        0.9  |
-| RELIANCE | 02 Nov 2026 | Reliance Industries m-cap tops Rs 17.5 lakh crore, shares surge nearly 12% after Q2 results; biggest gain in 6 yrs       |        0.89 |
-| HDFCBANK | 08 Nov 2026 | HDFC Bank shares jump 2%, rally 12% in a month: Is leadership reset reviving investor confidence?                        |        0.89 |
+| Symbol     | Date        | Headline                                                                                                                 |   Sentiment |
+|:-----------|:------------|:-------------------------------------------------------------------------------------------------------------------------|------------:|
+| SBIN       | 12 Nov 2026 | SBI shares gain 1%, among top Nifty gainers, as brokerages bullish on loan growth, profitability outlook                 |        0.93 |
+| BHARTIARTL | 06 Nov 2026 | Airtel shares rally 3% after Q2 profit jumps 31%; 4 brokerages bullish on telecom major, check share price...            |        0.93 |
+| ITC        | 03 Nov 2026 | ITC shares jump 3%, top Nifty gainer today; strong FMCG growth offsets cigarette business concerns                       |        0.93 |
+| TCS        | 09 Oct 2026 | TCS shares jump over 5% after Q2 results; IT stocks rally, shrug off US visa curbs on AI, growth optimism                |        0.92 |
+| RELIANCE   | 02 Nov 2026 | Reliance Industries shares flying! Massive Monday jump for RIL stock - 6% surge strong Q2 results / Book profit or wait? |        0.92 |
 
 ## Most Negative Headlines
 
-| Symbol   | Date        | Headline                                                                                                        |   Sentiment |
-|:---------|:------------|:----------------------------------------------------------------------------------------------------------------|------------:|
-| INFY     | 26 Oct 2026 | Infosys stock falls after Q2 earnings miss, guidance cut, but pares loss to 1%; brokerages see margin pressure  |       -0.86 |
-| INFY     | 23 Oct 2026 | Infosys Plunges 10% in One Minute, Then Snaps Back: Inside the 10:38 AM Flash Crash                             |       -0.83 |
-| INFY     | 26 Oct 2026 | Buy or sell Infosys stock after Q2 earnings miss, guidance cut? UBS sees 23% upside, HSBC flags margin pressure |       -0.7  |
-| INFY     | 09 Sep 2026 | IT Stocks Fall Sharply As Nifty IT Drops Nearly 4%; Coforge, Infosys, TCS Among Losers                          |       -0.69 |
-| INFY     | 23 Oct 2026 | Infosys shares fall as revenue misses estimates and guidance disappoints                                        |       -0.66 |
+| Symbol     | Date        | Headline                                                                                                                |   Sentiment |
+|:-----------|:------------|:------------------------------------------------------------------------------------------------------------------------|------------:|
+| TMPV       | 16 Nov 2026 | Tata Motors Passenger Vehicles shares crash over 9% after Rs 5,531 crore quarterly loss, Jaguar Land Rover cuts outlook |       -0.78 |
+| INFY       | 26 Oct 2026 | Infosys stock falls after Q2 earnings miss, guidance cut, but pares loss to 1%; brokerages see margin...                |       -0.78 |
+| HDFCBANK   | 19 Oct 2026 | HDFC Bank falls 1.5% post Q2 show; analysts say worst over; eyes on new CEO                                             |       -0.76 |
+| BHARTIARTL | 28 Oct 2026 | Bharti Airtel pays ₹2.14 lakh penalty for verification violations                                                       |       -0.75 |
+| TMPV       | 16 Nov 2026 | Tata Motors PV shares plunge 7%, top Nifty loser as weak JLR margins, guidance cut weigh on outlook                     |       -0.73 |
 
 ## Limitations
 

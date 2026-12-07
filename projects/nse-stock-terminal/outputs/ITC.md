@@ -1,16 +1,16 @@
 # ITC Limited (ITC)
 
-**Sector:** Consumer Defensive  |  **Industry:** Tobacco  |  **Generated:** 30 Nov 2026
+**Sector:** Consumer Defensive  |  **Industry:** Tobacco  |  **Generated:** 07 Dec 2026
 
 | Metric | Value | Metric | Value |
 |:--|--:|:--|--:|
-| Price | ₹310.55 | 1Y Return | -19.4% |
+| Price | ₹304.50 | 1Y Return | -20.6% |
 | 52W High | ₹388.41 | 52W Low | ₹255.00 |
-| Market Cap | ₹389,203 cr | Beta | -0.07 |
-| P/E | 20.61x | P/B | 5.46x |
-| EV/EBITDA | 14.78x | ROE | 26.8% |
+| Market Cap | ₹381,621 cr | Beta | -0.10 |
+| P/E | 20.21x | P/B | 5.35x |
+| EV/EBITDA | 14.65x | ROE | 26.8% |
 | Net Margin | 24.4% | Debt/Equity | 0.01x |
-| Dividend Yield | 5.2% | Below 52W High | -20.0% |
+| Dividend Yield | 5.3% | Below 52W High | -21.6% |
 
 ## Revenue and Profit
 

@@ -1,16 +1,16 @@
 # ICICI Bank Limited (ICICIBANK)
 
-**Sector:** Financial Services  |  **Industry:** Banks - Regional  |  **Generated:** 30 Nov 2026
+**Sector:** Financial Services  |  **Industry:** Banks - Regional  |  **Generated:** 07 Dec 2026
 
 | Metric | Value | Metric | Value |
 |:--|--:|:--|--:|
-| Price | ₹1,685.10 | 1Y Return | 22.2% |
+| Price | ₹1,652.20 | 1Y Return | 19.9% |
 | 52W High | ₹1,685.10 | 52W Low | ₹1,195.82 |
-| Market Cap | ₹1,210,834 cr | Beta | 0.19 |
-| P/E | 20.69x | P/B | 3.10x |
+| Market Cap | ₹1,187,294 cr | Beta | 0.16 |
+| P/E | 20.72x | P/B | 3.04x |
 | EV/EBITDA | n/a | ROE | 16.5% |
 | Net Margin | 27.8% | Debt/Equity | n/a |
-| Dividend Yield | 0.7% | Below 52W High | 0.0% |
+| Dividend Yield | 0.7% | Below 52W High | -2.0% |
 
 ## Revenue and Profit
 
