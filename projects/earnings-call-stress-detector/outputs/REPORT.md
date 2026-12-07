@@ -1,26 +1,26 @@
 # Earnings Call Stress Report
 
-338 S&P 500 earnings calls (2023-01-17 to 2025-05-08), 246 companies. Source: kurry/sp500_earnings_transcripts + yfinance.
+336 S&P 500 earnings calls (2023-01-17 to 2025-05-08), 244 companies. Source: kurry/sp500_earnings_transcripts + yfinance.
 
 ## Reaction by stress quintile
 
 | stress_quintile   |   calls |   avg_abnormal |   median_abnormal |   share_negative |   avg_abs_move |
 |:------------------|--------:|---------------:|------------------:|-----------------:|---------------:|
 | Q1 calm           |      68 |          -0.58 |             -1.15 |            55.88 |           4.11 |
-| Q2                |      67 |          -0.05 |             -0.84 |            59.7  |           4.53 |
-| Q3                |      68 |           0.04 |             -0.76 |            57.35 |           5.17 |
-| Q4                |      67 |           0.92 |              0.75 |            41.79 |           3.99 |
-| Q5 stressed       |      68 |          -0.21 |             -0.18 |            50    |           4.31 |
+| Q2                |      67 |           0.13 |             -0.82 |            58.21 |           4.68 |
+| Q3                |      67 |          -0.13 |             -0.77 |            58.21 |           5.08 |
+| Q4                |      67 |           1.03 |              0.75 |            41.79 |           4.1  |
+| Q5 stressed       |      67 |          -0.39 |             -0.52 |            50.75 |           4.21 |
 
 ## Spearman correlations
 
 |                    |   rho_vs_abnormal |      p |   rho_vs_abs_move |   p_abs |
 |:-------------------|------------------:|-------:|------------------:|--------:|
-| stress_index       |             0.069 | 0.2083 |            -0.034 |  0.5379 |
-| qa_tone            |             0.043 | 0.4297 |             0.068 |  0.2095 |
-| tone_gap           |             0.159 | 0.0034 |             0.025 |  0.6527 |
-| uncertainty_per_1k |            -0.012 | 0.8328 |            -0.067 |  0.2177 |
-| evasive_per_1k     |             0.052 | 0.3432 |            -0     |  0.9969 |
+| stress_index       |             0.067 | 0.2216 |            -0.036 |  0.5135 |
+| qa_tone            |             0.045 | 0.4079 |             0.068 |  0.2148 |
+| tone_gap           |             0.157 | 0.0039 |             0.02  |  0.71   |
+| uncertainty_per_1k |            -0.012 | 0.8244 |            -0.068 |  0.2112 |
+| evasive_per_1k     |             0.053 | 0.3351 |            -0     |  0.9989 |
 
 ## Most stressed calls
 

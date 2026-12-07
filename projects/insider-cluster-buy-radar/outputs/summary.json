@@ -11,21 +11,21 @@
   "clusters": 491,
   "database": "postgresql",
   "1 week": {
-    "clusters_measured": 461,
-    "avg_excess_return_%": 2.35,
-    "median_excess_return_%": 0.93,
-    "share_beating_spy_%": 57.3
+    "clusters_measured": 460,
+    "avg_excess_return_%": 2.36,
+    "median_excess_return_%": 0.94,
+    "share_beating_spy_%": 57.4
   },
   "1 month": {
-    "clusters_measured": 461,
-    "avg_excess_return_%": 1.59,
-    "median_excess_return_%": -0.5,
-    "share_beating_spy_%": 47.7
+    "clusters_measured": 460,
+    "avg_excess_return_%": 1.61,
+    "median_excess_return_%": -0.48,
+    "share_beating_spy_%": 47.8
   },
   "3 months": {
-    "clusters_measured": 461,
-    "avg_excess_return_%": -1.15,
-    "median_excess_return_%": -5.41,
-    "share_beating_spy_%": 40.1
+    "clusters_measured": 460,
+    "avg_excess_return_%": -1.11,
+    "median_excess_return_%": -5.36,
+    "share_beating_spy_%": 40.2
   }
 }
