@@ -4,7 +4,7 @@ A scored target account list of 30 Indian D2C brands for a post-purchase logisti
 
 Part of a six-project **SDR sales toolkit** built for a Sales Development Representative role in B2B SaaS (post-purchase logistics for Indian D2C brands).
 
-**Live website:** [SDR Sales Toolkit: D2C Prospect List & Ideal Customer Profile](https://claude.ai/artifact/C3TXN5kaEaJzobMxTSt4Qo#prospects) · **Workbook:** [D2C_Prospect_List_ICP.xlsx](D2C_Prospect_List_ICP.xlsx) · **All six projects:** [sdr-sales-toolkit](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/sdr-sales-toolkit)
+**Live website:** [SDR Sales Toolkit: D2C Prospect List & Ideal Customer Profile](https://sdr-sales-toolkit.vercel.app/#prospects) · **Workbook:** [D2C_Prospect_List_ICP.xlsx](D2C_Prospect_List_ICP.xlsx) · **All six projects:** [sdr-sales-toolkit](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/sdr-sales-toolkit)
 
 | | |
 |:--|:--|

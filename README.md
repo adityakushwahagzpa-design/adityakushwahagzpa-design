@@ -69,12 +69,12 @@ Leadership of the university finance club and its 5-member core team.
 
 | Project | Problem and result | Tools |
 |:--|:--|:--|
-| **[D2C Prospect List & ICP (Sales)](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/d2c-prospect-list-icp)** | 30 Indian D2C brands scored on category RTO pain, scale and sales channels: 7 Tier A accounts, all in fashion and ethnic wear (Snitch 94.7, Libas 92.5), with the person to call first and an opening angle | Excel · [Live demo](https://claude.ai/artifact/C3TXN5kaEaJzobMxTSt4Qo#prospects) |
-| **[Logistics SaaS Outreach Plan (Sales)](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/logistics-saas-outreach-plan)** | 12-touch, 21-day sequence across email, LinkedIn and calls; 8 templates, a cold call script and 8 objection responses; 720 touches for 30 accounts x 2 contacts | Excel · [Live demo](https://claude.ai/artifact/C3TXN5kaEaJzobMxTSt4Qo#outreach) |
-| **[RTO Savings Calculator (Sales)](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/rto-savings-calculator)** | For a 30,000-order D2C brand, cutting COD RTO 5 points and moving 5 points of COD to prepaid takes RTO from 18.3% to 14.5% and saves Rs 2.84 lakh a month (Rs 34.1 lakh a year); market inputs sourced | Excel · [Live demo](https://claude.ai/artifact/C3TXN5kaEaJzobMxTSt4Qo#calculator) |
-| **[Discovery Guide & BANT Lead Scoring (Sales)](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/discovery-lead-scoring-bant)** | 12 discovery questions and a weighted BANT score: 11 of 25 sample leads qualify as SQLs for an AE demo, 12 go to nurture, 2 are disqualified | Excel · [Live demo](https://claude.ai/artifact/C3TXN5kaEaJzobMxTSt4Qo#lead-scoring) |
-| **[SDR Sales Funnel Tracker (Sales)](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/sdr-sales-funnel-tracker)** | 12 weeks of SDR activity: 3,165 dials, 11.9% connect rate, 61 meetings booked, 84% show rate, 38 SQLs; 117% of meeting target after ramp-up | Excel · [Live demo](https://claude.ai/artifact/C3TXN5kaEaJzobMxTSt4Qo#funnel) |
-| **[Post-Purchase Competitor Comparison (Sales)](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/post-purchase-competitor-comparison)** | ClickPost vs Shiprocket, Shipway, AfterShip and Narvar on 6 areas with a battlecard; weighted fit for a mid-size Indian D2C brand 4.7 vs 2.8-3.3 | Excel · [Live demo](https://claude.ai/artifact/C3TXN5kaEaJzobMxTSt4Qo#competitors) |
+| **[D2C Prospect List & ICP (Sales)](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/d2c-prospect-list-icp)** | 30 Indian D2C brands scored on category RTO pain, scale and sales channels: 7 Tier A accounts, all in fashion and ethnic wear (Snitch 94.7, Libas 92.5), with the person to call first and an opening angle | Excel · [Live demo](https://sdr-sales-toolkit.vercel.app/#prospects) |
+| **[Logistics SaaS Outreach Plan (Sales)](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/logistics-saas-outreach-plan)** | 12-touch, 21-day sequence across email, LinkedIn and calls; 8 templates, a cold call script and 8 objection responses; 720 touches for 30 accounts x 2 contacts | Excel · [Live demo](https://sdr-sales-toolkit.vercel.app/#outreach) |
+| **[RTO Savings Calculator (Sales)](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/rto-savings-calculator)** | For a 30,000-order D2C brand, cutting COD RTO 5 points and moving 5 points of COD to prepaid takes RTO from 18.3% to 14.5% and saves Rs 2.84 lakh a month (Rs 34.1 lakh a year); market inputs sourced | Excel · [Live demo](https://sdr-sales-toolkit.vercel.app/#calculator) |
+| **[Discovery Guide & BANT Lead Scoring (Sales)](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/discovery-lead-scoring-bant)** | 12 discovery questions and a weighted BANT score: 11 of 25 sample leads qualify as SQLs for an AE demo, 12 go to nurture, 2 are disqualified | Excel · [Live demo](https://sdr-sales-toolkit.vercel.app/#lead-scoring) |
+| **[SDR Sales Funnel Tracker (Sales)](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/sdr-sales-funnel-tracker)** | 12 weeks of SDR activity: 3,165 dials, 11.9% connect rate, 61 meetings booked, 84% show rate, 38 SQLs; 117% of meeting target after ramp-up | Excel · [Live demo](https://sdr-sales-toolkit.vercel.app/#funnel) |
+| **[Post-Purchase Competitor Comparison (Sales)](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/post-purchase-competitor-comparison)** | ClickPost vs Shiprocket, Shipway, AfterShip and Narvar on 6 areas with a battlecard; weighted fit for a mid-size Indian D2C brand 4.7 vs 2.8-3.3 | Excel · [Live demo](https://sdr-sales-toolkit.vercel.app/#competitors) |
 | **[Bank Transactions Analysis (SQL)](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/sql-bank-transactions-analysis)** | 4-table PostgreSQL bank database, 20 queries up to window functions and CTEs; AML rules flag 6 structuring customers and 7 reactivated dormant accounts | PostgreSQL, Python · [Live demo](https://claude.ai/artifact/S6zn4Ch5bCgmwDRhcatok9) |
 | **[Money Mule Ring Detector](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/money-mule-ring-detector)** | AML graph analytics on ~64,000 synthetic transfers; all 8 hidden rings found (GNN precision 0.91, recall 1.00) | Python, NetworkX, PyTorch Geometric, Neo4j |
 | **[AML Case Manager](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/aml-case-manager)** | 518,023 bank transfers as a graph; Cypher cycle, fan-in and fan-out rules opened 43 cases, 88% containing laundering, and caught 100% of cycles and 95–98% of fan patterns; shows which of IBM's 8 patterns rules miss | Python, Cypher (graph DB), PostgreSQL, FastAPI |
@@ -108,7 +108,7 @@ Leadership of the university finance club and its 5-member core team.
 
 **Sales Development (SDR) Projects**
 
-Six practice projects for selling post-purchase logistics software to Indian D2C brands. All six tools are on one live website: [SDR Sales Toolkit](https://claude.ai/artifact/C3TXN5kaEaJzobMxTSt4Qo) · [hub folder](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/sdr-sales-toolkit)
+Six practice projects for selling post-purchase logistics software to Indian D2C brands. All six tools are on one live website: [SDR Sales Toolkit](https://sdr-sales-toolkit.vercel.app/) · [hub folder](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/sdr-sales-toolkit)
 
 <details>
 <summary><b>D2C Prospect List & ICP</b></summary>
@@ -118,7 +118,7 @@ Six practice projects for selling post-purchase logistics software to Indian D2C
 |:--|:--|
 | **Stack** | Excel |
 | **Key Result** | 30 Indian D2C brands scored on category RTO pain, scale and sales channels: 7 Tier A accounts, all in fashion and ethnic wear (Snitch 94.7, Libas 92.5), with the person to call first and an opening angle |
-| **Website** | [Link](https://claude.ai/artifact/C3TXN5kaEaJzobMxTSt4Qo#prospects) |
+| **Website** | [Link](https://sdr-sales-toolkit.vercel.app/#prospects) |
 | **Repository** | [d2c-prospect-list-icp](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/d2c-prospect-list-icp) |
 
 </details>
@@ -131,7 +131,7 @@ Six practice projects for selling post-purchase logistics software to Indian D2C
 |:--|:--|
 | **Stack** | Excel |
 | **Key Result** | 12-touch, 21-day sequence across email, LinkedIn and calls; 8 templates, a cold call script and 8 objection responses; 720 touches for 30 accounts x 2 contacts |
-| **Website** | [Link](https://claude.ai/artifact/C3TXN5kaEaJzobMxTSt4Qo#outreach) |
+| **Website** | [Link](https://sdr-sales-toolkit.vercel.app/#outreach) |
 | **Repository** | [logistics-saas-outreach-plan](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/logistics-saas-outreach-plan) |
 
 </details>
@@ -144,7 +144,7 @@ Six practice projects for selling post-purchase logistics software to Indian D2C
 |:--|:--|
 | **Stack** | Excel |
 | **Key Result** | For a 30,000-order D2C brand, cutting COD RTO 5 points and moving 5 points of COD to prepaid takes RTO from 18.3% to 14.5% and saves Rs 2.84 lakh a month (Rs 34.1 lakh a year); market inputs sourced |
-| **Website** | [Link](https://claude.ai/artifact/C3TXN5kaEaJzobMxTSt4Qo#calculator) |
+| **Website** | [Link](https://sdr-sales-toolkit.vercel.app/#calculator) |
 | **Repository** | [rto-savings-calculator](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/rto-savings-calculator) |
 
 </details>
@@ -157,7 +157,7 @@ Six practice projects for selling post-purchase logistics software to Indian D2C
 |:--|:--|
 | **Stack** | Excel |
 | **Key Result** | 12 discovery questions and a weighted BANT score: 11 of 25 sample leads qualify as SQLs for an AE demo, 12 go to nurture, 2 are disqualified |
-| **Website** | [Link](https://claude.ai/artifact/C3TXN5kaEaJzobMxTSt4Qo#lead-scoring) |
+| **Website** | [Link](https://sdr-sales-toolkit.vercel.app/#lead-scoring) |
 | **Repository** | [discovery-lead-scoring-bant](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/discovery-lead-scoring-bant) |
 
 </details>
@@ -170,7 +170,7 @@ Six practice projects for selling post-purchase logistics software to Indian D2C
 |:--|:--|
 | **Stack** | Excel |
 | **Key Result** | 12 weeks of SDR activity: 3,165 dials, 11.9% connect rate, 61 meetings booked, 84% show rate, 38 SQLs; 117% of meeting target after ramp-up |
-| **Website** | [Link](https://claude.ai/artifact/C3TXN5kaEaJzobMxTSt4Qo#funnel) |
+| **Website** | [Link](https://sdr-sales-toolkit.vercel.app/#funnel) |
 | **Repository** | [sdr-sales-funnel-tracker](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/sdr-sales-funnel-tracker) |
 
 </details>
@@ -183,7 +183,7 @@ Six practice projects for selling post-purchase logistics software to Indian D2C
 |:--|:--|
 | **Stack** | Excel |
 | **Key Result** | ClickPost vs Shiprocket, Shipway, AfterShip and Narvar on 6 areas with a battlecard; weighted fit for a mid-size Indian D2C brand 4.7 vs 2.8-3.3 |
-| **Website** | [Link](https://claude.ai/artifact/C3TXN5kaEaJzobMxTSt4Qo#competitors) |
+| **Website** | [Link](https://sdr-sales-toolkit.vercel.app/#competitors) |
 | **Repository** | [post-purchase-competitor-comparison](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/post-purchase-competitor-comparison) |
 
 </details>

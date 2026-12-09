@@ -4,7 +4,7 @@ A discovery call guide and a lead scoring sheet that decides whether a lead goes
 
 Part of a six-project **SDR sales toolkit** built for a Sales Development Representative role in B2B SaaS (post-purchase logistics for Indian D2C brands).
 
-**Live website:** [SDR Sales Toolkit: Discovery Call Guide & BANT Lead Scoring](https://claude.ai/artifact/C3TXN5kaEaJzobMxTSt4Qo#lead-scoring) · **Workbook:** [Discovery_Lead_Scoring_BANT.xlsx](Discovery_Lead_Scoring_BANT.xlsx) · **All six projects:** [sdr-sales-toolkit](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/sdr-sales-toolkit)
+**Live website:** [SDR Sales Toolkit: Discovery Call Guide & BANT Lead Scoring](https://sdr-sales-toolkit.vercel.app/#lead-scoring) · **Workbook:** [Discovery_Lead_Scoring_BANT.xlsx](Discovery_Lead_Scoring_BANT.xlsx) · **All six projects:** [sdr-sales-toolkit](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/sdr-sales-toolkit)
 
 | | |
 |:--|:--|

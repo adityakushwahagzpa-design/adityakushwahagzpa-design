@@ -4,7 +4,7 @@ A 3-week outbound sequence for selling a post-purchase logistics platform to D2C
 
 Part of a six-project **SDR sales toolkit** built for a Sales Development Representative role in B2B SaaS (post-purchase logistics for Indian D2C brands).
 
-**Live website:** [SDR Sales Toolkit: Logistics SaaS Outbound Outreach Plan](https://claude.ai/artifact/C3TXN5kaEaJzobMxTSt4Qo#outreach) · **Workbook:** [Logistics_SaaS_Outreach_Plan.xlsx](Logistics_SaaS_Outreach_Plan.xlsx) · **All six projects:** [sdr-sales-toolkit](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/sdr-sales-toolkit)
+**Live website:** [SDR Sales Toolkit: Logistics SaaS Outbound Outreach Plan](https://sdr-sales-toolkit.vercel.app/#outreach) · **Workbook:** [Logistics_SaaS_Outreach_Plan.xlsx](Logistics_SaaS_Outreach_Plan.xlsx) · **All six projects:** [sdr-sales-toolkit](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/sdr-sales-toolkit)
 
 | | |
 |:--|:--|

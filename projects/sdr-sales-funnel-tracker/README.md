@@ -4,7 +4,7 @@ A weekly activity and pipeline tracker for one SDR's first 12 weeks: calls, conn
 
 Part of a six-project **SDR sales toolkit** built for a Sales Development Representative role in B2B SaaS (post-purchase logistics for Indian D2C brands).
 
-**Live website:** [SDR Sales Toolkit: SDR Sales Funnel & Pipeline Tracker](https://claude.ai/artifact/C3TXN5kaEaJzobMxTSt4Qo#funnel) · **Workbook:** [SDR_Sales_Funnel_Tracker.xlsx](SDR_Sales_Funnel_Tracker.xlsx) · **All six projects:** [sdr-sales-toolkit](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/sdr-sales-toolkit)
+**Live website:** [SDR Sales Toolkit: SDR Sales Funnel & Pipeline Tracker](https://sdr-sales-toolkit.vercel.app/#funnel) · **Workbook:** [SDR_Sales_Funnel_Tracker.xlsx](SDR_Sales_Funnel_Tracker.xlsx) · **All six projects:** [sdr-sales-toolkit](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/sdr-sales-toolkit)
 
 | | |
 |:--|:--|

@@ -4,7 +4,7 @@ A calculator an SDR can use on a call to show a D2C brand what failed deliveries
 
 Part of a six-project **SDR sales toolkit** built for a Sales Development Representative role in B2B SaaS (post-purchase logistics for Indian D2C brands).
 
-**Live website:** [SDR Sales Toolkit: RTO Savings Calculator for D2C Brands](https://claude.ai/artifact/C3TXN5kaEaJzobMxTSt4Qo#calculator) · **Workbook:** [RTO_Savings_Calculator.xlsx](RTO_Savings_Calculator.xlsx) · **All six projects:** [sdr-sales-toolkit](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/sdr-sales-toolkit)
+**Live website:** [SDR Sales Toolkit: RTO Savings Calculator for D2C Brands](https://sdr-sales-toolkit.vercel.app/#calculator) · **Workbook:** [RTO_Savings_Calculator.xlsx](RTO_Savings_Calculator.xlsx) · **All six projects:** [sdr-sales-toolkit](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/sdr-sales-toolkit)
 
 | | |
 |:--|:--|

@@ -4,7 +4,7 @@ A comparison of ClickPost with Shiprocket, Shipway, AfterShip and Narvar from an
 
 Part of a six-project **SDR sales toolkit** built for a Sales Development Representative role in B2B SaaS (post-purchase logistics for Indian D2C brands).
 
-**Live website:** [SDR Sales Toolkit: Post-Purchase Logistics Competitor Comparison](https://claude.ai/artifact/C3TXN5kaEaJzobMxTSt4Qo#competitors) · **Workbook:** [Post_Purchase_Competitor_Comparison.xlsx](Post_Purchase_Competitor_Comparison.xlsx) · **All six projects:** [sdr-sales-toolkit](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/sdr-sales-toolkit)
+**Live website:** [SDR Sales Toolkit: Post-Purchase Logistics Competitor Comparison](https://sdr-sales-toolkit.vercel.app/#competitors) · **Workbook:** [Post_Purchase_Competitor_Comparison.xlsx](Post_Purchase_Competitor_Comparison.xlsx) · **All six projects:** [sdr-sales-toolkit](https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/sdr-sales-toolkit)
 
 | | |
 |:--|:--|
