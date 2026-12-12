@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aditya Kushwaha — MBA (Finance)</title>
+<meta name="description" content="Aditya Kushwaha, MBA (Finance). Fund accounting, reconciliation, credit, valuation, risk, data and sales projects with live demos.">
+<meta property="og:image" content="https://raw.githubusercontent.com/adityakushwahagzpa-design/adityakushwahagzpa-design/main/assets/aditya-kushwaha-photo.jpg">
+<meta name="theme-color" content="#121110">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121110'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23e8b44c' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#121110;--bg2:#1a1817;--line:#2c2926;--text:#ede6da;--dim:#9c958a;--gold:#e8b44c;--green:#7ed6a0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.mono{font-family:"JetBrains Mono",monospace;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--gold);color:#000;padding:8px 12px;z-index:99}
+header{position:fixed;inset:0 0 auto 0;z-index:20;transition:background .3s}
+header.solid{background:rgba(18,17,16,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.logo{font-weight:600;font-size:15px}.logo span{color:var(--gold)}
+.hnav{display:flex;gap:26px;font-size:14px;color:var(--dim)}.hnav a:hover{color:var(--text)}
+.clock{display:flex;gap:8px;align-items:center}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(126,214,160,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(126,214,160,0)}100%{box-shadow:0 0 0 0 rgba(126,214,160,0)}}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:120px 28px 60px;position:relative}
+.hero .label{display:inline-flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:7px 14px;margin-bottom:34px}
+.hero-in{display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center}
+.me{width:300px;height:300px;border-radius:50%;object-fit:cover;border:1px solid var(--line);box-shadow:0 0 0 10px var(--bg),0 0 0 11px rgba(232,180,76,.55)}
+.hero h1{font-size:clamp(48px,7.2vw,106px);line-height:.95;letter-spacing:-.02em;max-width:1050px;position:relative;z-index:1}
+.hero h1 em{color:var(--gold)}
+.hero p{max-width:620px;color:var(--dim);font-size:18px;margin-top:30px}
+.hero p b{color:var(--text);font-weight:500}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:38px;align-items:center}
+.pill{padding:14px 24px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid var(--line);transition:transform .2s,background .2s}
+.pill:hover{transform:translateY(-2px)}
+.pill.gold{background:var(--gold);color:#17130a;border-color:var(--gold)}
+.pill.ghost:hover{background:var(--bg2)}
+.avail{display:inline-flex;gap:9px;align-items:center;font-size:14px;color:var(--dim);margin-left:6px}
+.cue{position:absolute;bottom:28px;left:28px;display:flex;gap:10px;align-items:center}
+.cue i{width:1px;height:38px;background:linear-gradient(var(--gold),transparent);animation:cue 1.8s infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.ticker{border-block:1px solid var(--line);overflow:hidden;padding:18px 0;white-space:nowrap}
+.ticker div{display:inline-block;animation:tick 38s linear infinite}
+.ticker span{font-family:"Instrument Serif",serif;font-size:34px;margin-right:56px;color:var(--text)}
+.ticker span small{font-family:Inter,sans-serif;font-size:13px;color:var(--dim);margin-left:10px}
+@keyframes tick{to{transform:translateX(-50%)}}
+section{padding:120px 0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:46px}
+.sh h2{font-size:clamp(40px,6vw,80px);line-height:1;letter-spacing:-.01em}
+.sh h2 em{color:var(--gold)}
+.sh p{color:var(--dim);max-width:420px}
+.wall{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 28px 30px;margin:0 -28px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.door{flex:0 0 min(420px,86vw);height:600px;scroll-snap-align:start;position:relative;border-radius:200px 200px 14px 14px;background:var(--bg2);border:1px solid var(--line);perspective:1600px;overflow:hidden}
+.inside{position:absolute;inset:0;padding:120px 26px 24px;overflow-y:auto;opacity:0;transition:opacity .4s .25s}
+.door.open .inside{opacity:1}
+.panel{position:absolute;inset:0;border-radius:200px 200px 14px 14px;transform-origin:left center;transition:transform .9s cubic-bezier(.6,.05,.2,1);z-index:2;display:flex;flex-direction:column;justify-content:space-between;padding:120px 30px 30px;cursor:pointer;background:linear-gradient(160deg,#25211d,#171513);border:1px solid #3a352f}
+.panel::before{content:"";position:absolute;left:30px;right:30px;bottom:86px;height:150px;border:1px solid #3a352f;border-radius:8px}
+.panel::after{content:"";position:absolute;right:16px;top:58%;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 18px rgba(232,180,76,.5)}
+.door.open .panel{transform:rotateY(-104deg);pointer-events:none}
+.panel .num{font-family:"Instrument Serif",serif;font-size:86px;color:var(--gold);line-height:1}
+.panel h3{font-family:"Instrument Serif",serif;font-weight:400;font-size:42px;line-height:1.05}
+.panel p{color:var(--dim);font-size:15px;margin-top:10px}
+.panel .knock{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:16px}
+.close{position:absolute;top:66px;right:50%;transform:translateX(50%);z-index:1;font-size:12px}
+.close:hover{color:var(--gold)}
+.inside h4{font-family:"Instrument Serif",serif;font-weight:400;font-size:28px;margin-bottom:14px;text-align:center}
+.proj{border-top:1px solid var(--line);padding:14px 0}
+.proj .m{font-family:"Instrument Serif",serif;font-size:26px;color:var(--gold);line-height:1.1}
+.proj .ml{font-size:12.5px;color:var(--dim)}
+.proj b{display:block;font-weight:600;font-size:15px;margin:6px 0 8px}
+.proj .ln{display:flex;gap:8px}
+.proj .ln a{font-size:12.5px;border:1px solid var(--line);border-radius:999px;padding:4px 11px}
+.proj .ln a:first-child{border-color:var(--gold);color:var(--gold)}
+.proj .ln a:hover{background:var(--line)}
+.hint{display:flex;justify-content:space-between;margin-top:6px}
+.story{display:grid;gap:0;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:110px 220px 1fr;gap:30px;padding:34px 0;border-bottom:1px solid var(--line);transition:background .3s}
+.row:hover{background:linear-gradient(90deg,rgba(232,180,76,.05),transparent)}
+.row .idx{font-family:"Instrument Serif",serif;font-size:34px;color:var(--gold)}
+.row .idx small{font-family:Inter;font-size:13px;color:var(--dim)}
+.row h3{font-family:"Instrument Serif",serif;font-weight:400;font-size:32px;line-height:1.1}
+.row .org{color:var(--dim);margin:4px 0 12px}
+.row ul{list-style:none;display:grid;gap:6px;color:#cfc8bc;font-size:15px}
+.row li::before{content:"→ ";color:var(--gold)}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.sk{border:1px solid var(--line);border-radius:14px;padding:26px;background:var(--bg2)}
+.sk h3{font-family:"Instrument Serif",serif;font-weight:400;font-size:28px;margin-bottom:14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:5px 11px;color:#cfc8bc}
+.sk ul{list-style:none;display:grid;gap:10px;font-size:14px;color:#cfc8bc}
+.sk li small{display:block;color:var(--dim)}
+.cta{text-align:center;padding:150px 28px}
+.cta h2{font-size:clamp(46px,8vw,110px);line-height:.95}
+.cta h2 em{color:var(--gold)}
+.cta p{color:var(--dim);margin:24px auto 36px;max-width:520px}
+footer{border-top:1px solid var(--line);padding:56px 0 30px}
+.fcols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px}
+.fcols h5{font-family:"JetBrains Mono",monospace;font-weight:400;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin-bottom:14px}
+.fcols a,.fcols div{display:block;font-size:14px;margin-bottom:8px;color:#cfc8bc}
+.fcols a:hover{color:var(--gold)}
+.big{font-family:"Instrument Serif",serif;font-size:44px;line-height:1}
+.fbot{display:flex;justify-content:space-between;margin-top:46px;flex-wrap:wrap;gap:12px}
+.modal{position:fixed;inset:0;z-index:50;background:rgba(8,7,6,.78);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:20px}
+.modal.on{display:flex}
+.box{width:min(560px,100%);background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:30px;position:relative}
+.box .x{position:absolute;right:18px;top:16px;font-size:22px;color:var(--dim)}
+.step{display:none}.step.on{display:block}
+.box h3{font-family:"Instrument Serif",serif;font-weight:400;font-size:36px;line-height:1.1;margin:10px 0 20px}
+.opts{display:grid;gap:10px}
+.opts button{text-align:left;border:1px solid var(--line);border-radius:10px;padding:13px 16px;font-size:15px;transition:border .2s}
+.opts button:hover,.opts button.sel{border-color:var(--gold);color:var(--gold)}
+.box input,.box textarea{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:13px 15px;color:var(--text);font:inherit;font-size:15px;margin-bottom:12px}
+.box textarea{min-height:110px;resize:vertical}
+.box input:focus,.box textarea:focus{outline:none;border-color:var(--gold)}
+.nav2{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.bar{height:2px;background:var(--line);margin-top:22px;border-radius:2px}.bar i{display:block;height:100%;background:var(--gold);transition:width .3s}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media (max-width:1100px){.me{width:210px;height:210px}}
+@media (max-width:880px){
+.hero-in{grid-template-columns:1fr;gap:0}
+.me{order:-1;width:104px;height:104px;margin-bottom:26px;box-shadow:0 0 0 5px var(--bg),0 0 0 6px rgba(232,180,76,.55)}
+.hide-m{display:none}
+.panel::before{height:70px}
+.panel::after{top:auto;bottom:180px}
+.hnav{display:none}
+.row{grid-template-columns:1fr;gap:6px}
+.skills{grid-template-columns:1fr}
+.fcols{grid-template-columns:1fr 1fr}
+.door{height:580px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="hdr">
+<div class="wrap">
+<a class="logo" href="#top">Aditya Kushwaha<span>.</span></a>
+<nav class="hnav"><a href="#work">Work</a><a href="#story">My story</a><a href="#skills">Skills</a><a href="#" data-open>Contact</a></nav>
+<div class="clock mono"><span class="dot"></span><span>Bengaluru <b class="t">--:--</b> IST</span></div>
+</div>
+</header>
+<main id="main">
+<section class="hero wrap" id="top">
+<div class="hero-in"><div class="htext">
+<div class="label mono">MBA (Finance) · Christ University · Bengaluru</div>
+<h1 class="serif">Finance work you can <em>open</em> and check.</h1>
+<p>Month-end close, fund accounting, reconciliations, credit, valuation, and risk and compliance, built as working projects with real numbers. <b>MBA (Finance), Christ University, Bengaluru.</b></p>
+<div class="actions">
+<button class="pill gold" data-open>Hire me</button>
+<a class="pill ghost" href="#work">See my work</a>
+<span class="avail"><span class="dot"></span>Available to join immediately</span>
+</div>
+</div><img class="me" src="https://raw.githubusercontent.com/adityakushwahagzpa-design/adityakushwahagzpa-design/main/assets/aditya-kushwaha-photo.jpg" alt="Aditya Kushwaha" width="300" height="300"></div>
+<div class="cue mono"><i></i>Scroll to explore</div>
+</section>
+<div class="ticker" aria-hidden="true"><div id="tk"></div></div>
+<section id="work">
+<div class="wrap">
+<div class="sh rv">
+<h2 class="serif">My work, <em>one door</em><br>per skill.</h2>
+<p>Five areas I have built projects in, from finance to sales. Swipe along the wall and open a door to see the projects, live demos and code.</p>
+</div>
+<div class="wall" id="wall"></div>
+<div class="hint mono"><span>← Swipe along the wall →</span><span class="hide-m">Click a door to open it</span></div>
+</div>
+</section>
+<section id="story">
+<div class="wrap">
+<div class="sh rv"><h2 class="serif">My <em>story</em></h2><p>Internships, leadership and education, newest first.</p></div>
+<div class="story" id="st"></div>
+</div>
+</section>
+<section id="skills" style="padding-top:20px">
+<div class="wrap">
+<div class="sh rv"><h2 class="serif">The <em>toolkit</em></h2></div>
+<div class="skills rv">
+<div class="sk"><h3>Finance &amp; Accounting</h3><div class="tags"><span>Financial statement analysis</span><span>Financial modelling &amp; DCF</span><span>Ratio analysis</span><span>Fund accounting &amp; NAV</span><span>Reconciliations</span><span>Credit appraisal</span><span>IFRS / Ind AS</span><span>Risk &amp; compliance (KYC/AML, SOX controls)</span></div></div>
+<div class="sk"><h3>Tools</h3><div class="tags"><span>Advanced Excel</span><span>VBA / macros</span><span>SQL / PostgreSQL</span><span>Python</span><span>Power BI</span><span>SAP FICO</span><span>SAP GRC</span><span>Bloomberg Terminal</span></div></div>
+<div class="sk"><h3>Certifications</h3><ul>
+<li>OCI 2025 Generative AI &amp; Data Science Professional, AI Foundations<small>Oracle · Sep 2025</small></li>
+<li>Financial Forecasting and Modelling using Excel<small>KPMG in India</small></li>
+<li>SAP GRC · SAP FICO<small>Nov 2026</small></li>
+<li>Forensic Accounting and Fraud Examination<small>West Virginia University</small></li>
+</ul></div>
+</div>
+</div>
+</section>
+<section class="cta wrap">
+<h2 class="serif rv">Need someone on your<br><em>finance</em> team?</h2>
+<p class="rv">Tell me about the role. I reply within a day.</p>
+<button class="pill gold" data-open>Start a conversation</button>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<div class="fcols">
+<div><div class="big serif">Aditya<br>Kushwaha<span style="color:var(--gold)">.</span></div></div>
+<div><h5>Work</h5><a href="#work" data-door="0">Fund Accounting &amp; Operations</a><a href="#work" data-door="1">Credit &amp; Valuation</a><a href="#work" data-door="2">Risk, Compliance &amp; Fraud</a><a href="#work" data-door="3">Data &amp; AI</a><a href="#work" data-door="4">Sales &amp; Business Development</a></div>
+<div><h5>Navigate</h5><a href="#story">My story</a><a href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/raw/main/assets/Aditya_Kushwaha_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a><a href="https://www.linkedin.com/in/aditya-kushwaha16" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/adityakushwahagzpa-design" target="_blank" rel="noopener">GitHub</a></div>
+<div><h5>Status</h5><div><span class="dot" style="display:inline-block;margin-right:8px"></span>Available</div><div class="mono">Bengaluru <span class="t">--:--</span> IST</div><a href="mailto:adityakushwahagzpa@gmail.com">adityakushwahagzpa@gmail.com</a></div>
+</div>
+<div class="fbot mono"><span>© 2026 Aditya Kushwaha · Data sets are public or synthetic, built for practice</span><a href="#top">Back to top ↑</a></div>
+</div>
+</footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Contact Aditya">
+<div class="box">
+<button class="x" data-close aria-label="Close">×</button>
+<div class="mono"><span id="sn">1</span> of 4</div>
+<div class="step on" data-s="1"><h3>What role are you hiring for?</h3><div class="opts" id="roles">
+<button>Financial analyst</button><button>Fund accounting or fund operations</button><button>Credit or equity research</button><button>Risk, compliance or KYC/AML</button><button>Finance operations (AP, AR, R2R)</button><button>Sales or business development</button><button>Something else</button></div></div>
+<div class="step" data-s="2"><h3>Where is the role?</h3><input id="co" placeholder="Company"><input id="loc" placeholder="Location (e.g. Bengaluru, hybrid)"></div>
+<div class="step" data-s="3"><h3>Who should I reply to?</h3><input id="nm" placeholder="Your name"><textarea id="msg" placeholder="Anything about the role (optional)"></textarea><input class="hp" id="hp" tabindex="-1" autocomplete="off" placeholder="Leave this empty" style="position:absolute;left:-9999px"></div>
+<div class="step" data-s="4"><h3>Almost there.</h3><p style="color:var(--dim)">This opens your email app with the details filled in. You can edit before sending.</p>
+<div class="actions" style="margin-top:22px"><a class="pill gold" id="send" href="#">Open email</a></div>
+<p class="mono" style="margin-top:18px;text-transform:none">Or write directly: adityakushwahagzpa@gmail.com</p></div>
+<div class="nav2"><button class="mono" id="back">← Back</button><button class="pill ghost" id="next">Next →</button></div>
+<div class="bar"><i id="bar" style="width:25%"></i></div>
+</div>
+</div>
+<script>
+const A="https://claude.ai/artifact/",M="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/",G="https://github.com/adityakushwahagzpa-design/",S="https://sdr-sales-toolkit.vercel.app/";
+const DOORS=[
+ {n:"01",t:"Fund Accounting & Operations",d:"Month-end close and IFRS 16 lease accounting, fund book, broker and custodian reconciliations, the daily NAV cycle and payables controls.",p:[
+  ["Month-End Close & Trial Balance","₹4.41L → ₹2.27L","profit after 9 adjusting entries; trial balance agrees at ₹91.76 lakh",A+"RYujnqGHE2LEN3378WAsTu",M+"month-end-close-trial-balance"],
+  ["IFRS 16 / Ind AS 116 Lease Accounting","₹77.27 lakh","lease liability on ₹99.46 lakh of rent; live calculator",A+"Niy3TrAqhL8FQEzQTpoMLu",M+"ifrs16-lease-accounting"],
+  ["Fund Operations Month-End Reconciliation","97.6%","of 668 records auto-cleared; ₹56.9 lakh cash gap explained",0,M+"fund-operations-reconciliation"],
+  ["Fund Accounting & Daily NAV Model","₹31.40 → ₹32.01","NAV move traced line by line for a ₹71 crore fund",0,G+"fund-accounting-nav-model"],
+  ["Accounts Payable Three-Way Match","PO · GRN · Invoice","variances flagged before payment",0,G+"ap-three-way-match"],
+  ["HDFC Flexi Cap Fund — Returns & Risk","0.78 Sharpe","best 3-year Sharpe vs 37 peer funds",0,G+"hdfc-flexi-cap-fund-analysis"]]},
+ {n:"02",t:"Credit & Valuation",d:"Loan appraisal, credit scoring, equity research and industry analysis.",p:[
+  ["Credit Appraisal Model","2.39x DSCR","₹20 crore term loan, grade CR-2",0,G+"credit-appraisal-model"],
+  ["Credit Default Prediction","Gini 0.55","turned into a 300–900 score",0,M+"credit-default-prediction-ml"],
+  ["Nippon Life India AMC — Stock Pitch","HOLD","₹1,000 target vs ₹1,040 price",0,M+"nam-india-stock-pitch"],
+  ["Indian Asset Management Industry","49%","of the ₹60,300 crore fee pool to distributors",0,M+"indian-amc-industry-deep-dive"]]},
+ {n:"03",t:"Risk, Compliance & Fraud",d:"Transaction monitoring, AML alerts, fraud detection and customer data quality.",p:[
+  ["Bank Transactions Analysis & AML Alerts","6","structuring customers flagged",A+"S6zn4Ch5bCgmwDRhcatok9",M+"sql-bank-transactions-analysis"],
+  ["AML Case Manager","43 cases","88% containing laundering",A+"P1sPiw1toRG7vbNhKzNoQB",M+"aml-case-manager"],
+  ["Real-Time Card Fraud Monitor","16,343 → 53","travel alerts after one rule fix",A+"QzY8aotauEmVLy79A1uo9R",M+"real-time-fraud-monitor"],
+  ["Customer 360 for Banking","0.992 F1","customer record matching across 3 systems",A+"TH3bhBV64x7DbEzoZr7CCi",M+"customer-360-intelligence-platform"],
+  ["Money Mule Ring Detector","8 of 8","hidden mule rings found",0,M+"money-mule-ring-detector"],
+  ["Card Fraud Detection","73%","of fraud caught reviewing 0.1% of transactions",0,M+"card-fraud-anomaly-detection"]]},
+ {n:"04",t:"Data & AI",d:"SQL, Python, Power BI and AI assistants with guardrails for banking data.",p:[
+  ["Stock Exchange Matching Engine","~500k","orders matched a second; 209 of 209 tests pass",A+"QepZJhDpb5u2N3CVH11ct3",M+"stock-exchange-matching-engine"],
+  ["AI Text-to-SQL Assistant for Banking","25 / 25","data-change attempts blocked",A+"VwD7HrFjo1dt9iPNo5iuGY",M+"ai-text-to-sql-assistant"],
+  ["Real-Time Payments Anomaly Detection","7 / 7","incidents caught in 19.9 million payments",A+"FKL5CFuR285YSbzgCNuDuA",M+"realtime-business-anomaly-detection"],
+  ["AI Revenue Forecasting Engine","6.6%","daily error in backtest",A+"HRDSJjGuvzysgtu8szUpTq",M+"ai-revenue-forecasting-engine"],
+  ["Flipkart Product Analysis","41.6%","of GMV from 9.9% of products",0,M+"flipkart-product-analysis-dashboard"],
+  ["PhonePe Transaction Insights","Power BI","transaction insights dashboard",0,G+"phonepe-transaction-insights-dashboard"]]},
+ {n:"05",t:"Sales & Business Development",d:"Prospect lists, outreach plans, ROI pitches in rupees, lead scoring, pipeline tracking and competitor battlecards for B2B SaaS.",p:[
+  ["D2C Prospect List & ICP","7 Tier A","of 30 D2C brands scored; all in fashion and ethnic wear",S+"#prospects",M+"d2c-prospect-list-icp"],
+  ["Outbound Outreach Plan","12 touches","over 21 days by email, LinkedIn and calls",S+"#outreach",M+"logistics-saas-outreach-plan"],
+  ["RTO Savings Calculator","₹2.84L a month","saved when failed deliveries fall from 18.3% to 14.5%",S+"#calculator",M+"rto-savings-calculator"],
+  ["Discovery & BANT Lead Scoring","11 of 25","sample leads qualified for an AE demo",S+"#lead-scoring",M+"discovery-lead-scoring-bant"],
+  ["SDR Sales Funnel Tracker","117%","of meeting target after ramp-up; 61 meetings from 3,165 calls",S+"#funnel",M+"sdr-sales-funnel-tracker"],
+  ["Competitor Comparison & Battlecard","4.7 / 5","ClickPost fit vs 2.8–3.3 for four rivals",S+"#competitors",M+"post-purchase-competitor-comparison"]]}
+];
+const STORY=[
+ ["2024 – 2025","Head, Arthashastra","The Finance Club, Christ University · Bengaluru",["5-member core team; 25 finance events, including 10 guest lectures","Finance Quiz and Business Case Competition with 200 participants each","2 new formats: stock market simulations and case studies"]],
+ ["Apr – Jun 2025","Summer Intern — Finance","NTPC Ltd. · Noida (EOC) · Cost Analysis and Tendering Process",["20+ vendor submissions checked against the checklist, SOP and DoP limits; 7+ outside the criteria","40+ vendor quotations compared with cost estimates and budget; 6 sent for further review","One evidence file per vendor, so every approval traced back to its documents"]],
+ ["2024 – 2026","MBA (Finance)","Christ University · Bengaluru",["KYC and Anti-Money Laundering, Risk and Compliance","Financial Risk Management, Banking and Financial Regulations"]],
+ ["Mar – May 2024","Summer Intern — Operations","NTPC Ltd. · Rihand Nagar",["50+ operational records a day across 6+ departments, about 2,000 in 8 weeks","Records updated by the end of each shift with no major errors"]],
+ ["2019 – 2022","B.Com","University of Lucknow (Lucknow Public College of Professional Studies)",["Financial and Corporate Accounting, Auditing","Income Tax and GST, Business and Company Law"]]
+];
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
+const ext='target="_blank" rel="noopener"';
+document.getElementById("wall").innerHTML=DOORS.map((d,i)=>`<div class="door" id="door${i}">
+ <div class="inside"><button class="close mono" data-shut="${i}">Close door ×</button><h4>${esc(d.t)}</h4>${d.p.map(p=>`<div class="proj"><div class="m">${esc(p[1])}</div><div class="ml">${esc(p[2])}</div><b>${esc(p[0])}</b><div class="ln">${p[3]?`<a href="${p[3]}" ${ext}>Live demo ↗</a>`:""}<a href="${p[4]}" ${ext}>Code &amp; report ↗</a></div></div>`).join("")}</div>
+ <div class="panel" tabindex="0" role="button" aria-label="Open ${esc(d.t)} door" data-knock="${i}"><div><div class="num">${d.n}</div><h3>${esc(d.t)}</h3><p>${esc(d.d)}</p></div><div class="knock mono"><span>${d.p.length} projects</span><span>Open →</span></div></div>
+</div>`).join("");
+const openDoor=i=>document.getElementById("door"+i).classList.add("open");
+document.querySelectorAll("[data-knock]").forEach(p=>{p.onclick=()=>openDoor(p.dataset.knock);p.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openDoor(p.dataset.knock)}}});
+document.querySelectorAll("[data-shut]").forEach(b=>b.onclick=()=>document.getElementById("door"+b.dataset.shut).classList.remove("open"));
+document.querySelectorAll("[data-door]").forEach(a=>a.addEventListener("click",()=>{const d=document.getElementById("door"+a.dataset.door);setTimeout(()=>{d.scrollIntoView({behavior:"smooth",inline:"start",block:"nearest"});d.classList.add("open")},500)}));
+document.getElementById("st").innerHTML=STORY.map((s,i)=>`<div class="row rv"><div class="idx">0${i+1}<small>/0${STORY.length}</small></div><div class="mono" style="padding-top:12px">${s[0]}</div><div><h3>${esc(s[1])}</h3><div class="org">${esc(s[2])}</div><ul>${s[3].map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div></div>`).join("");
+const T=["₹71 crore|fund through the daily NAV","97.6%|reconciliation records auto-cleared","2.39x|DSCR on a ₹20 crore loan","₹60,300 crore|AMC fee pool analysed","518,023|bank transfers screened","₹91.76 lakh|trial balance closed in 5 days","₹2.84 lakh|monthly saving in the RTO sales calculator","70|projects on GitHub"];
+const tk=T.map(x=>{const[a,b]=x.split("|");return`<span>${a}<small>${b}</small></span>`}).join("");document.getElementById("tk").innerHTML=tk+tk;
+function clock(){const t=new Date().toLocaleTimeString("en-GB",{timeZone:"Asia/Kolkata",hour:"2-digit",minute:"2-digit"});document.querySelectorAll(".t").forEach(e=>e.textContent=t)}clock();setInterval(clock,15000);
+const hdr=document.getElementById("hdr");addEventListener("scroll",()=>hdr.classList.toggle("solid",scrollY>40),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+const md=document.getElementById("modal");let s=1,role="";
+function show(){document.querySelectorAll(".step").forEach(e=>e.classList.toggle("on",+e.dataset.s===s));document.getElementById("sn").textContent=s;document.getElementById("bar").style.width=s*25+"%";document.getElementById("back").style.visibility=s>1?"visible":"hidden";document.getElementById("next").style.display=s<4?"":"none";
+ if(s===4){const v=id=>document.getElementById(id).value.trim();const body=`Hi Aditya,\n\nRole: ${role||"-"}\nCompany: ${v("co")||"-"}\nLocation: ${v("loc")||"-"}\n\n${v("msg")}\n\n${v("nm")}`;document.getElementById("send").href="mailto:adityakushwahagzpa@gmail.com?subject="+encodeURIComponent("Role: "+(role||"Opportunity")+(v("co")?" at "+v("co"):""))+"&body="+encodeURIComponent(body)}}
+document.querySelectorAll("[data-open]").forEach(b=>b.addEventListener("click",e=>{e.preventDefault();s=1;show();md.classList.add("on")}));
+document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>md.classList.remove("on"));
+md.onclick=e=>{if(e.target===md)md.classList.remove("on")};addEventListener("keydown",e=>{if(e.key==="Escape")md.classList.remove("on")});
+document.querySelectorAll("#roles button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#roles button").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");role=b.textContent;s=2;show()});
+document.getElementById("next").onclick=()=>{if(document.getElementById("hp").value)return;if(s<4){s++;show()}};
+document.getElementById("back").onclick=()=>{if(s>1){s--;show()}};
+</script>
+</body>
+</html>
