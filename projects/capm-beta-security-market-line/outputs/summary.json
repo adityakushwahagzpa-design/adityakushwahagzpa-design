@@ -15,8 +15,8 @@
   "median_r2": 0.36,
   "stocks_with_significant_alpha": 1,
   "market_premium_realised_pct": 2.76,
-  "sml_intercept_pct": 5.57,
-  "sml_slope_pct": 0.68,
-  "sml_t_slope": 0.06,
+  "sml_intercept_pct": 4.91,
+  "sml_slope_pct": 1.31,
+  "sml_t_slope": 0.12,
   "sml_r2": 0.0
 }
