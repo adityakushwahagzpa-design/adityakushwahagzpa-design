@@ -1,16 +1,16 @@
 # Infosys Limited (INFY)
 
-**Sector:** Technology  |  **Industry:** Information Technology Services  |  **Generated:** 07 Dec 2026
+**Sector:** Technology  |  **Industry:** Information Technology Services  |  **Generated:** 14 Dec 2026
 
 | Metric | Value | Metric | Value |
 |:--|--:|:--|--:|
-| Price | ₹1,221.90 | 1Y Return | -20.7% |
+| Price | ₹1,189.20 | 1Y Return | n/a |
 | 52W High | ₹1,616.97 | 52W Low | ₹963.23 |
-| Market Cap | ₹494,950 cr | Beta | 0.02 |
-| P/E | 16.27x | P/B | 5.08x |
-| EV/EBITDA | 967.98x | ROE | 30.0% |
+| Market Cap | ₹481,704 cr | Beta | 0.02 |
+| P/E | 15.83x | P/B | 4.94x |
+| EV/EBITDA | 982.78x | ROE | 30.0% |
 | Net Margin | 16.2% | Debt/Equity | 0.09x |
-| Dividend Yield | 4.3% | Below 52W High | -24.4% |
+| Dividend Yield | 4.4% | Below 52W High | -26.5% |
 
 ## Revenue and Profit
 

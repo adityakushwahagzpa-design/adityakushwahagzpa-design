@@ -1,9 +1,9 @@
 Symbol,Company,Sector,Price,1Y Return %,Market Cap (₹ cr),P/E,P/B,ROE %,Net Margin %,Debt/Equity,Dividend Yield %
-RELIANCE,Reliance Industries Limited,Energy,1339.0,-12.82,,22.07,1.92,8.76,6.85,0.44,0.45
-TCS,Tata Consultancy Services Limited,Technology,2664.6,-14.12,,18.68,8.1,45.57,18.22,0.1,1.8
-INFY,Infosys Limited,Technology,1221.9,-20.73,494950.0,16.27,5.08,29.95,16.22,0.09,4.26
-HDFCBANK,HDFC Bank Limited,Financial Services,869.0,-11.94,1341293.0,18.99,2.2,11.0,26.53,,1.5
-ICICIBANK,ICICI Bank Limited,Financial Services,1652.2,19.9,1187294.0,20.72,3.04,16.49,27.84,,0.73
-ITC,ITC Limited,Consumer Defensive,304.5,-20.62,381621.0,20.21,5.35,26.79,24.44,0.01,5.25
-HINDUNILVR,Hindustan Unilever Limited,Consumer Defensive,2227.9,-1.82,523465.0,49.46,10.72,21.56,22.03,0.03,1.84
-LT,Larsen & Toubro Limited,Industrials,4150.0,4.85,570993.0,31.97,5.05,17.88,5.79,1.05,0.92
+RELIANCE,Reliance Industries Limited,Energy,1283.7,,,21.16,1.84,8.76,6.85,0.44,0.47
+TCS,Tata Consultancy Services Limited,Technology,2614.5,,,18.33,7.95,45.57,18.22,0.1,1.84
+INFY,Infosys Limited,Technology,1189.2,,481704.0,15.83,4.94,29.95,16.22,0.09,4.37
+HDFCBANK,HDFC Bank Limited,Financial Services,875.0,,1350554.0,19.13,2.22,11.0,26.53,,1.49
+ICICIBANK,ICICI Bank Limited,Financial Services,1678.4,,1206271.0,20.63,3.08,16.49,27.84,,0.71
+ITC,ITC Limited,Consumer Defensive,300.6,,376733.0,20.12,5.29,26.79,24.44,0.01,5.32
+HINDUNILVR,Hindustan Unilever Limited,Consumer Defensive,2184.8,,513339.0,48.51,10.52,21.56,22.03,0.03,1.88
+LT,Larsen & Toubro Limited,Industrials,4175.5,,574502.0,32.16,5.08,17.88,5.79,1.05,0.91

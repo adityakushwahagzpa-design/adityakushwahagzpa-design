@@ -1,16 +1,16 @@
 # Reliance Industries Limited (RELIANCE)
 
-**Sector:** Energy  |  **Industry:** Oil & Gas Refining & Marketing  |  **Generated:** 07 Dec 2026
+**Sector:** Energy  |  **Industry:** Oil & Gas Refining & Marketing  |  **Generated:** 14 Dec 2026
 
 | Metric | Value | Metric | Value |
 |:--|--:|:--|--:|
-| Price | ₹1,339.00 | 1Y Return | -12.8% |
+| Price | ₹1,283.70 | 1Y Return | n/a |
 | 52W High | ₹1,584.97 | 52W Low | ₹1,158.00 |
 | Market Cap | n/a | Beta | 0.15 |
-| P/E | 22.07x | P/B | 1.92x |
-| EV/EBITDA | 12.02x | ROE | 8.8% |
+| P/E | 21.16x | P/B | 1.84x |
+| EV/EBITDA | 11.60x | ROE | 8.8% |
 | Net Margin | 6.8% | Debt/Equity | 0.44x |
-| Dividend Yield | 0.4% | Below 52W High | -15.5% |
+| Dividend Yield | 0.5% | Below 52W High | -19.0% |
 
 ## Revenue and Profit
 

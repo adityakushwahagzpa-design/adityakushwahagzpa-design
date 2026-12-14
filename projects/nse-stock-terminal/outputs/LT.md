@@ -1,16 +1,16 @@
 # Larsen & Toubro Limited (LT)
 
-**Sector:** Industrials  |  **Industry:** Engineering & Construction  |  **Generated:** 07 Dec 2026
+**Sector:** Industrials  |  **Industry:** Engineering & Construction  |  **Generated:** 14 Dec 2026
 
 | Metric | Value | Metric | Value |
 |:--|--:|:--|--:|
-| Price | ₹4,150.00 | 1Y Return | 4.8% |
+| Price | ₹4,175.50 | 1Y Return | n/a |
 | 52W High | ₹4,375.36 | 52W Low | ₹3,310.07 |
-| Market Cap | ₹570,993 cr | Beta | 0.48 |
-| P/E | 31.97x | P/B | 5.05x |
-| EV/EBITDA | 17.61x | ROE | 17.9% |
+| Market Cap | ₹574,502 cr | Beta | 0.48 |
+| P/E | 32.16x | P/B | 5.08x |
+| EV/EBITDA | 17.86x | ROE | 17.9% |
 | Net Margin | 5.8% | Debt/Equity | 1.05x |
-| Dividend Yield | 0.9% | Below 52W High | -5.2% |
+| Dividend Yield | 0.9% | Below 52W High | -4.6% |
 
 ## Revenue and Profit
 

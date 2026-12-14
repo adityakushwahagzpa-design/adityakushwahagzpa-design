@@ -1,16 +1,16 @@
 # HDFC Bank Limited (HDFCBANK)
 
-**Sector:** Financial Services  |  **Industry:** Banks - Regional  |  **Generated:** 07 Dec 2026
+**Sector:** Financial Services  |  **Industry:** Banks - Regional  |  **Generated:** 14 Dec 2026
 
 | Metric | Value | Metric | Value |
 |:--|--:|:--|--:|
-| Price | ₹869.00 | 1Y Return | -11.9% |
-| 52W High | ₹986.78 | 52W Low | ₹680.20 |
-| Market Cap | ₹1,341,293 cr | Beta | 0.34 |
-| P/E | 18.99x | P/B | 2.20x |
+| Price | ₹875.00 | 1Y Return | n/a |
+| 52W High | ₹985.30 | 52W Low | ₹680.20 |
+| Market Cap | ₹1,350,554 cr | Beta | 0.34 |
+| P/E | 19.13x | P/B | 2.22x |
 | EV/EBITDA | n/a | ROE | 11.0% |
 | Net Margin | 26.5% | Debt/Equity | n/a |
-| Dividend Yield | 1.5% | Below 52W High | -11.9% |
+| Dividend Yield | 1.5% | Below 52W High | -11.2% |
 
 ## Revenue and Profit
 
