@@ -10,31 +10,31 @@
       "rho_vs_abnormal": 0.067,
       "p": 0.2216,
       "rho_vs_abs_move": -0.036,
-      "p_abs": 0.5138
+      "p_abs": 0.5135
     },
     "qa_tone": {
       "rho_vs_abnormal": 0.045,
-      "p": 0.4078,
+      "p": 0.4079,
       "rho_vs_abs_move": 0.068,
-      "p_abs": 0.2147
+      "p_abs": 0.2148
     },
     "tone_gap": {
       "rho_vs_abnormal": 0.157,
       "p": 0.0039,
       "rho_vs_abs_move": 0.02,
-      "p_abs": 0.7093
+      "p_abs": 0.71
     },
     "uncertainty_per_1k": {
       "rho_vs_abnormal": -0.012,
       "p": 0.8244,
       "rho_vs_abs_move": -0.068,
-      "p_abs": 0.2115
+      "p_abs": 0.2112
     },
     "evasive_per_1k": {
       "rho_vs_abnormal": 0.053,
       "p": 0.3351,
       "rho_vs_abs_move": -0.0,
-      "p_abs": 0.9982
+      "p_abs": 0.9989
     }
   },
   "quintiles": [

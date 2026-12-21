@@ -12,20 +12,20 @@
   "database": "postgresql",
   "1 week": {
     "clusters_measured": 458,
-    "avg_excess_return_%": 2.3,
+    "avg_excess_return_%": 2.64,
     "median_excess_return_%": 0.9,
     "share_beating_spy_%": 57.0
   },
   "1 month": {
-    "clusters_measured": 458,
-    "avg_excess_return_%": 1.6,
-    "median_excess_return_%": -0.48,
-    "share_beating_spy_%": 47.8
+    "clusters_measured": 457,
+    "avg_excess_return_%": 1.33,
+    "median_excess_return_%": -0.68,
+    "share_beating_spy_%": 47.5
   },
   "3 months": {
-    "clusters_measured": 458,
-    "avg_excess_return_%": -0.95,
-    "median_excess_return_%": -5.36,
-    "share_beating_spy_%": 40.4
+    "clusters_measured": 457,
+    "avg_excess_return_%": -1.34,
+    "median_excess_return_%": -5.44,
+    "share_beating_spy_%": 40.0
   }
 }
