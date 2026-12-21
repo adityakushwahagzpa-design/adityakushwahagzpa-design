@@ -1,47 +1,47 @@
 # Black-Scholes Report: Nifty 50 options
 
-As of 11 Dec 2026: Nifty 50 at **25,921.80**, strike 25,900 (30 days), 1-year historical volatility **14.74%**.
+As of 21 Dec 2026: Nifty 50 at **25,562.55**, strike 25,550 (30 days), 1-year historical volatility **14.73%**.
 Assumed risk-free rate 6.5% and dividend yield 1.2%.
 
 ## Prices and Greeks
 
 |               |     Call |      Put |
 |:--------------|---------:|---------:|
-| price         | 505.683  | 371.436  |
-| delta         |   0.5568 |  -0.4423 |
+| price         | 493.732  | 370.245  |
+| delta         |   0.5535 |  -0.4455 |
 | gamma         |   0.0004 |   0.0004 |
-| vega_per_1pct |  29.3122 |  29.3122 |
-| theta_per_day |  -9.2043 |  -5.4679 |
-| rho_per_1pct  |  11.4465 |  -9.7277 |
+| vega_per_1pct |  28.9394 |  28.9394 |
+| theta_per_day |  -9.0713 |  -5.3851 |
+| rho_per_1pct  |  11.2235 |  -9.6646 |
 
 ## Checks
 
 | Check | Result |
 |:--|:--|
-| Put-call parity gap | 0.00e+00 points |
-| Binomial tree, 1,000 steps | 505.7603 (error +0.0772) |
-| Monte Carlo, 500,000 paths | 504.9656 ± 1.9364 |
-| Implied volatility recovered | 14.7352% (input 14.7352%) |
+| Put-call parity gap | 1.82e-12 points |
+| Binomial tree, 1,000 steps | 493.7517 (error +0.0201) |
+| Monte Carlo, 500,000 paths | 493.0247 ± 1.9007 |
+| Implied volatility recovered | 14.7302% (input 14.7302%) |
 
-## Are returns normal? (491 daily returns)
+## Are returns normal? (492 daily returns)
 
-Skewness 0.113, excess kurtosis 2.027, Jarque-Bera 85.1 (p = 3.34e-19).
+Skewness 0.119, excess kurtosis 2.133, Jarque-Bera 94.5 (p = 3.06e-21).
 Days beyond ±3 standard deviations: **5**, against **1.3** expected under a normal distribution.
 
 ## Strike ladder
 
 |   Strike |    Call |     Put |   Call delta |   Gamma |
 |---------:|--------:|--------:|-------------:|--------:|
-|    24400 | 1654.88 |   28.62 |         0.94 |       0 |
-|    24650 | 1426.67 |   49.08 |         0.9  |       0 |
-|    24900 | 1209.08 |   80.16 |         0.86 |       0 |
-|    25150 | 1005.29 |  125.04 |         0.8  |       0 |
-|    25400 |  818.46 |  186.88 |         0.73 |       0 |
-|    25650 |  651.28 |  268.37 |         0.65 |       0 |
-|    25900 |  505.68 |  371.44 |         0.56 |       0 |
-|    26150 |  382.53 |  496.95 |         0.47 |       0 |
-|    26400 |  281.57 |  644.66 |         0.38 |       0 |
-|    26650 |  201.44 |  813.2  |         0.3  |       0 |
-|    26900 |  139.95 | 1000.38 |         0.23 |       0 |
-|    27150 |   94.36 | 1203.45 |         0.17 |       0 |
-|    27400 |   61.71 | 1419.47 |         0.12 |       0 |
+|    24050 | 1642.92 |   27.42 |         0.94 |       0 |
+|    24300 | 1414.32 |   47.5  |         0.91 |       0 |
+|    24550 | 1196.39 |   78.23 |         0.86 |       0 |
+|    24800 |  992.39 |  122.9  |         0.8  |       0 |
+|    25050 |  805.56 |  184.74 |         0.73 |       0 |
+|    25300 |  638.69 |  266.54 |         0.64 |       0 |
+|    25550 |  493.73 |  370.24 |         0.55 |       0 |
+|    25800 |  371.56 |  496.74 |         0.46 |       0 |
+|    26050 |  271.84 |  645.69 |         0.37 |       0 |
+|    26300 |  193.13 |  815.65 |         0.29 |       0 |
+|    26550 |  133.13 | 1004.32 |         0.22 |       0 |
+|    26800 |   88.98 | 1208.83 |         0.16 |       0 |
+|    27050 |   57.63 | 1426.15 |         0.11 |       0 |

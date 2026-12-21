@@ -7,16 +7,16 @@
     "equity_risk_premium_pct": 7.000000000000001
   },
   "highest_beta": {
-    "Bajaj Finance": 1.27
+    "Bajaj Finance": 1.26
   },
   "lowest_beta": {
     "ONGC": 0.53
   },
   "median_r2": 0.36,
   "stocks_with_significant_alpha": 1,
-  "market_premium_realised_pct": 2.76,
-  "sml_intercept_pct": 4.91,
-  "sml_slope_pct": 1.31,
-  "sml_t_slope": 0.12,
+  "market_premium_realised_pct": 2.48,
+  "sml_intercept_pct": 5.83,
+  "sml_slope_pct": 0.13,
+  "sml_t_slope": 0.01,
   "sml_r2": 0.0
 }
