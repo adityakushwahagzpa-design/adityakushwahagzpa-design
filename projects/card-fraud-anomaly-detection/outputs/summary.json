@@ -174,10 +174,10 @@
   "hybrid_gb_or_iforest": {
     "top 0.1%": {
       "alerts": 85,
-      "frauds_caught": 42,
-      "recall_%": 38.9,
-      "precision_%": 49.4,
-      "fraud_value_caught_%": 32.5
+      "frauds_caught": 43,
+      "recall_%": 39.8,
+      "precision_%": 50.6,
+      "fraud_value_caught_%": 37.5
     },
     "top 0.5%": {
       "alerts": 427,

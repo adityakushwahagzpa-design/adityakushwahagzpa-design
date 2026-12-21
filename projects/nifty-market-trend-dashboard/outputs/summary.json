@@ -1,50 +1,52 @@
 {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-21",
   "stocks_analysed": 50,
   "symbols_not_found": [],
-  "nifty_level": 25931.5,
+  "nifty_level": 25552.9,
   "nifty_returns_%": {
-    "1M": 2.5,
-    "3M": 10.67,
-    "6M": 11.96,
-    "1Y": -0.21
+    "1M": 0.15,
+    "3M": 9.81,
+    "6M": 5.73,
+    "1Y": -0.8
   },
-  "nifty_vs_200dma_%": 8.01,
+  "nifty_vs_200dma_%": 6.41,
   "nifty_trend": "uptrend",
-  "breadth_above_200dma_%": 74.0,
+  "breadth_above_200dma_%": 70.0,
   "breadth_1y_range_%": [
     10.0,
     82.0
   ],
-  "stocks_in_uptrend": 25,
+  "stocks_in_uptrend": 29,
   "golden_crosses_last_3m": [
-    "KOTAKBANK",
-    "SBIN",
+    "SUNPHARMA",
     "EICHERMOT",
+    "SBIN",
     "AXISBANK",
-    "DRREDDY",
-    "ULTRACEMCO",
     "LT",
+    "ULTRACEMCO",
+    "DRREDDY",
     "BHARTIARTL",
+    "M&M",
     "HCLTECH",
     "HDFCBANK",
     "TCS",
+    "TRENT",
+    "ITC",
     "WIPRO",
-    "TRENT"
+    "INFY"
   ],
   "death_crosses_last_3m": [
     "HINDALCO",
-    "ADANIENT",
-    "SUNPHARMA",
-    "SHRIRAMFIN",
     "NESTLEIND",
+    "SHRIRAMFIN",
     "MAXHEALTH",
-    "BAJAJFINSV",
-    "ASIANPAINT"
+    "ADANIENT",
+    "ASIANPAINT",
+    "BAJAJFINSV"
   ],
   "overbought_rsi_70": [
-    "ETERNAL",
-    "CIPLA"
+    "APOLLOHOSP",
+    "SUNPHARMA"
   ],
   "oversold_rsi_30": [
     "ADANIENT"
@@ -52,45 +54,45 @@
   "best_1y": [
     [
       "ETERNAL",
-      37.04
+      38.31
     ],
     [
       "APOLLOHOSP",
-      31.42
+      37.46
     ],
     [
-      "TITAN",
-      25.9
+      "TECHM",
+      25.03
     ]
   ],
   "worst_1y": [
     [
-      "TRENT",
-      -24.84
+      "TMPV",
+      -27.11
     ],
     [
-      "TMPV",
-      -25.66
+      "INFY",
+      -27.13
     ],
     [
       "JIOFIN",
-      -29.53
+      -31.16
     ]
   ],
   "sector_1y_%": {
-    "Consumer Services": 37.04,
-    "Services": 14.92,
-    "Materials": 11.08,
-    "Healthcare": 10.26,
-    "Metals & Mining": 9.71,
-    "Capital Goods": 5.33,
-    "Financials": 1.63,
-    "Auto": -1.04,
-    "Energy": -1.25,
-    "Telecom": -2.95,
-    "Consumer": -3.02,
-    "FMCG": -6.54,
-    "IT": -7.33
+    "Consumer Services": 38.31,
+    "Services": 17.88,
+    "Healthcare": 13.63,
+    "Capital Goods": 9.37,
+    "Materials": 7.78,
+    "Metals & Mining": 7.22,
+    "Financials": -0.83,
+    "Consumer": -0.88,
+    "Telecom": -0.97,
+    "Energy": -2.2,
+    "Auto": -2.91,
+    "FMCG": -3.69,
+    "IT": -10.82
   },
   "share_beating_index_1y_%": 60.0
 }
