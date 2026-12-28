@@ -1,52 +1,53 @@
 {
-  "period": "17 Sep 2007 to 21 Dec 2026",
-  "observations": 4724,
+  "period": "17 Sep 2007 to 28 Dec 2026",
+  "observations": 4728,
   "lag1_autocorrelation": 0.0364,
   "significant_lags": [
     1,
     6,
-    7
+    7,
+    10
   ],
-  "ljung_box_Q10": 37.94,
+  "ljung_box_Q10": 37.9,
   "ljung_box_p": 0.0,
   "variance_ratios": {
     "2": {
       "VR": 1.037,
       "z": 1.31,
-      "p": 0.1908
+      "p": 0.1912
     },
     "5": {
       "VR": 1.023,
       "z": 0.35,
-      "p": 0.7247
+      "p": 0.724
     },
     "10": {
       "VR": 1.006,
       "z": 0.06,
-      "p": 0.9511
+      "p": 0.9505
     },
     "20": {
       "VR": 1.073,
       "z": 0.51,
-      "p": 0.6124
+      "p": 0.6129
     }
   },
   "runs": {
-    "observed": 2212,
-    "expected": 2352.6,
-    "z": -4.11,
+    "observed": 2215,
+    "expected": 2354.6,
+    "z": -4.08,
     "p": 0.0
   },
   "ma_rule_trades": 25,
   "performance": {
     "Buy and hold": {
-      "CAGR %": 10.84,
+      "CAGR %": 10.78,
       "Volatility %": 19.49,
-      "Sharpe (rf=0)": 0.63,
+      "Sharpe (rf=0)": 0.62,
       "Max drawdown %": -45.37
     },
     "50/200 MA crossover": {
-      "CAGR %": 4.82,
+      "CAGR %": 4.78,
       "Volatility %": 12.68,
       "Sharpe (rf=0)": 0.43,
       "Max drawdown %": -42.21

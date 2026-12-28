@@ -1,37 +1,37 @@
 # Efficient Frontier Report
 
-Data: daily adjusted prices, 21 Dec 2021 to 21 Dec 2026 (Yahoo Finance). Risk-free rate assumed at 6.5%.
+Data: daily adjusted prices, 28 Dec 2021 to 28 Dec 2026 (Yahoo Finance). Risk-free rate assumed at 6.5%.
 
 ## In-sample portfolios (full period)
 
 |              |   return_pct |   volatility_pct |   sharpe |
 |:-------------|-------------:|-----------------:|---------:|
-| min_variance |        11.04 |            12.25 |     0.37 |
-| max_sharpe   |        22.17 |            15.6  |     1    |
-| equal_weight |         8.75 |            13.03 |     0.17 |
+| min_variance |        10.22 |            12.27 |     0.3  |
+| max_sharpe   |        21.14 |            15.61 |     0.94 |
+| equal_weight |         7.87 |            13.04 |     0.11 |
 
-Average volatility of a single stock: **22.3%**. Volatility of an equal-weight mix of the same ten: **13.03%**.
+Average volatility of a single stock: **22.31%**. Volatility of an equal-weight mix of the same ten: **13.04%**.
 
 ## Weights (%)
 
 |               |   Minimum variance |   Maximum Sharpe |   Equal weight |
 |:--------------|-------------------:|-----------------:|---------------:|
-| Reliance      |                4.1 |              0   |             10 |
+| Reliance      |                4.3 |              0   |             10 |
 | HDFC Bank     |               12.1 |              0   |             10 |
 | Infosys       |                0   |              0   |             10 |
 | TCS           |               11.4 |              0   |             10 |
-| ITC           |               17.5 |              0   |             10 |
-| HUL           |               13.8 |              0   |             10 |
-| L&T           |                0   |              9.7 |             10 |
-| Sun Pharma    |               21.6 |             46   |             10 |
+| ITC           |               17.4 |              0   |             10 |
+| HUL           |               13.6 |              0   |             10 |
+| L&T           |                0   |              8.8 |             10 |
+| Sun Pharma    |               21.8 |             46.7 |             10 |
 | Maruti        |                7.2 |              0   |             10 |
-| Bharti Airtel |               12.2 |             44.2 |             10 |
+| Bharti Airtel |               12.1 |             44.5 |             10 |
 
-## Out-of-sample year (weights from earlier data, held from 11 Dec 2025)
+## Out-of-sample year (weights from earlier data, held from 17 Dec 2025)
 
 |                  |   return_pct |   volatility_pct |   max_drawdown_pct |
 |:-----------------|-------------:|-----------------:|-------------------:|
-| Minimum variance |        -5.21 |            14.4  |             -22.16 |
-| Maximum Sharpe   |        -2.08 |            15.45 |             -18.4  |
-| Equal weight     |        -7.42 |            14.75 |             -23.33 |
-| Nifty 50         |        -0.76 |            14.73 |             -15.56 |
+| Minimum variance |        -6.76 |            14.49 |             -22.1  |
+| Maximum Sharpe   |        -5.36 |            15.63 |             -18.79 |
+| Equal weight     |        -9.46 |            14.83 |             -23.33 |
+| Nifty 50         |        -1.82 |            14.74 |             -15.56 |
