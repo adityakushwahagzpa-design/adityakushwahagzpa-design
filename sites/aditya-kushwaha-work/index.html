@@ -206,7 +206,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 30px}
 <div><div class="big serif">Aditya<br>Kushwaha<span style="color:var(--gold)">.</span></div></div>
 <div><h5>Work</h5><a href="#work" data-door="0">Fund Accounting &amp; Operations</a><a href="#work" data-door="1">Credit &amp; Valuation</a><a href="#work" data-door="2">Risk, Compliance &amp; Fraud</a><a href="#work" data-door="3">Data &amp; AI</a><a href="#work" data-door="4">Sales &amp; Business Development</a></div>
 <div><h5>Navigate</h5><a href="#story">My story</a><a href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/raw/main/assets/Aditya_Kushwaha_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a><a href="https://www.linkedin.com/in/aditya-kushwaha16" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/adityakushwahagzpa-design" target="_blank" rel="noopener">GitHub</a></div>
-<div><h5>Status</h5><div><span class="dot" style="display:inline-block;margin-right:8px"></span>Available</div><div class="mono">Bengaluru <span class="t">--:--</span> IST</div><a href="mailto:adityakushwahagzpa@gmail.com">adityakushwahagzpa@gmail.com</a></div>
+<div><h5>Status</h5><div><span class="dot" style="display:inline-block;margin-right:8px"></span>Available</div><div class="mono">Bengaluru <span class="t">--:--</span> IST</div><a href="mailto:adityagzpkushwaha@gmail.com">adityagzpkushwaha@gmail.com</a></div>
 </div>
 <div class="fbot mono"><span>© 2026 Aditya Kushwaha · Data sets are public or synthetic, built for practice</span><a href="#top">Back to top ↑</a></div>
 </div>
@@ -221,7 +221,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 30px}
 <div class="step" data-s="3"><h3>Who should I reply to?</h3><input id="nm" placeholder="Your name"><textarea id="msg" placeholder="Anything about the role (optional)"></textarea><input class="hp" id="hp" tabindex="-1" autocomplete="off" placeholder="Leave this empty" style="position:absolute;left:-9999px"></div>
 <div class="step" data-s="4"><h3>Almost there.</h3><p style="color:var(--dim)">This opens your email app with the details filled in. You can edit before sending.</p>
 <div class="actions" style="margin-top:22px"><a class="pill gold" id="send" href="#">Open email</a></div>
-<p class="mono" style="margin-top:18px;text-transform:none">Or write directly: adityakushwahagzpa@gmail.com</p></div>
+<p class="mono" style="margin-top:18px;text-transform:none">Or write directly: adityagzpkushwaha@gmail.com</p></div>
 <div class="nav2"><button class="mono" id="back">← Back</button><button class="pill ghost" id="next">Next →</button></div>
 <div class="bar"><i id="bar" style="width:25%"></i></div>
 </div>
@@ -288,7 +288,7 @@ const hdr=document.getElementById("hdr");addEventListener("scroll",()=>hdr.class
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll(".rv").forEach(e=>io.observe(e));
 const md=document.getElementById("modal");let s=1,role="";
 function show(){document.querySelectorAll(".step").forEach(e=>e.classList.toggle("on",+e.dataset.s===s));document.getElementById("sn").textContent=s;document.getElementById("bar").style.width=s*25+"%";document.getElementById("back").style.visibility=s>1?"visible":"hidden";document.getElementById("next").style.display=s<4?"":"none";
- if(s===4){const v=id=>document.getElementById(id).value.trim();const body=`Hi Aditya,\n\nRole: ${role||"-"}\nCompany: ${v("co")||"-"}\nLocation: ${v("loc")||"-"}\n\n${v("msg")}\n\n${v("nm")}`;document.getElementById("send").href="mailto:adityakushwahagzpa@gmail.com?subject="+encodeURIComponent("Role: "+(role||"Opportunity")+(v("co")?" at "+v("co"):""))+"&body="+encodeURIComponent(body)}}
+ if(s===4){const v=id=>document.getElementById(id).value.trim();const body=`Hi Aditya,\n\nRole: ${role||"-"}\nCompany: ${v("co")||"-"}\nLocation: ${v("loc")||"-"}\n\n${v("msg")}\n\n${v("nm")}`;document.getElementById("send").href="mailto:adityagzpkushwaha@gmail.com?subject="+encodeURIComponent("Role: "+(role||"Opportunity")+(v("co")?" at "+v("co"):""))+"&body="+encodeURIComponent(body)}}
 document.querySelectorAll("[data-open]").forEach(b=>b.addEventListener("click",e=>{e.preventDefault();s=1;show();md.classList.add("on")}));
 document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>md.classList.remove("on"));
 md.onclick=e=>{if(e.target===md)md.classList.remove("on")};addEventListener("keydown",e=>{if(e.key==="Escape")md.classList.remove("on")});
