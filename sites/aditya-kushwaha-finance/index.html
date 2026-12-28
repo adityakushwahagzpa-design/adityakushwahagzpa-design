@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aditya Kushwaha — MBA (Finance) Portfolio</title>
+<meta name="description" content="Aditya Kushwaha, MBA (Finance), Christ University. Operations portfolio: reconciliations, accounts payable, month-end close and fund operations projects.">
+<meta property="og:title" content="Aditya Kushwaha — Operations &amp; Finance Portfolio">
+<meta property="og:description" content="Reconciliation, accounts payable, month-end close and fund operations projects, with live demos and code.">
+<meta property="og:image" content="https://raw.githubusercontent.com/adityakushwahagzpa-design/adityakushwahagzpa-design/main/assets/aditya-kushwaha-photo.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b1f3a'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23c9a45c' text-anchor='middle'%3EAK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{
+--navy:#0b1f3a; --navy-2:#13294b; --ink:#16202e; --muted:#5b6675; --line:#e3e7ee;
+--bg:#f7f8fa; --card:#ffffff; --gold:#b08a3e; --gold-soft:#f4ecdc; --green:#1f6b4f;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;letter-spacing:-.01em}
+nav{position:sticky;top:0;z-index:10;background:rgba(11,31,58,.97);backdrop-filter:saturate(1.4) blur(6px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{color:#fff;text-decoration:none;font-family:"Source Serif 4",Georgia,serif;font-size:19px;font-weight:600}
+.brand span{color:var(--gold)}
+.navlinks{display:flex;gap:26px}
+.navlinks a{color:#c9d3e2;text-decoration:none;font-size:14px;font-weight:500}
+.navlinks a:hover{color:#fff}
+header.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;padding:76px 0 64px}
+.eyebrow{display:inline-block;color:var(--gold);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.2vw,56px);line-height:1.08;margin-bottom:18px}
+.hero .lead{font-size:clamp(17px,2vw,20px);color:#d5deea;max-width:760px}
+.hero .sub{color:#9fb0c6;font-size:15px;margin-top:14px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.cta a{text-decoration:none;font-weight:600;font-size:15px;padding:12px 20px;border-radius:6px;border:1px solid rgba(255,255,255,.28);color:#fff}
+.cta a.primary{background:var(--gold);border-color:var(--gold);color:#1a1405}
+.cta a:hover{filter:brightness(1.08)}
+.hero-grid{display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center}
+.photo{width:240px;height:240px;border-radius:50%;object-fit:cover;border:4px solid var(--gold);box-shadow:0 18px 40px rgba(0,0,0,.35);background:#1c3157}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.12);border-radius:10px;overflow:hidden;margin-top:48px}
+.stat{background:var(--navy);padding:20px 22px}
+.stat b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:28px;font-weight:600;color:#fff}
+.stat span{color:#9fb0c6;font-size:13.5px}
+section{padding:72px 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:30px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(26px,3vw,34px);color:var(--navy)}
+.sec-head p{color:var(--muted);max-width:620px;margin-top:6px}
+.kicker{color:var(--gold);font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px 22px 18px;display:flex;flex-direction:column;transition:box-shadow .15s,transform .15s}
+.card:hover{box-shadow:0 8px 24px rgba(11,31,58,.08);transform:translateY(-2px)}
+section.alt .card{background:var(--bg)}
+.metric{border-left:3px solid var(--gold);padding-left:12px;margin-bottom:14px}
+.metric .m{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:26px;font-weight:600;color:var(--navy);line-height:1.15}
+.metric .ml{font-size:13px;color:var(--muted)}
+.card h3{font-size:19px;color:var(--ink);margin-bottom:8px;line-height:1.3}
+.card p{font-size:14.5px;color:#3c4654;flex:1}
+.foot{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.tools{font-size:12.5px;color:var(--muted);font-weight:500}
+.links{display:flex;gap:8px;flex-wrap:wrap}
+.btn{font-size:13px;font-weight:600;text-decoration:none;padding:7px 12px;border-radius:5px;border:1px solid #cfd6e1;color:var(--navy);background:#fff}
+.btn:hover{border-color:var(--navy)}
+.btn-solid{background:var(--navy);border-color:var(--navy);color:#fff}
+.btn-solid:hover{background:var(--navy-2)}
+.more{margin-top:28px;text-align:center}
+.more a{color:var(--navy);font-weight:600;text-decoration:none;border-bottom:2px solid var(--gold);padding-bottom:2px}
+.timeline{display:grid;gap:18px}
+.job{display:grid;grid-template-columns:220px 1fr;gap:28px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px}
+.job .when{color:var(--muted);font-size:14px}
+.job .when b{display:block;color:var(--navy);font-size:15px;margin-bottom:2px}
+.job h3{font-size:20px;color:var(--ink)}
+.job .org{color:var(--muted);font-size:14.5px;margin-bottom:10px}
+.job ul{list-style:none;display:grid;gap:7px}
+.job li{position:relative;padding-left:18px;font-size:15px;color:#2e3846}
+.job li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.panel{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px}
+.panel h3{font-size:18px;color:var(--navy);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:13px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 11px;color:#2e3846}
+.list{list-style:none;display:grid;gap:12px}
+.list li{font-size:14.5px;color:#2e3846}
+.list li b{display:block;color:var(--ink);font-weight:600}
+.list li span{color:var(--muted);font-size:13.5px}
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.edu .panel{background:#fff}
+.edu .yr{color:var(--gold);font-weight:600;font-size:14px}
+.edu p{font-size:14.5px;color:#3c4654;margin-top:6px}
+.contact{background:var(--navy);color:#fff;text-align:center;padding:72px 0}
+.contact h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:10px}
+.contact p{color:#c3cede;max-width:620px;margin:0 auto}
+.contact .cta{justify-content:center}
+footer{background:#081629;color:#8496ad;font-size:13px;text-align:center;padding:20px 0}
+@media (max-width:960px){
+.grid,.cols{grid-template-columns:1fr 1fr}
+.stats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+.hero-grid{grid-template-columns:1fr;gap:22px}
+.photo{width:120px;height:120px;order:-1;border-width:3px}
+.navlinks{display:none}
+.grid,.cols,.edu{grid-template-columns:1fr}
+.job{grid-template-columns:1fr;gap:8px}
+header.hero{padding:54px 0 44px}
+section{padding:54px 0}
+.stat b{font-size:24px}
+}
+@media print{nav,.cta{display:none}}
+</style>
+</head>
+<body>
+<nav>
+<div class="wrap">
+<a class="brand" href="#top">Aditya <span>Kushwaha</span></a>
+<div class="navlinks">
+<a href="#operations">Operations</a>
+<a href="#risk">Risk &amp; Compliance</a>
+<a href="#analytics">Analytics</a>
+<a href="#experience">Experience</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+</nav>
+<header class="hero" id="top">
+<div class="wrap">
+<div class="hero-grid"><div>
+<span class="eyebrow">MBA (Finance) · Christ University, Bengaluru</span>
+<h1>Aditya Kushwaha</h1>
+<p class="lead">Operations projects across reconciliations, exception checks, accounts payable, month-end close and fund operations, each built on sample or public data with the workings shown.</p>
+<p class="sub">Based in Bengaluru · Available to join immediately</p>
+<div class="cta">
+<a class="primary" href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/raw/main/assets/Aditya_Kushwaha_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
+<a href="https://www.linkedin.com/in/aditya-kushwaha16" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://github.com/adityakushwahagzpa-design" target="_blank" rel="noopener">GitHub</a>
+<a href="mailto:adityagzpkushwaha@gmail.com">Email</a>
+</div>
+</div><img class="photo" src="https://raw.githubusercontent.com/adityakushwahagzpa-design/adityakushwahagzpa-design/main/assets/aditya-kushwaha-photo.jpg" alt="Aditya Kushwaha" width="240" height="240"></div>
+<div class="stats">
+<div class="stat"><b>97.6%</b><span>of 668 fund records auto-reconciled</span></div>
+<div class="stat"><b>₹1.47 crore</b><span>of sample invoices held before payment</span></div>
+<div class="stat"><b>9,362</b><span>customer receipts matched to invoices</span></div>
+<div class="stat"><b>70</b><span>operations, finance and data projects, with code and reports</span></div>
+</div>
+</div>
+</header>
+<section id="operations">
+<div class="wrap">
+<div class="sec-head">
+<div><span class="kicker">Featured</span><h2>Operations &amp; Reconciliations</h2>
+<p>Fund, bank and customer receipt reconciliations, invoice matching before payment, month-end close and payments monitoring, with every difference explained.</p></div>
+</div>
+<div class="grid">
+<article class="card">
+<div class="metric"><span class="m">97.6%</span><span class="ml">of 668 records auto-cleared</span></div>
+<h3>Fund Operations Month-End Reconciliation</h3>
+<p>Fund book vs broker vs custodian for a ₹37 crore fund: trade matching, T+1 settlement, corporate actions, position and cash reconciliation. The ₹56.9 lakh cash gap is fully explained.</p>
+<div class="foot"><span class="tools">Python · Excel</span><span class="links"><a class="btn" href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/fund-operations-reconciliation" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+<article class="card">
+<div class="metric"><span class="m">37 of 200</span><span class="ml">invoices on hold, worth ₹1.47 crore</span></div>
+<h3>Accounts Payable Three-Way Match</h3>
+<p>200 sample invoices matched to purchase orders and goods receipts: 148 cleared for payment and ₹11.4 lakh of duplicate payments stopped.</p>
+<div class="foot"><span class="tools">Excel</span><span class="links"><a class="btn" href="https://github.com/adityakushwahagzpa-design/ap-three-way-match" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+<article class="card">
+<div class="metric"><span class="m">9,362</span><span class="ml">receipts matched to 10,000 invoices</span></div>
+<h3>Cash Application &amp; AR Ageing</h3>
+<p>₹131.9 crore of sample invoices: short payments, part payments and unapplied cash flagged; ₹24.9 crore still open, 21% of it more than 90 days past due.</p>
+<div class="foot"><span class="tools">Excel</span><span class="links"><a class="btn" href="https://github.com/adityakushwahagzpa-design/cash-application-ar-ageing" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+<article class="card">
+<div class="metric"><span class="m">₹4.41L → ₹2.27L</span><span class="ml">October profit after 9 adjusting entries</span></div>
+<h3>Month-End Close &amp; Trial Balance</h3>
+<p>Record to Report close for October 2026: 17 regular and 9 adjusting entries (accruals, prepayments, depreciation, allowance, inventory count). Trial balance agrees at ₹91.76 lakh; bank, AR and AP reconciliations close at zero.</p>
+<div class="foot"><span class="tools">Excel</span><span class="links"><a class="btn btn-solid" href="https://claude.ai/artifact/RYujnqGHE2LEN3378WAsTu" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/month-end-close-trial-balance" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+<article class="card">
+<div class="metric"><span class="m">7 / 7</span><span class="ml">incidents caught, 0 false alarms</span></div>
+<h3>Real-Time Payments Anomaly Detection</h3>
+<p>Minute-by-minute monitor of 19.9 million UPI, card and net-banking payments.</p>
+<div class="foot"><span class="tools">Python</span><span class="links"><a class="btn btn-solid" href="https://claude.ai/artifact/FKL5CFuR285YSbzgCNuDuA" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/realtime-business-anomaly-detection" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+<article class="card">
+<div class="metric"><span class="m">36,200</span><span class="ml">bank and book balances agree</span></div>
+<h3>Bank Reconciliation Statement</h3>
+<p>Cash book matched to the bank statement by cheque and reference number, with every difference explained.</p>
+<div class="foot"><span class="tools">Excel</span><span class="links"><a class="btn" href="https://github.com/adityakushwahagzpa-design/bank-reconciliation-excel" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+<article class="card">
+<div class="metric"><span class="m">₹31.40 → ₹32.01</span><span class="ml">NAV move traced line by line</span></div>
+<h3>Fund Accounting &amp; Daily NAV Model</h3>
+<p>The daily NAV cycle for a ₹71 crore hybrid fund, with cash, holdings and accrual reconciliations.</p>
+<div class="foot"><span class="tools">Excel</span><span class="links"><a class="btn" href="https://github.com/adityakushwahagzpa-design/fund-accounting-nav-model" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+<article class="card">
+<div class="metric"><span class="m">₹77.27 lakh</span><span class="ml">lease liability on ₹99.46 lakh of rent</span></div>
+<h3>IFRS 16 / Ind AS 116 Lease Accounting</h3>
+<p>Five-year warehouse lease at a 10% borrowing rate: 60-month schedule, FY27 charge of ₹22.85 lakh vs ₹18.00 lakh rent, ₹12.83 lakh current portion. Live calculator recalculates every figure.</p>
+<div class="foot"><span class="tools">Excel</span><span class="links"><a class="btn btn-solid" href="https://claude.ai/artifact/Niy3TrAqhL8FQEzQTpoMLu" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/ifrs16-lease-accounting" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+</div>
+</div>
+</section>
+<section class="alt" id="risk">
+<div class="wrap">
+<div class="sec-head">
+<div><span class="kicker">Risk</span><h2>Risk, Compliance &amp; Fraud</h2>
+<p>Transaction monitoring, AML alerts, fraud detection and customer data quality, of the kind risk and compliance teams run.</p></div>
+</div>
+<div class="grid">
+<article class="card card-big">
+<div class="metric"><span class="m">6</span><span class="ml">structuring customers flagged</span></div>
+<h3>Bank Transactions Analysis &amp; AML Alerts</h3>
+<p>A four-table PostgreSQL bank: 1,200 customers and 143,836 transactions across 8 channels, queried with 20 SQL queries. Two AML rules flag cash structuring under the ₹50,000 PAN level and 7 dormant accounts reactivated by credits of ₹2.4–8.6 lakh.</p>
+<div class="foot"><span class="tools">SQL · PostgreSQL</span><span class="links"><a class="btn btn-solid" href="https://claude.ai/artifact/S6zn4Ch5bCgmwDRhcatok9" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/sql-bank-transactions-analysis" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+<article class="card card-big">
+<div class="metric"><span class="m">43</span><span class="ml">cases, 88% containing laundering</span></div>
+<h3>AML Case Manager</h3>
+<p>518,023 bank transfers loaded as a graph and searched with Cypher rules for round-trip cycles, fan-in and fan-out. Each hit opens a case in PostgreSQL for review; all cycles and 95–98% of fan patterns are caught.</p>
+<div class="foot"><span class="tools">Python · Cypher · PostgreSQL · FastAPI</span><span class="links"><a class="btn btn-solid" href="https://claude.ai/artifact/P1sPiw1toRG7vbNhKzNoQB" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/aml-case-manager" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+<article class="card card-big">
+<div class="metric"><span class="m">16,343 → 53</span><span class="ml">travel alerts after one rule fix</span></div>
+<h3>Real-Time Card Fraud Monitor</h3>
+<p>403,847 card transactions checked the moment they arrive against velocity, impossible-travel and spend-spike rules kept in config. Precision and recall reported per rule; velocity alerts are 100% precise.</p>
+<div class="foot"><span class="tools">Python · FastAPI · PostgreSQL · React</span><span class="links"><a class="btn btn-solid" href="https://claude.ai/artifact/QzY8aotauEmVLy79A1uo9R" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/real-time-fraud-monitor" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+<article class="card card-big">
+<div class="metric"><span class="m">0.992</span><span class="ml">F1 on customer record matching</span></div>
+<h3>Customer 360 for Banking</h3>
+<p>One trusted record per customer across core banking, CRM and cards (14,410 records). Matching on four fields beats phone or email alone (0.724), and no credit offer goes to a High KYC risk customer.</p>
+<div class="foot"><span class="tools">Python · LightGBM · SQLite · Claude API</span><span class="links"><a class="btn btn-solid" href="https://claude.ai/artifact/TH3bhBV64x7DbEzoZr7CCi" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/customer-360-intelligence-platform" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+<article class="card card-big">
+<div class="metric"><span class="m">8 of 8</span><span class="ml">hidden mule rings found</span></div>
+<h3>Money Mule Ring Detector</h3>
+<p>Graph analytics on about 64,000 transfers: AML rule scoring, community detection and a graph neural network (precision 0.91, recall 1.00) to find accounts moving money in rings.</p>
+<div class="foot"><span class="tools">Python · NetworkX · PyTorch Geometric · Neo4j</span><span class="links"><a class="btn" href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/money-mule-ring-detector" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+<article class="card card-big">
+<div class="metric"><span class="m">73%</span><span class="ml">of fraud caught reviewing 0.1% of transactions</span></div>
+<h3>Card Fraud Detection</h3>
+<p>284,807 real card transactions, 492 frauds. Supervised learning compared with label-free anomaly detection (best 45%), measured the way a fraud operations team measures a review queue.</p>
+<div class="foot"><span class="tools">Python · scikit-learn</span><span class="links"><a class="btn" href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/card-fraud-anomaly-detection" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+</div>
+</div>
+</section>
+<section id="analytics">
+<div class="wrap">
+<div class="sec-head">
+<div><span class="kicker">Data &amp; AI</span><h2>Analytics, Markets &amp; AI Tools</h2>
+<p>SQL, Python, Power BI and Excel analysis, plus AI assistants built with guardrails for banking data.</p></div>
+</div>
+<div class="grid">
+<article class="card">
+<div class="metric"><span class="m">~500k</span><span class="ml">orders matched a second</span></div>
+<h3>Stock Exchange Matching Engine</h3>
+<p>Price-time priority order book (limit, market, cancel). 209 of 209 tests pass, checked trade by trade against a reference engine.</p>
+<div class="foot"><span class="tools">Python · FastAPI · React · PostgreSQL</span><span class="links"><a class="btn btn-solid" href="https://claude.ai/artifact/QepZJhDpb5u2N3CVH11ct3" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/stock-exchange-matching-engine" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+<article class="card">
+<div class="metric"><span class="m">25 / 25</span><span class="ml">data-change attempts blocked</span></div>
+<h3>AI Text-to-SQL Assistant for Banking</h3>
+<p>Plain-English questions on a bank database, with a glossary of banking terms and two layers of read-only control.</p>
+<div class="foot"><span class="tools">SQL · Python · Claude API</span><span class="links"><a class="btn btn-solid" href="https://claude.ai/artifact/VwD7HrFjo1dt9iPNo5iuGY" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/ai-text-to-sql-assistant" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+<article class="card">
+<div class="metric"><span class="m">6.6%</span><span class="ml">daily error in backtest</span></div>
+<h3>AI Revenue Forecasting Engine</h3>
+<p>LightGBM forecast with a Claude analyst that answers what-if questions by running the model.</p>
+<div class="foot"><span class="tools">Python · LightGBM · Claude API</span><span class="links"><a class="btn btn-solid" href="https://claude.ai/artifact/HRDSJjGuvzysgtu8szUpTq" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/ai-revenue-forecasting-engine" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+<article class="card">
+<div class="metric"><span class="m">41.6%</span><span class="ml">of GMV from 9.9% of products</span></div>
+<h3>Flipkart Product Analysis</h3>
+<p>Excel dashboard plus 14 PostgreSQL queries on 2,000 products and 25,000 order lines.</p>
+<div class="foot"><span class="tools">Excel · PostgreSQL</span><span class="links"><a class="btn" href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/flipkart-product-analysis-dashboard" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+<article class="card">
+<div class="metric"><span class="m">Power BI</span><span class="ml">transaction insights dashboard</span></div>
+<h3>PhonePe Transaction Insights</h3>
+<p>A Power BI dashboard of PhonePe transaction data, with the Excel workbook and a PDF summary.</p>
+<div class="foot"><span class="tools">Power BI · Excel</span><span class="links"><a class="btn" href="https://github.com/adityakushwahagzpa-design/phonepe-transaction-insights-dashboard" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+</div>
+<div class="more"><a href="https://github.com/adityakushwahagzpa-design" target="_blank" rel="noopener">See all 70 projects on GitHub →</a></div>
+</div>
+</section>
+<section class="alt" id="valuation">
+<div class="wrap">
+<div class="sec-head">
+<div><span class="kicker">Finance</span><h2>Credit, Valuation &amp; Research</h2>
+<p>Loan appraisal, credit scoring, and equity, fund and industry research.</p></div>
+</div>
+<div class="grid">
+<article class="card">
+<div class="metric"><span class="m">2.39x</span><span class="ml">DSCR on a ₹20 crore term loan</span></div>
+<h3>Credit Appraisal Model</h3>
+<p>Term-loan appraisal with ratio analysis and debt service coverage; the loan is recommended at credit grade CR-2.</p>
+<div class="foot"><span class="tools">Excel</span><span class="links"><a class="btn" href="https://github.com/adityakushwahagzpa-design/credit-appraisal-model" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+<article class="card">
+<div class="metric"><span class="m">0.55</span><span class="ml">Gini, turned into a 300–900 score</span></div>
+<h3>Credit Default Prediction</h3>
+<p>30,000 borrowers: default rate falls from 66.9% in the lowest score band to 6.0% in the highest; the chosen cut-off halves the approved default rate to 10.3%.</p>
+<div class="foot"><span class="tools">Python · scikit-learn</span><span class="links"><a class="btn" href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/credit-default-prediction-ml" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+<article class="card">
+<div class="metric"><span class="m">0.78</span><span class="ml">best 3-year Sharpe vs 37 peer funds</span></div>
+<h3>HDFC Flexi Cap Fund — Returns &amp; Risk</h3>
+<p>10 years of daily AMFI NAVs: CAGR, SIP XIRR, Sharpe, Sortino, beta and alpha against the NIFTY 500.</p>
+<div class="foot"><span class="tools">Excel</span><span class="links"><a class="btn" href="https://github.com/adityakushwahagzpa-design/hdfc-flexi-cap-fund-analysis" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+<article class="card">
+<div class="metric"><span class="m">HOLD</span><span class="ml">₹1,000 target vs ₹1,040 price</span></div>
+<h3>Nippon Life India AMC — Stock Pitch</h3>
+<p>FCFE DCF (₹787) and peer P/E (₹1,135) blended into a target price, presented as a pitch deck.</p>
+<div class="foot"><span class="tools">Excel · PDF deck</span><span class="links"><a class="btn" href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/nam-india-stock-pitch" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+<article class="card">
+<div class="metric"><span class="m">49%</span><span class="ml">of the ₹60,300 crore fee pool to distributors</span></div>
+<h3>Indian Asset Management Industry</h3>
+<p>Industry deep dive: how fees split between distributors and AMCs, and why AMCs keep 47% as profit.</p>
+<div class="foot"><span class="tools">Research report · Excel</span><span class="links"><a class="btn" href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/tree/main/projects/indian-amc-industry-deep-dive" target="_blank" rel="noopener">Code &amp; report</a></span></div>
+</article>
+</div>
+</div>
+</section>
+<section id="experience">
+<div class="wrap">
+<div class="sec-head"><div><span class="kicker">Experience</span><h2>Internships &amp; Leadership</h2></div></div>
+<div class="timeline">
+<div class="job">
+<div class="when"><b>Apr 2025 – Jun 2025</b>Noida (EOC)</div>
+<div><h3>Summer Intern — Finance</h3><div class="org">NTPC Ltd. · Cost Analysis and Tendering Process</div>
+<ul>
+<li>20+ vendor submissions checked against the checklist, SOP and delegation of power (DoP) limits; 7+ outside the criteria</li>
+<li>40+ vendor quotations compared with cost estimates and budget; 6 sent for further review</li>
+<li>One evidence file per vendor, so every approval traced back to its documents</li>
+</ul></div>
+</div>
+<div class="job">
+<div class="when"><b>Mar 2024 – May 2024</b>Rihand Nagar</div>
+<div><h3>Summer Intern — Operations</h3><div class="org">NTPC Ltd. · 5-member team</div>
+<ul>
+<li>50+ operational records a day across 6+ departments, about 2,000 in 8 weeks</li>
+<li>Records updated by the end of each shift with no major errors; minor gaps flagged</li>
+<li>Daily coordination between operations, maintenance and administration</li>
+</ul></div>
+</div>
+<div class="job">
+<div class="when"><b>2024 – 2025</b>Bengaluru</div>
+<div><h3>Head, Arthashastra — the Finance Club</h3><div class="org">Christ University · 5-member core team</div>
+<ul>
+<li>25 finance events, including 10 guest lectures</li>
+<li>Finance Quiz and Business Case Competition with 200 participants each</li>
+<li>Stock market simulations and case-study formats introduced</li>
+</ul></div>
+</div>
+</div>
+</div>
+</section>
+<section class="alt" id="skills">
+<div class="wrap">
+<div class="sec-head"><div><span class="kicker">Toolkit</span><h2>Skills &amp; Certifications</h2></div></div>
+<div class="cols">
+<div class="panel"><h3>Operations &amp; Finance</h3><div class="chips">
+<span class="chip">Reconciliations</span><span class="chip">Exception checks</span><span class="chip">MIS reporting</span><span class="chip">SOP &amp; SOX controls</span><span class="chip">Accounts payable &amp; invoice matching</span><span class="chip">Month-end close</span><span class="chip">Fund accounting &amp; NAV</span><span class="chip">KYC/AML</span><span class="chip">IFRS / Ind AS</span><span class="chip">Financial statement analysis</span><span class="chip">Credit appraisal &amp; valuation</span>
+</div></div>
+<div class="panel"><h3>Tools</h3><div class="chips">
+<span class="chip">Advanced Excel</span><span class="chip">Pivot tables</span><span class="chip">VBA / macros</span><span class="chip">SQL / PostgreSQL</span><span class="chip">Python (pandas)</span><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">SAP FICO</span><span class="chip">SAP GRC</span><span class="chip">Bloomberg Terminal</span>
+</div></div>
+<div class="panel"><h3>Certifications</h3><ul class="list">
+<li><b>OCI 2025 Generative AI Professional, Data Science Professional, AI Foundations Associate</b><span>Oracle · Sep 2025</span></li>
+<li><b>Certified Financial Forecasting and Modelling using Excel</b><span>KPMG in India</span></li>
+<li><b>Essentials of SAP Governance, Risk and Compliance (GRC)</b><span>Nov 2026</span></li>
+<li><b>SAP FICO for Finance Professionals</b><span>Nov 2026</span></li>
+<li><b>Forensic Accounting and Fraud Examination</b><span>West Virginia University</span></li>
+</ul></div>
+</div>
+</div>
+</section>
+<section id="education">
+<div class="wrap">
+<div class="sec-head"><div><span class="kicker">Education</span><h2>Education</h2></div></div>
+<div class="edu">
+<div class="panel"><span class="yr">2024 – 2026</span><h3>MBA (Finance)</h3><p>Christ University, Bengaluru. Courses include Financial Risk Management, Banking and Financial Regulations, Corporate Governance, Risk and Compliance, and KYC and Anti-Money Laundering.</p></div>
+<div class="panel"><span class="yr">2019 – 2022</span><h3>B.Com</h3><p>Lucknow Public College of Professional Studies, University of Lucknow. Courses include Financial and Corporate Accounting, Auditing, Income Tax and GST, and Business and Company Law.</p></div>
+</div>
+</div>
+</section>
+<section class="contact" id="contact">
+<div class="wrap">
+<h2>Let's talk</h2>
+<p>Open to entry-level roles in operations, reconciliations, fund operations, finance operations (AP, AR, R2R) and KYC/AML, in Bengaluru or remote.</p>
+<div class="cta">
+<a class="primary" href="mailto:adityagzpkushwaha@gmail.com">adityagzpkushwaha@gmail.com</a>
+<a href="https://www.linkedin.com/in/aditya-kushwaha16" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://github.com/adityakushwahagzpa-design/adityakushwahagzpa-design/raw/main/assets/Aditya_Kushwaha_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+</div>
+</div>
+</section>
+<footer>© 2026 Aditya Kushwaha · Project data sets are public or synthetic, built for practice.</footer>
+</body>
+</html>
