@@ -11,10 +11,10 @@
   "clusters": 491,
   "database": "postgresql",
   "1 week": {
-    "clusters_measured": 458,
-    "avg_excess_return_%": 2.64,
-    "median_excess_return_%": 0.9,
-    "share_beating_spy_%": 57.0
+    "clusters_measured": 457,
+    "avg_excess_return_%": 2.11,
+    "median_excess_return_%": 0.87,
+    "share_beating_spy_%": 56.9
   },
   "1 month": {
     "clusters_measured": 457,
